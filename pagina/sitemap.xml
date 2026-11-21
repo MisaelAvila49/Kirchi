@@ -98,4 +98,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/sugerencias"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/sugerencias"/>
   </url>
+  <url>
+    <loc>https://kirchi.app/privacidad</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/privacidad"/>
+  </url>
+  <url>
+    <loc>https://kirchi.app/en/privacidad</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/privacidad"/>
+  </url>
 </urlset>

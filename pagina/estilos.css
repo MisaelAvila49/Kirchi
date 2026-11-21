@@ -677,3 +677,13 @@ html { scroll-padding-top: var(--cab-h, 60px); }
   .ctrl-herr { grid-area: herr; }
   .menu-movil { grid-area: menu; justify-self: end; }
 }
+
+/* Política de privacidad (privacidad.html): texto legal a una columna de lectura. */
+.legal { padding-block: 64px 88px; }
+.legal-in { max-width: 72ch; }
+.legal .rotulo { color: var(--c2); }
+.legal-titulo { font: 750 clamp(1.9rem, 4vw, 2.6rem)/1.1 var(--sans); font-stretch: 108%; letter-spacing: -.02em; margin-bottom: 8px; }
+.legal-fecha { color: var(--ink-soft); font-size: .8125rem; margin-bottom: 28px; }
+.legal h2 { font: 700 1.25rem/1.3 var(--sans); margin: 32px 0 12px; }
+.legal p { margin: 0 0 14px; line-height: 1.6; }
+.legal a { text-decoration: underline; }
