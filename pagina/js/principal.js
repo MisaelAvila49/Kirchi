@@ -1,7 +1,7 @@
 // Kirchi: selector de sistema, enlaces directos a los instaladores, barra fija en el celular, ampliar capturas y videos de
 // fachada. Lo usan Inicio (y sus copias de sección) y Descargar; cada parte se salta si su página no tiene los elementos.
 // Sin listeners de scroll.
-import { t, alCambiar } from "./idioma.js";
+import { t, alCambiar, idioma } from "./idioma.js";
 import "./trailer.js";
 
 const CFG = window.KIRCHI;
@@ -37,6 +37,13 @@ let sistema = /Mac/i.test(ua) && !/iPhone|iPad/i.test(ua) ? "macos" : /Linux|X11
 const detectado = sistema;
 // En Descargar, la tarjeta del sistema detectado va primero (solo al cargar: elegir otro no reacomoda las tarjetas).
 document.querySelectorAll(`[data-os-actual="${detectado}"]`).forEach((e) => e.classList.add("detectado"));
+// Descargar es la única página con tarjetas por sistema. Ahí los botones bajan directo el instalador; en Inicio y sus
+// copias, «Descargar para X» lleva a Descargar con X elegido (descargar?so=macos), que lo lee al abrir. Va en la consulta
+// y no con #, para que la página abra arriba con su título y no salte a la tarjeta. El # de las direcciones viejas también vale.
+const enDescargar = document.querySelector("[data-os-actual]") !== null;
+const pedido = new URLSearchParams(location.search).get("so") || location.hash.slice(1);
+if (enDescargar && NOMBRE[pedido]) sistema = pedido;
+const aDescargar = (so) => `${idioma() === "en" ? "download" : "descargar"}?so=${so}`;
 const tiendaLista = !/^\[/.test(CFG.TIENDA);
 let assets = [];
 function enlace(so) {
@@ -46,7 +53,7 @@ function enlace(so) {
 }
 function pintarSistema() {
   $$(".js-dl").forEach((a) => {
-    a.href = enlace(sistema);
+    a.href = enDescargar ? enlace(sistema) : aDescargar(sistema);
     const l = a.querySelector(".js-dl-txt"); if (l) l.textContent = t("para") + NOMBRE[sistema];
   });
   $$(".js-dl-dato").forEach((e) => { e.textContent = `${t("version")}${CFG.VERSION} · ${t("os_" + sistema)}`; });
@@ -54,7 +61,7 @@ function pintarSistema() {
     c.replaceChildren();
     const s = document.createElement("span"); s.textContent = t("tambien"); c.append(s);
     Object.keys(NOMBRE).filter((o) => o !== sistema).forEach((o) => {
-      const a = document.createElement("a"); a.href = enlace(o); a.textContent = NOMBRE[o]; c.append(a);
+      const a = document.createElement("a"); a.href = enDescargar ? enlace(o) : aDescargar(o); a.textContent = NOMBRE[o]; c.append(a);
     });
   });
   $$("[data-os-actual]").forEach((e) => e.classList.toggle("actual", e.dataset.osActual === sistema));

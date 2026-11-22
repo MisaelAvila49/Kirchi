@@ -176,7 +176,6 @@ a.mini { display: inline-flex; align-items: center; text-decoration: none; }
 .lect { position: absolute; left: 8px; top: 6px; display: flex; gap: 6px; font-size: .75rem; }
 .lect b { background: var(--cc); color: #0f1216; border-radius: 3px; padding: 1px 6px; }
 .escala { position: absolute; right: 10px; top: 6px; font-size: .6875rem; color: #a8b2bd; }
-.sel-tit { font-size: .6875rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-tenue); margin-bottom: -6px; }
 .selector { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .canal-os { font: 600 .875rem/1 var(--mono); color: var(--ink); background: transparent; border: 1px solid var(--chip-line); border-radius: 8px; padding: 12px 6px; cursor: pointer; border-top: 3px solid var(--cc); }
 .canal-os[aria-pressed="true"] { background: var(--cc); color: #0f1216; border-color: var(--cc); }
