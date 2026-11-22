@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en" data-tema="oscuro" data-otra-pagina="../guia"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kirchi guide: what do you want to do?</title>
+<meta name="description" content="Kirchi user guide in short steps: your first circuit, the breadboard, measuring, analyzing with ngspice, opening circuits from other programs and making a board.">
+<!-- seo:inicio -->
+<link rel="canonical" href="https://kirchi.app/en/guide">
+<link rel="alternate" hreflang="es" href="https://kirchi.app/guia">
+<link rel="alternate" hreflang="en" href="https://kirchi.app/en/guide">
+<link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/guide">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kirchi">
+<meta property="og:title" content="Kirchi guide: what do you want to do?">
+<meta property="og:description" content="Kirchi user guide in short steps: your first circuit, the breadboard, measuring, analyzing with ngspice, opening circuits from other programs and making a board.">
+<meta property="og:url" content="https://kirchi.app/en/guide">
+<meta property="og:image" content="https://kirchi.app/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kirchi, circuit simulator: Build step by step marking a wire on the breadboard.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:fin -->
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../img/icono-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="../img/icono-180.png">
+<link rel="preload" href="../fuentes/mona-sans-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin="">
+<script>
+  document.documentElement.classList.add("js");
+</script>
+<link rel="stylesheet" href="../estilos.css">
+<link rel="stylesheet" href="../relato.css">
+<link rel="stylesheet" href="../paginas.css">
+<script src="../config.js"></script>
+<script src="../js/idioma-inicial.js"></script>
+</head>
+<body>
+<a class="salto" href="#contenido">Skip to content</a>
+
+<!-- cab:inicio -->
+<header class="cab"><div class="ancho cab-in">
+  <a class="marca" href="./" aria-label="Kirchi, home"><img src="../img/icono.svg" alt="" width="32" height="32"><span>Kirchi</span></a>
+  <nav class="nav" aria-label="Pages">
+    <a class="k1" href="./">Home</a>
+    <a class="k3" href="whats-new">What's new</a>
+    <a class="k1" href="guide" aria-current="page">Guide</a>
+    <a class="k2" href="suggestions">Suggestions</a>
+    <a class="k4" href="support">Support</a>
+  </nav>
+  <details class="menu-movil">
+    <summary class="mini">Menu</summary>
+    <nav class="menu-lista" aria-label="Pages">
+    <a class="k1" href="./">Home</a>
+    <a class="k3" href="whats-new">What's new</a>
+    <a class="k1" href="guide" aria-current="page">Guide</a>
+    <a class="k2" href="suggestions">Suggestions</a>
+    <a class="k4" href="support">Support</a>
+    </nav>
+  </details>
+  <div class="ctrl">
+    <div class="ctrl-herr">
+      <span class="selector-idioma" role="group" aria-label="Idioma / Language"><a class="mini" href="../guia" data-idioma="es" hreflang="es" lang="es" aria-label="Español">ES</a><a class="mini" href="guide" data-idioma="en" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a></span>
+    </div>
+    <a class="btn btn-cab" href="download"><i data-i="descargar"></i><span>Download</span></a>
+  </div>
+</div></header>
+<!-- cab:fin -->
+
+<!-- Los pasos de cada tema son un resumen escrito a mano de docs/guia-de-uso.md (data-fuente); «Más detalles» y «Consulta rápida»
+     salen del mismo Markdown con scripts/pagina-contenido.mjs, que avisa cuando una sección cambia y su resumen hay que revisarlo. -->
+<main id="contenido">
+<header class="pag-cab"><div class="ancho pag-cab-in con-lado">
+  <div>
+    <p class="rotulo k1"><i data-i="ayuda"></i><span>Guide</span></p>
+    <h1 class="pag-titulo">What do you want to do?</h1>
+    <p class="lead">Each topic in short steps, with a screenshot and its shortcuts. It is the same content as the guide inside Kirchi.</p>
+    <div class="g-buscar" role="search">
+      <label for="g-buscar">Search the guide</label>
+      <input type="search" id="g-buscar" autocomplete="off" placeholder="For example: oscilloscope, Gerber" aria-describedby="g-estado">
+      <p class="g-estado" id="g-estado" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+  <a class="g-lista-yt" href="https://www.youtube.com/playlist?list=PLbUWirOY8B8s">
+    <img src="../img/guia/empieza-en.webp" width="1280" height="720" alt="" loading="lazy">
+    <strong><i data-i="video"></i><span>Getting started with Kirchi: the tutorial playlist</span></strong>
+    <span>The videos to start with Kirchi, on YouTube.</span>
+  </a>
+</div></header>
+
+<div class="ancho">
+  <nav class="g-temas" aria-label="Topics">
+    <a class="g-tarjeta k1" href="#primer-circuito" data-buscar="primer-circuito"><i data-i="simular"></i><strong>Build my first circuit</strong><span>Place, wire and simulate.</span><small>5 steps</small></a>
+    <a class="g-tarjeta k1" href="#protoboard" data-buscar="protoboard"><i data-i="protoboard"></i><strong>Move it to the breadboard</strong><span>Generate it and build it step by step.</span><small>6 steps</small></a>
+    <a class="g-tarjeta k2" href="#medir" data-buscar="medir"><i data-i="osciloscopio"></i><strong>Measure signals</strong><span>Multimeter, probes and four-channel oscilloscope.</span><small>5 steps</small></a>
+    <a class="g-tarjeta k2" href="#analizar" data-buscar="analizar"><i data-i="analisis"></i><strong>Analyze a circuit</strong><span>Bode, transient, Fourier and operating point with ngspice.</span><small>4 steps</small></a>
+    <a class="g-tarjeta k3" href="#importar" data-buscar="importar"><i data-i="importar"></i><strong>Open from another program</strong><span>Proteus, KiCad, LTspice, Falstad and SPICE.</span><small>4 steps</small></a>
+    <a class="g-tarjeta k3" href="#fabricar" data-buscar="fabricar"><i data-i="fabricar"></i><strong>Make a board</strong><span>KiCad project and bill of materials for JLCPCB.</span><small>4 steps</small></a>
+  </nav>
+  <p class="g-vacio" id="g-vacio" hidden="">No topic matches. Try another word or open the quick reference below.</p>
+</div>
+
+<section class="g-tema k1" id="primer-circuito" aria-labelledby="t-primer"><div class="ancho">
+  <div class="g-tema-cab"><i data-i="simular"></i><h2 id="t-primer">Build my first circuit</h2></div>
+  <div class="g-tema-in">
+    <ol class="g-pasos" data-fuente="guia:tu-primer-circuito" data-revisado="cc153065b3">
+      <li>Open the <span class="ui">Library</span> from the left rail, or double-click the canvas to search for a part by name. Typing <code>r 4k7</code> places a 4.7 kΩ resistor.</li>
+      <li>One click places the part. With <kbd>Shift</kbd> you keep placing copies, and <kbd>Esc</kbd> or right-click cancels.</li>
+      <li>To connect, drag from a pin to another pin or to a wire. The wire routes itself and does not cross other parts.</li>
+      <li>Place a ground (<code>GND</code>). Without one, Warnings flags in red that a reference is missing and the simulation does not start.</li>
+      <li>Press <kbd>F5</kbd>. <kbd>V</kbd> shows the voltages, <kbd>C</kbd> animates the current and <kbd>Shift+F5</kbd> stops the simulation.</li>
+    </ol>
+    <div class="g-lado">
+      <figure class="pant k1">
+        <div class="pant-cab mono"><b class="canal-et">CH1</b><span>Simulate</span><span class="pant-der">F5</span></div>
+        <div class="pant-cuerpo"><img src="../videos/f5-en.webp" width="1280" height="800" loading="lazy" alt="Kirchi simulating a circuit: wires are colored by their voltage."></div>
+      </figure>
+      <div class="g-atajos" role="group" aria-label="Shortcuts">
+        <span class="g-atajos-tit">Shortcuts</span>
+        <span class="g-atajo"><kbd>F5</kbd><span>Simulate or pause</span></span>
+        <span class="g-atajo"><kbd>Shift+F5</kbd><span>Stop</span></span>
+        <span class="g-atajo"><kbd>W</kbd><span>Wire</span></span>
+        <span class="g-atajo"><kbd>V</kbd><span>Show voltages</span></span>
+        <span class="g-atajo"><kbd>C</kbd><span>Current</span></span>
+      </div>
+    </div>
+  </div>
+  <details class="g-mas">
+    <summary>More details</summary>
+    <h3><span data-titulo-md="guia:tu-primer-circuito">Your first circuit</span></h3>
+    <!-- md guia:tu-primer-circuito --><div class="md"><ol><li>Open the <strong>Library</strong> from the left rail, or double-click the canvas to search for a part by name. The search accepts values: typing <code>r 4k7</code> places a 4.7 kΩ resistor.</li><li>One click places the part and leaves it selected. With <code>Shift</code> you keep placing copies. <code>Esc</code> or right-click cancels.</li><li>To connect, drag from a pin to another pin or to a wire. The wire routes itself and does not cross other parts.</li><li>Every circuit needs a ground (<code>GND</code>). Without one, Warnings flags in red that a reference is missing and the simulation does not start.</li><li>Press <strong>F5</strong> (or Simulate, in the title row). Wires keep their editing color and LEDs light up. <code>V</code> shows the voltages and <code>C</code> (or Current, in Show) animates the current. <code>Shift+F5</code> stops the simulation.</li></ol><p>While simulating, the circuit cannot be edited. Only these change live: the value of resistors, the position of potentiometers, the voltage and frequency of sources, the voltage of a rail, the live knobs (see below), switches, which you operate with the mouse, and every instrument setting. Stop the simulation to edit again.</p></div><!-- /md -->
+    <h3><span data-titulo-md="guia:controlar-el-tiempo">Controlling time</span></h3>
+    <!-- md guia:controlar-el-tiempo --><div class="md"><p>In Home › Time, <strong>Step</strong> and <strong>Step back</strong> move through the simulation in steps of the size chosen in the Step menu, and the speed goes from ×0.001 to no limit. In View › Animation you pause the animations or the sound. The <strong>Record</strong> block of the title row saves a video of the Kirchi window, with buttons to pause and stop the recording.</p></div><!-- /md -->
+  </details>
+</div></section>
+
+<section class="g-tema k1" id="protoboard" aria-labelledby="t-proto"><div class="ancho">
+  <div class="g-tema-cab"><i data-i="protoboard"></i><h2 id="t-proto">Move it to the breadboard</h2></div>
+  <div class="g-tema-in">
+    <ol class="g-pasos" data-fuente="guia:protoboard" data-revisado="937e5c1253">
+      <li>Open the <span class="ui">Breadboard</span> tab above the canvas: an 830-point breadboard appears. <span class="ui">Schematic</span>, <span class="ui">Breadboard</span> and <span class="ui">Both</span> choose what to see.</li>
+      <li>Drag the parts from the <span class="ui">To place</span> area onto the breadboard. The holes are marked green if it fits, red if it does not and yellow if it leaves pins shorted.</li>
+      <li>Place wires from hole to hole with the Wire tool (<kbd>W</kbd>). The <kbd>A</kbd> key changes the shape of the next one.</li>
+      <li>Or let Kirchi build it: <span class="ui">Generate</span> › <span class="ui">Generate breadboard</span> places the missing parts and wires, and shows a summary before applying.</li>
+      <li><span class="ui">Build step by step</span> shows how to build it on your bench: one step per kind of part, with the exact place of each one.</li>
+      <li><kbd>F5</kbd> simulates what is actually built. Strips are tinted by their voltage and <kbd>V</kbd> puts the value on each strip in use.</li>
+    </ol>
+    <div class="g-lado">
+      <figure class="pant k1">
+        <div class="pant-cab mono"><b class="canal-et">CH2</b><span>Breadboard</span><span class="pant-der">830 · 400 · 170</span></div>
+        <div class="pant-cuerpo"><img src="../img/v32/armado-en.webp" width="1130" height="706" loading="lazy" alt="Build step by step on a 555 breadboard, with the current wire marked."></div>
+      </figure>
+      <div class="g-atajos" role="group" aria-label="Shortcuts">
+        <span class="g-atajos-tit">Shortcuts</span>
+        <span class="g-atajo"><kbd>W</kbd><span>Wire</span></span>
+        <span class="g-atajo"><kbd>A</kbd><span>Wire shape</span></span>
+        <span class="g-atajo"><kbd>F5</kbd><span>Simulate</span></span>
+        <span class="g-atajo"><kbd>V</kbd><span>Voltages and values</span></span>
+        <span class="g-atajo"><kbd>Ctrl+Z</kbd><span>Undo</span></span>
+      </div>
+    </div>
+  </div>
+  <details class="g-mas">
+    <summary>More details</summary>
+    <h3><span data-titulo-md="guia:protoboard">Breadboard</span></h3>
+    <!-- md guia:protoboard --><div class="md"><p>The schematic is the plan of the circuit and the breadboard is that circuit assembled. The <strong>Schematic</strong>, <strong>Breadboard</strong> and <strong>Both</strong> tabs (above the canvas) choose what to see. Each view works separately with the same parts: you can draw in one and edit in the other, and one is generated from the other with the commands of the <strong>Generate ▾</strong> button (Breadboard group of Home). In Both, each view has its own selection: choosing a part on one side does not choose it on the other. The first time you open the Breadboard tab an 830-point breadboard appears; <strong>Breadboard ▾</strong> (in Place) and the right-click on an empty spot add others of 830, 400 or 170 points (the last one without power rails). Each breadboard moves separately and their rails do not join by themselves: a wire is needed.</p><p><strong>Placing parts.</strong> The schematic's parts wait drawn in the “To place” area, with their reference and value. Drag them onto the breadboard: the holes where their pins will land are marked green if it fits, red if it does not (for example, an occupied hole) and yellow if it fits but leaves pins shorted, like an IC that does not straddle the center channel. Del on a part that is also in the schematic sends it back to the area; if it exists only on the breadboard, it deletes it. Resistors carry their bands: four on a beige body for the E24 series, five on a blue body for E96, and a gray body with the value written when the value has no color code.</p><p><strong>Pins and wires.</strong> Drag the tip of a pin to another hole and it bends; if it does not reach, it says so. A wire is placed from hole to hole and can be straight or curved. The Wire tool (<code>W</code> key or the Place button) lays one with a click on a hole and another click on the next one, and <code>Esc</code> cancels it. The <code>A</code> key changes the shape of the next one and the right-click changes that of one already placed. A straight wire is bent by dragging a point along its path. Its color depends on its function (red to positive, black to ground, blue to negative) and is changed with right-click › Color. With the mouse over a used hole, a tooltip says what is connected to that strip.</p><p><strong>Editing on the breadboard.</strong> The Part tool, the Library and the search place parts directly on the breadboard, and the ribbon and the right-click offer Power, Ground, Note and Wire. A part placed this way exists only on the breadboard until Build schematic is requested. You can select with a rectangle or with <code>Shift</code>, cut, copy, paste, duplicate and rotate as a group; dragging one of the chosen parts (or using the arrows) moves the whole selection together, also to another breadboard, and <code>Esc</code> or the right-click cancels the active tool. Deleting a part in the schematic leaves it on the breadboard if it was already assembled, and <code>Ctrl+Z</code> undoes it.</p><p><strong>Sources and probes.</strong> Sources, ground and instrument probes are not inserted into the breadboard: each one appears as a small label next to its hole or its rail. With Generate ▾ › Show equipment they are drawn as lab equipment outside the breadboard (power supply, generator, oscilloscope), on the side closest to what they connect, and each wire of a piece of equipment goes to the nearest free hole of its net.</p><p><strong>What is missing and the differences.</strong> Gray dotted lines join what the schematic connects and the breadboard does not yet. Differences from the schematic are marked in yellow and listed in Warnings. The “What is missing” and “Differences” checkboxes of Generate ▾ hide them, and their state is saved in the file.</p><p><strong>Generate breadboard and Generate schematic.</strong> Generate ▾ › Generate breadboard places the parts, connectors and wires that are missing, and adds breadboards if they do not fit. Generate schematic does the opposite: it brings to the schematic the parts that exist only on the breadboard and joins them with wires or net labels according to what the breadboard connects. The right-click of a selection offers Generate schematic from the selection. Both show a summary of what they will do first, and once applied they switch to the Both view to show the result next to its source. <code>Ctrl+Z</code> undoes the build in one step, also when the file did not have a breadboard yet: it goes back to having none. Cancelling the summary leaves the file exactly as it was.</p><p><strong>Build step by step.</strong> With the breadboard already built, the “Build step by step” button in the Breadboard group (or a right-click on the breadboard or an empty spot) shows how to build it on your bench. Each step covers one kind of thing: all the identical integrated circuits, the resistors of the same value, power in three steps (supplies and ground to the rails, rails to each other, rails to the pins) and the signal wires by stage, so a large circuit takes about 10 to 20 steps. Integrated circuits go first, then power, resistors and capacitors, potentiometers and large parts, signal wires and equipment. What is already built looks normal, the current step is outlined in blue and what is missing is not drawn. The panel at the bottom says “Step 3 of 14”, the instruction with the name and value of each part (“Place the 4 resistors of 1 kΩ”) and a list with one line per part or wire, with its schematic reference and exact place (row and column, wire color, notch side). Hovering or focusing a line marks only that part or wire on the breadboard. The arrow keys or the Previous and Next buttons change step, Tab goes through the list; Esc or Exit end it. While it is active nothing is edited or simulated, and none of it is saved in the file.</p><p><strong>Measuring on the breadboard.</strong> With a right-click on a breadboard part, Measure › Multimeter or Oscilloscope plugs the probes into free holes of the net of its pins. A part that is still in the To place area cannot be measured. You can also drag a probe to a hole.</p><p><strong>Simulating and analyzing.</strong> F5 simulates the circuit of the open tab: the schematic in Schematic and what is actually assembled in Breadboard. In Both, the arrow next to the Simulate button (top right) lets you choose one, and the choice does not change while it runs. At the top right of the breadboard, “Instruments: Labels | Equipment” chooses how instruments are drawn, and its arrow collapses it to a button. If the schematic and the breadboard are the same circuit, both views show the result whichever one is simulated, and knobs, switches and buttons can be operated from either. If they differ, the other view is dimmed with a notice that says how many differences there are and leads to Warnings. The analyses (operating point, DC, AC, transient and the others) use the same source; with the breadboard, traces carry the name of the schematic net if it matches, and otherwise that of the strip or rail (for example “strip C5”). When simulating the breadboard, strips and rails are tinted by their voltage, the <code>V</code> key puts a label with its value on every used strip, and LEDs and seven-segment displays light up. A pin that is not in any strip is simulated as open. If a wire is missing in the LED's path, the breadboard simulates and the LED does not light, while the schematic keeps working.</p><p><strong>Files, templates and export.</strong> A file with a breadboard saves the breadboards, the position of every part, the wires, the labels and the equipment; one without a breadboard is saved as usual. When saving a template you can check “Also save how it is laid out on the breadboard”; when placed, it arrives assembled. With the Breadboard tab open, Export produces PNG, SVG and PDF.</p></div><!-- /md -->
+  </details>
+</div></section>
+
+<section class="g-tema k2" id="medir" aria-labelledby="t-medir"><div class="ancho">
+  <div class="g-tema-cab"><i data-i="osciloscopio"></i><h2 id="t-medir">Measure signals</h2></div>
+  <div class="g-tema-in">
+    <ol class="g-pasos" data-fuente="guia:medir" data-revisado="e1d2ac2488">
+      <li>Place the multimeter, the oscilloscope, the function generator or the variable power supply from the <span class="ui">Library</span> (Instruments category), or by name with <kbd>Ctrl+K</kbd>.</li>
+      <li>Or measure from a wire: right-click › <span class="ui">Measure</span> offers <span class="ui">Probe</span>, <span class="ui">Multimeter</span> and <span class="ui">Oscilloscope</span>.</li>
+      <li>When simulating, the oscilloscope panel opens by itself. The mouse wheel over an axis changes its scale.</li>
+      <li><kbd>V</kbd> cycles through three steps: colors by voltage, colors with the value of each net, and everything off.</li>
+      <li>The <span class="ui">Measurements</span> panel, on the right, shows the multimeter reading.</li>
+    </ol>
+    <div class="g-lado">
+      <figure class="pant k2">
+        <div class="pant-cab mono"><b class="canal-et">CH3</b><span>Measure</span><span class="pant-der">CH1 · CH2 · CH3 · CH4</span></div>
+        <div class="pant-cuerpo"><img src="../img/555-en.webp" width="2280" height="1283" loading="lazy" alt="Four-channel oscilloscope with the signals of a 555 astable and its probes on the schematic."></div>
+      </figure>
+      <div class="g-atajos" role="group" aria-label="Shortcuts">
+        <span class="g-atajos-tit">Shortcuts</span>
+        <span class="g-atajo"><kbd>V</kbd><span>Show voltages</span></span>
+        <span class="g-atajo"><kbd>Ctrl+K</kbd><span>Search for a command</span></span>
+        <span class="g-atajo"><kbd>F5</kbd><span>Simulate or pause</span></span>
+      </div>
+    </div>
+  </div>
+  <details class="g-mas">
+    <summary>More details</summary>
+    <h3><span data-titulo-md="guia:medir">Measuring</span></h3>
+    <!-- md guia:medir --><div class="md"><ul><li><strong>Net voltages.</strong> While simulating, wires, strips and rails keep their editing color. The <code>V</code> key (or the Voltages button) cycles through three steps: colors by voltage, colors with the value of each net, and everything off. With the mouse over a net its value appears in any of the steps.</li><li><strong>Instruments.</strong> The multimeter, the oscilloscope, the function generator and the variable power supply are in the Library (Instruments category) and in Measure, and <code>Ctrl+K</code> places them by name. You adjust them in the inspector.</li><li><strong>Measuring from a wire.</strong> With a right-click on a wire or a label, “Measure” offers three submenus: “Probe” (voltage or current), “Multimeter” (quick meter, full multimeter or a terminal of one already in the circuit) and “Oscilloscope” (each input).</li><li><strong>Oscilloscope.</strong> The bottom panel opens by itself when simulating. The mouse wheel over an axis changes its scale.</li><li><strong>Measurements.</strong> The Measurements panel, on the right, shows the multimeter reading.</li></ul></div><!-- /md -->
+    <h3><span data-titulo-md="guia:perillas-en-vivo">Live knobs</span></h3>
+    <!-- md guia:perillas-en-vivo --><div class="md"><p>The potentiometer, the rheostat, the thermistors, the photoresistor and the temperature sensors have a knob that moves while simulating: from the inspector, from the Measurements panel, with the mouse wheel over the part or with the keys. Some have a logarithmic scale and a field to type the value. The setting is read in a box of its own next to the part, which moves and undoes like the Reference and the Value. The Show option of the inspector chooses what it says: “As in Settings” (the default), “Setting”, “Values” (the resistance of each side or of the part), “Both” or “None”. The general setting is chosen in Settings › General › “Text of adjustable parts”. If the engine rejects a value, the knob goes back to the previous one and Warnings says so.</p></div><!-- /md -->
+    <h3><span data-titulo-md="guia:mediciones-de-logica">Logic measurements</span></h3>
+    <!-- md guia:mediciones-de-logica --><div class="md"><p>Measurements has a “Logic and converters” section. For MSI chips it shows the value as a large number, the bits with their level, the state and the clock. The stepper motor shows its angle and the steps taken, and the JFET its voltage, current, power and region.</p></div><!-- /md -->
+  </details>
+</div></section>
+
+<section class="g-tema k2" id="analizar" aria-labelledby="t-analizar"><div class="ancho">
+  <div class="g-tema-cab"><i data-i="analisis"></i><h2 id="t-analizar">Analyze a circuit</h2></div>
+  <div class="g-tema-in">
+    <ol class="g-pasos" data-fuente="guia:analisis" data-revisado="cae5ac24d9">
+      <li>Open the <span class="ui">Analyze</span> tab: it has six analyses that use ngspice, each with its own button.</li>
+      <li>Choose the analysis: operating point, DC sweep, AC / Bode, transient, Fourier or parameter sweep.</li>
+      <li>Adjust its fields in its card and click <span class="ui">Run</span>.</li>
+      <li>The results stay in the <span class="ui">Plots</span> tab of the bottom panel, with cursors, zoom and export. Net labels and probes say which curves to draw.</li>
+    </ol>
+    <div class="g-lado">
+      <figure class="pant k2">
+        <div class="pant-cab mono"><b class="canal-et">CH4</b><span>Analyze</span><span class="pant-der">ngspice</span></div>
+        <div class="pant-cuerpo"><img src="../img/bode-en.webp" width="1360" height="765" loading="lazy" alt="Bode plot of a 60 Hz notch filter, with the schematic and the analysis panel."></div>
+      </figure>
+      <div class="g-atajos" role="group" aria-label="Shortcuts">
+        <span class="g-atajos-tit">Shortcuts</span>
+        <span class="g-atajo"><kbd>Ctrl+K</kbd><span>Search for a command</span></span>
+      </div>
+    </div>
+  </div>
+  <details class="g-mas">
+    <summary>More details</summary>
+    <h3><span data-titulo-md="guia:analisis">Analysis</span></h3>
+    <!-- md guia:analisis --><div class="md"><p>The <strong>Analyze</strong> tab offers six analyses that use ngspice, each with its own button.</p><div class="md-tabla"><table><thead><tr><th scope="col">Analysis</th><th scope="col">What it is for</th></tr></thead><tbody><tr><td>Operating point</td><td>Voltages and currents in DC.</td></tr><tr><td>DC sweep</td><td>Curves as a source varies.</td></tr><tr><td>AC / Bode</td><td>Gain and phase against frequency.</td></tr><tr><td>Transient</td><td>Signals over time.</td></tr><tr><td>Fourier</td><td>Harmonics of a signal.</td></tr><tr><td>Parameter sweep</td><td>The result as a part value varies.</td></tr></tbody></table></div><p>If none can be chosen (the live preview is not stopped or the file is read-only), the Analysis tab says so above the list.</p><p>You choose the analysis, adjust its fields in its card and click <strong>Run</strong>. The results stay in the <strong>Plots</strong> tab of the bottom panel, with cursors, zoom and export. Named nets (labels) and probes say which curves to draw.</p></div><!-- /md -->
+  </details>
+</div></section>
+
+<section class="g-tema k3" id="importar" aria-labelledby="t-importar"><div class="ancho">
+  <div class="g-tema-cab"><i data-i="importar"></i><h2 id="t-importar">Open from another program</h2></div>
+  <div class="g-tema-in">
+    <ol class="g-pasos" data-fuente="guia:importar-circuitos-de-otros-programas" data-revisado="2022a9e20e">
+      <li>Open the file with <kbd>Ctrl+O</kbd> or drag it onto the window: Falstad and CircuitJS (<code>.txt</code>), LTspice (<code>.asc</code>), SPICE (<code>.cir</code>, <code>.net</code>, <code>.sp</code>), KiCad 7 to 9 (<code>.kicad_sch</code>) and Proteus 8 and 9 (<code>.pdsprj</code>).</li>
+      <li>The circuit opens as a new unsaved document, and the original file is not modified.</li>
+      <li>Check the import report: it separates what is approximate, what has no equivalent, the nets joined by a label and the converted analyses. Afterwards it stays in <span class="ui">Project</span>.</li>
+      <li>What has no equivalent stays as a gray box: right-click › <span class="ui">Replace with…</span> swaps it and keeps its wires.</li>
+    </ol>
+    <div class="g-lado">
+      <figure class="pant k3">
+        <div class="pant-cab mono"><b class="canal-et">CH5</b><span>Import</span><span class="pant-der">Ctrl+O</span></div>
+        <div class="pant-cuerpo"><img src="../videos/importar-en.webp" width="1280" height="800" loading="lazy" alt="A Proteus circuit opened in Kirchi, simulating, with the import report in Project."></div>
+      </figure>
+      <div class="g-atajos" role="group" aria-label="Shortcuts">
+        <span class="g-atajos-tit">Shortcuts</span>
+        <span class="g-atajo"><kbd>Ctrl+O</kbd><span>Open</span></span>
+      </div>
+    </div>
+  </div>
+  <details class="g-mas">
+    <summary>More details</summary>
+    <h3><span data-titulo-md="guia:importar-circuitos-de-otros-programas">Importing circuits from other programs</span></h3>
+    <!-- md guia:importar-circuitos-de-otros-programas --><div class="md"><p>Kirchi opens circuits made in other programs. The accepted formats are the text exported by Falstad and CircuitJS (<code>.txt</code>), LTspice schematics (<code>.asc</code>), SPICE netlists (<code>.cir</code>, <code>.net</code>, <code>.sp</code>), KiCad 7 to 9 schematics (<code>.kicad_sch</code>) and Proteus 8 and 9 projects (<code>.pdsprj</code>, also their autosaved copies). The source program is recognized by the contents of the file, not by its extension.</p><p>To import, use Open (<code>Ctrl+O</code>) or drag the file into the window. The circuit opens as a new unsaved document and the original file is not modified. KiCad schematics with several sheets are read in full: Kirchi looks for the sheets in the folder of the main file.</p><p>When it opens, the import report appears, and afterwards it stays in Project. Its cards separate what is approximate (a similar part with another model), what has no equivalent, the nets joined by a label and the converted analyses. Hovering over a card, or giving it keyboard focus, highlights its parts on the canvas, and a click fits them in view. The report is saved with the file until you hide it.</p><p>What has no equivalent part stays as a gray box with the pins of the original. To change it, right-click it and choose “Replace with…”: the new part keeps the wires of the box.</p><p>The instruments and analyses of the original are kept: voltage and current probes, pulse and sine generators, DC sources, virtual multimeters and oscilloscopes, and the operating point, DC sweep, transient, AC and Fourier analyses. In Proteus, analog graphs become a transient analysis with their traces, and potentiometers keep the position of their wiper. Wires keep the path of the original, brought onto the grid; only what is missing is joined with Kirchi's router or with a label next to the pin. Everything that could not be converted is noted in the report.</p><p>The assistant can also import: the <code>importar</code> tool converts a circuit from its folder and returns the report (see the Assistant section).</p></div><!-- /md -->
+  </details>
+</div></section>
+
+<section class="g-tema k3" id="fabricar" aria-labelledby="t-fabricar"><div class="ancho">
+  <div class="g-tema-cab"><i data-i="fabricar"></i><h2 id="t-fabricar">Make a board</h2></div>
+  <div class="g-tema-in">
+    <ol class="g-pasos" data-fuente="guia:fabricar-una-placa" data-revisado="addfccbf22">
+      <li>With the circuit built in the schematic, choose <span class="ui">Home</span> › <span class="ui">File</span> › <span class="ui">Manufacture</span>.</li>
+      <li>Check each part: its KiCad footprint and its pin map. A part without a footprint blocks the export and says what it lacks.</li>
+      <li>Choose what to write: the KiCad project, the bill of materials for JLCPCB (<code>.csv</code>) or only the netlist. Kirchi writes it in a new subfolder and never overwrites anything.</li>
+      <li>Open the project in KiCad (8, 9 or 10, free at kicad.org) and follow the guide <span class="ui">Help</span> › <span class="ui">Learn</span> › <span class="ui">Make a board</span>: sixteen steps up to the Gerber files and their zip for the factory.</li>
+    </ol>
+    <div class="g-lado">
+      <figure class="pant k3">
+        <div class="pant-cab mono"><b class="canal-et">CH6</b><span>Manufacture</span><span class="pant-der">KiCad · JLCPCB</span></div>
+        <div class="pant-cuerpo"><img src="../img/fabricar-en.webp" width="1000" height="625" loading="lazy" alt="Kirchi's manufacturing dialog, with the KiCad footprint and the destination of each part."></div>
+      </figure>
+      <div class="g-atajos" role="group" aria-label="Shortcuts in KiCad">
+        <span class="g-atajos-tit">Shortcuts in KiCad</span>
+        <span class="g-atajo"><kbd>F8</kbd><span>Update PCB from schematic</span></span>
+        <span class="g-atajo"><kbd>X</kbd><span>Route a track</span></span>
+        <span class="g-atajo"><kbd>Alt+3</kbd><span>3D viewer</span></span>
+      </div>
+    </div>
+  </div>
+  <details class="g-mas">
+    <summary>More details</summary>
+    <h3><span data-titulo-md="guia:fabricar-una-placa">Make a board</span></h3>
+    <!-- md guia:fabricar-una-placa --><div class="md"><p>Kirchi does not draw the board: it prepares the project so you can make it in KiCad (8, 9 or 10, free at kicad.org) and order it from a manufacturer such as JLCPCB. With the circuit built in the schematic, choose <strong>Home › File › Manufacture</strong>.</p><p>The dialog lists every part with its KiCad footprint, the physical shape it will have on the board. You can change the footprint of a part, mark it as a connector (a power supply or a battery is not soldered: it arrives through a terminal block) or leave it out. A part without a footprint blocks the export and says what it lacks. Opening a row shows the pin map, which numbers each pin of the footprint with its name in Kirchi. Transistors in TO-92, TO-220 or SOT-23 packages carry a warning: the order of their pins changes with the model, and it is worth comparing it with the datasheet.</p><p>Then you choose what to write: the KiCad project (schematic, empty board and symbol library), the bill of materials for JLCPCB (<code>.csv</code>) or only the netlist. Kirchi creates a subfolder named after the project inside the folder you choose and writes the files there; if one with that name already exists, the new one is called “name (2)” and nothing is ever overwritten. The name comes from the circuit file. If the circuit is not saved yet, step 2 of the dialog asks for the name (it suggests “circuit”) and accepts letters, numbers, spaces, hyphen and underscore, up to 60 characters, with no names Windows reserves such as <code>CON</code> or <code>NUL</code>. The final notice offers to open the subfolder.</p><p>The guide <strong>Help › Learn › Make a board</strong> (also the “See the guide” button of the final notice) opens a separate window that stays at the side while you work in KiCad. It has sixteen steps (five for installing KiCad and working in Kirchi, eleven in KiCad and at the factory), each with its picture, a short list of actions and a “You should see” block to know whether it worked. It remembers the last step you saw. Menus appear with the name KiCad gives them in English.</p><ol><li><strong>Open the project in KiCad.</strong> Choose File › Open Project and the <code>.kicad_pro</code> file. The “created by an older version of KiCad” warning is normal.</li><li><strong>Check the schematic (optional).</strong> Double-click the <code>.kicad_sch</code>, Inspect › Electrical Rules Checker and Run ERC. It should give 0 errors.</li><li><strong>Bring the parts to the board.</strong> Double-click the <code>.kicad_pcb</code>, <code>F8</code> (Tools › Update PCB from Schematic) and Update PCB. It should give 0 errors and no “footprint not found”. A click on the sheet drops the parts.</li><li><strong>Zoom in and arrange the parts.</strong> The mouse wheel zooms; drag, <code>M</code> moves and <code>R</code> rotates, with no overlaps. The thin lines are what is still to be joined.</li><li><strong>Draw the outline.</strong> In the layer list at the top, <code>Edge.Cuts</code>; the rectangle icon in the right toolbar (Place › Draw Rectangle, or <code>Ctrl+Shift+R</code>); one click at the top left, another at the bottom right with a margin, and <code>Esc</code>. Check it with <code>Alt+3</code>, the 3D viewer.</li><li><strong>Route the traces.</strong> <code>Esc</code>, layer <code>B.Cu</code>, <code>X</code>, click a pad and click the other following the thin line; double-click or click the pad to finish and <code>Ctrl+Z</code> if it goes wrong. The status bar should say Unrouted 0.</li><li><strong>Check the rules.</strong> Inspect › Design Rules Checker and Run DRC. It should give 0 errors and 0 Unconnected Items; Silkscreen warnings do not prevent manufacturing.</li><li><strong>Print at 1:1 scale.</strong> File › Print with the layers <code>B.Cu</code>, <code>F.Silkscreen</code> and <code>Edge.Cuts</code> and scale 1:1. Measure with a ruler and put the real parts on top: the short pin of the LED goes on the square pad. Also check the polarity of diodes, electrolytic capacitors and transistors.</li><li><strong>Generate the Gerber files.</strong> File › Fabrication Outputs › Gerbers (.gbr). In Output directory type <code>gerber/</code> and KiCad creates the folder. Layers: <code>F.Cu</code>, <code>B.Cu</code>, <code>F.Paste</code>, <code>B.Paste</code>, <code>F.Silkscreen</code>, <code>B.Silkscreen</code>, <code>F.Mask</code>, <code>B.Mask</code> and <code>Edge.Cuts</code>. Check Use Protel filename extensions and Subtract soldermask from silkscreen, uncheck Generate Gerber job file and click Plot.</li><li><strong>Generate the drill files.</strong> Generate Drill Files, with Excellon format, Oval holes in Use alternate drill mode, PTH and NPTH in single file unchecked, origin Absolute, units Millimeters, Decimal format and Map file in Gerber. Finish with Generate Drill File.</li><li><strong>Zip the folder and upload it.</strong> Right-click the <code>gerber</code> folder › Compress to ZIP (on Windows 10, Send to › Compressed folder). That zip is what the manufacturer accepts: JLCPCB shows the board preview when you upload it, without paying. Order 5 two-layer boards with no assembly.</li></ol></div><!-- /md -->
+  </details>
+</div></section>
+
+<section class="g-consulta" id="consulta" aria-labelledby="t-consulta"><div class="ancho">
+  <h2 id="t-consulta">Quick reference</h2>
+  <!-- md guia:intro --><div class="md"><p>This guide covers the basics of Kirchi. Inside the app, the “Learn Kirchi” tutorial (Help menu) walks through Kirchi step by step, in five chapters you can do separately: Get to know Kirchi, Your first circuit, Build and measure, Analyze and export, and Import. In the “Look” steps a frame points at an area and you move on with “Next”; in the “Do” steps the app checks what you did.</p></div><!-- /md -->
+  <nav class="g-chips" aria-label="Quick reference">
+    <a href="#g-atajos">Keyboard shortcuts</a>
+    <a href="#g-avisos">Warnings</a>
+    <a href="#g-archivos">.kir files</a>
+    <a href="#g-plantillas-y-calculadoras">Templates and calculators</a>
+    <a href="#g-asistente">AI assistant</a>
+    <a href="#g-la-ventana">The window</a>
+    <a href="#g-datos-de-la-pieza">Part data and parts</a>
+    <a href="#g-chips-de-varias-unidades">Multi-unit chips</a>
+    <a href="#g-numeros-de-pin">Pin numbers</a>
+    <a href="#g-texto-y-tamanos">Text and sizes</a>
+  </nav>
+  <div class="g-secciones">
+    <details class="g-seccion" id="g-atajos" data-buscar-item=""><summary><span data-titulo-md="guia:atajos">Shortcuts</span></summary><!-- md guia:atajos --><div class="md"><div class="md-tabla"><table><thead><tr><th scope="col">Action</th><th scope="col">Shortcut</th></tr></thead><tbody><tr><td>Simulate or pause</td><td><code>F5</code></td></tr><tr><td>Stop</td><td><code>Shift+F5</code></td></tr><tr><td>Show voltages</td><td><code>V</code></td></tr><tr><td>Search for a command</td><td><code>Ctrl+K</code></td></tr><tr><td>Undo and redo</td><td><code>Ctrl+Z</code>, <code>Ctrl+Shift+Z</code></td></tr><tr><td>Cut, copy, paste</td><td><code>Ctrl+X</code>, <code>Ctrl+C</code>, <code>Ctrl+V</code></td></tr><tr><td>Rotate the selection</td><td><code>R</code> (<code>Shift+R</code> the other way)</td></tr><tr><td>Flip</td><td><code>X</code> and <code>Y</code></td></tr><tr><td>Move the selection</td><td>Arrows (2.5 mm), with <code>Shift</code> 12.5 mm</td></tr><tr><td>Fit the circuit in view</td><td><code>F</code></td></tr><tr><td>Clean canvas (no panels)</td><td><code>Ctrl+Shift+L</code> or <code>Ctrl+\</code></td></tr><tr><td>Fold the ribbon</td><td><code>Ctrl+F1</code></td></tr><tr><td>Shortcut sheet</td><td><code>?</code></td></tr><tr><td>Settings</td><td><code>Ctrl+,</code></td></tr></tbody></table></div><p>Settings (<code>Ctrl+,</code>) has the sections General, Appearance, Simulation, Assistant and Shortcuts in a column on the left, with a card per group. Changes are saved by themselves. The Language option of General switches Kirchi between Spanish and English (Automatic follows the system language), and <code>Ctrl+K</code> also finds it as “Change language”.</p><p>The full shortcut sheet opens with the Shortcuts icon, at the right of the title row. Shortcuts are changed in Settings › Shortcuts, and a conflict between two shortcuts is asked about before it is applied. <code>F1</code> moves the focus to the balloon of the running tutorial.</p></div><!-- /md --></details>
+    <details class="g-seccion" id="g-avisos" data-buscar-item=""><summary><span data-titulo-md="guia:avisos">Warnings</span></summary><!-- md guia:avisos --><div class="md"><p>The <strong>Warnings</strong> tab, on the right rail, lists what is happening with the circuit right now and carries a number in the color of the most serious warning. A red warning prevents simulating, such as a missing ground: pressing F5 opens the tab. A yellow one warns without preventing anything, such as a part that exceeds its maximum. A gray one points out a difference between the breadboard and the schematic, or a part that exists only on the breadboard. With the breadboard as the simulation source, the red warnings are those of what is assembled. Hovering over a card highlights its place on the canvas and a click fits it in view. Only the current state is shown: when you fix the cause, the warning disappears.</p></div><!-- /md --></details>
+    <details class="g-seccion" id="g-archivos" data-buscar-item=""><summary><span data-titulo-md="guia:archivos">Files</span></summary><!-- md guia:archivos --><div class="md"><p>Circuits are saved as <code>.kir</code>, which open with a double click from the file explorer. Kirchi keeps backups and a journal to recover your work after an unexpected close. <strong>Export image</strong> (title row) produces SVG, PNG and PDF, with a white background by default and the option to export only the selection.</p></div><!-- /md --></details>
+    <details class="g-seccion" id="g-plantillas-y-calculadoras" data-buscar-item=""><summary><span data-titulo-md="guia:plantillas-y-calculadoras">Templates and calculators</span></summary><!-- md guia:plantillas-y-calculadoras --><div class="md"><ul><li><strong>Templates.</strong> Select part of the circuit and choose “Save as template” in Home › File. To place it, open the Templates panel and click on the canvas. Kirchi includes fifteen, such as the divider, the LED with resistor, the 555 astable, filters, the discrete H-bridge and a 0 to 99 counter with displays.</li><li><strong>Calculators.</strong> Six calculators (voltage divider, LED with resistor, filters, 555 astable, 555 monostable and amplifier) give standard values and show the equation with the substitution. <strong>Build circuit</strong> leaves the circuit ready to place with one click.</li></ul></div><!-- /md --></details>
+    <details class="g-seccion" id="g-asistente" data-buscar-item=""><summary><span data-titulo-md="guia:asistente">Assistant</span></summary><!-- md guia:asistente --><div class="md"><p>An AI assistant (Claude Desktop, Claude Code or any MCP client) can work on the circuit you have open. It is turned off until you activate it, and Kirchi does not connect to the internet.</p><ol><li>Open Settings › Assistant and turn on “Allow an assistant to control Kirchi”.</li><li>Click “Copy the assistant settings” and paste the text into the client's settings; the tab status reads “Ready. Write to the assistant from your client.” With the Windows installer it carries the full path to Kirchi, and with the Microsoft Store the <code>kirchi</code> alias.</li><li>Write to it directly in your client, in plain words. It can place parts, wire, read the breadboard state and build it, change values, simulate, read measurements, use templates and calculators, import a Falstad, LTspice, SPICE, KiCad or Proteus circuit that you leave in its folder, run and save analyses with traces by pin, and export the image or the plot.</li></ol><p>While it works, the title row shows which assistant is connected and a button to disconnect it. Each of its steps is undone with Ctrl+Z and stays in the undo history. A new circuit from the assistant opens in its own window, and what you have open is edited there in plain sight. Its files are in the assistant folder (Documents\Kirchi\Asistente), which you can change or reset in the same tab, and they are saved by themselves after each change. If an open file changes outside Kirchi, a notice offers “Reload” or “Keep mine”. If you disconnect, the assistant does not come back until you turn the permission off and on.</p></div><!-- /md --></details>
+    <details class="g-seccion" id="g-la-ventana" data-buscar-item=""><summary><span data-titulo-md="guia:la-ventana">The window</span></summary><!-- md guia:la-ventana --><div class="md"><p>At the top is the title row and, below it, the ribbon with four tabs. The title row holds the file name, Save, Export, Undo and Redo, the command search (<code>Ctrl+K</code>) and three labeled blocks: <strong>Simulate</strong> (Simulate and Stop), <strong>Record</strong> (Record, Pause and Stop recording) and <strong>Show</strong> (Voltages and Current). This way you can simulate, record and show voltages with the ribbon folded and from any tab.</p><ul><li><strong>Home</strong> gathers the work of each session in groups: File, Edit, Place, Instruments (multimeter, oscilloscope, generator and variable power supply) and Time (speed, slower, faster, Step and Step back). With the breadboard view a Breadboard group also appears. The ribbon follows the view that has focus: in Schematic, Place offers Part, Shape, Power, Ground, Note and Net label; in Breadboard it offers Part, Breadboard, Power, Ground, Note and Wire. The arrow at the far right of the tab row folds the ribbon.</li><li><strong>Analyze</strong> has the six analyses as buttons, with Run and Cancel to their right, and the groups Results (Plots, Export CSV and Cursors), Reading instruments (Oscilloscope, Measurements and Warnings) and Panel and calculators.</li><li><strong>View</strong> has five groups: Zoom, Panels, Animation, Canvas and Window.</li><li><strong>Help</strong> has four groups: Learn (the “Learn Kirchi” tutorial, this guide and the guide for making a board), Kirchi (What's new, Check for updates, which opens the download page, and About), Help us (send a suggestion or report a bug: a dialog lets you copy the email address or open the message in Gmail, Outlook web or your mail app; and “Support Kirchi”, a voluntary contribution that unlocks nothing) and Community (YouTube, TikTok and the Kirchi page). This guide and the changelog open inside Kirchi, without internet and in the language of the app. Links to external sites open in the system browser only when you click them; Kirchi does not connect to the internet on its own.</li></ul><p>On the left there is a rail for placing things (Library, Templates and Calculators). On the right there is another one to see how the circuit works (Inspector, Measurements, Project and Warnings). At the bottom, the instrument bottom panel has the Oscilloscope and the analysis Plots. Above the canvas, the Schematic, Breadboard and Both tabs change the view and the ribbon (see the Breadboard section). All panels open and fold from View › Panels. <code>Ctrl+K</code> searches any command by name.</p></div><!-- /md --></details>
+    <details class="g-seccion" id="g-datos-de-la-pieza" data-buscar-item=""><summary><span data-titulo-md="guia:datos-de-la-pieza">Part data</span></summary><!-- md guia:datos-de-la-pieza --><div class="md"><p>When you select a part, the inspector shows a “Part data” section with the package, a table with the number, name and note of each pin, the footprint, the part number and the link to the datasheet. They change when you pick another model or presentation (a 2N3904 and a TIP31 have different packages). A datum not yet checked against a source carries the “unverified” mark.</p><p>“Copy” puts the footprint on the clipboard. “Open” takes you to the datasheet or the LCSC part page in the system browser, only when you click it and never on its own. With the live preview running the section stays available.</p><p>The assistant queries the same data with the <code>datos_pieza</code> tool: package, pins, LCSC part number with its mark, datasheet and equivalents.</p><p>A circuit stores the list of what it needs. If you open it in a version of Kirchi that lacks a part or a model, a notice names it, it is kept when saving and it can be simulated once you update.</p><h4>Parts</h4><p>There are 156 parts in nine categories. The Library groups them in collapsible groups, with their count, in the categories Passives, Sources, Semiconductors, Switches, Digital, Integrated circuits and Electromechanical (where the connectors are), and remembers which ones you left closed. Indicators and Instruments are flat lists.</p><ul><li><strong>Gates.</strong> AND, OR, NAND, NOR, XOR and XNOR with 2 to 8 inputs (the Inputs setting is in the inspector and in the double-click editor), 74HC14 Schmitt inverter and 74HC125 tri-state buffer, whose outputs can share a net.</li><li><strong>MSI logic</strong> (74HC and 74LS): decoders 138, 139, 7447 and CD4028, multiplexers 151, 153 and 157, priority encoder 148, adder 283, magnitude comparator 85, buffer 244, transceiver 245, counters 161, 163, 190 and 193, CD4017 Johnson counter and shift registers 74164 (serial in, parallel out), 74165 (parallel load) and 74595 (with storage and tri-state outputs).</li><li><strong>Semiconductors.</strong> N and P channel JFETs, IGBT, 2N2646 UJT, and the models BC337, BC327, 2N5551, 2N5401 and 2N3055.</li><li><strong>Sources.</strong> Voltage-controlled and current-controlled (E, G, H and F) and the piecewise voltage source (PWL), which draws its waveform in miniature.</li><li><strong>Sensors.</strong> NTC and PTC thermistors, photoresistors, LM35 and TMP36.</li><li><strong>Integrated circuits.</strong> 4N25 and PC817 optocouplers, TL431 and LM4040 references, INA128 instrumentation amplifier, LM386 audio amplifier, 7809, 7815, 7912 and 7915 regulators, MCP6002 and OP27 amplifiers, LM339 comparator and L298 H-bridge.</li><li><strong>Converters.</strong> ADC0804 (8-bit successive-approximation A/D) and DAC0808 (8-bit D/A with current output). Warnings flags it if a DAC input goes more than a microsecond without a defined level.</li><li><strong>Switches and keypads.</strong> 4 and 8-position DIP switches, and 4x4 and 4x3 matrix keypads. With the live preview running, a click on a DIP lever or on a keypad key moves its contacts, and the computer keys operate the selected keypad (each click is one undo step).</li><li><strong>Motors.</strong> 28BYJ-48 (unipolar) and 17HS4401 (bipolar) stepper motors, with the angle and the steps in Measurements.</li><li><strong>Instruments.</strong> Logic probe, which lights its high and low lights according to the level it touches.</li></ul><p>In the search, <code>bc</code> suggests BC337 and BC547.</p></div><!-- /md --></details>
+    <details class="g-seccion" id="g-chips-de-varias-unidades" data-buscar-item=""><summary><span data-titulo-md="guia:chips-de-varias-unidades">Multi-unit chips</span></summary><!-- md guia:chips-de-varias-unidades --><div class="md"><p>An integrated circuit with several units, like a 74HC00, is placed by units: the first part takes the first free package (U1A), the next one goes into the following unit (U1B) and so on until it is full. In the inspector, the Unit selector changes which one the part corresponds to and disables the occupied ones. Changing the name of the package changes it in all its units.</p><p>The Project panel lists the packages. The power pins that the units of a package share join by themselves, and if they end up in different nets the simulation warns.</p></div><!-- /md --></details>
+    <details class="g-seccion" id="g-numeros-de-pin" data-buscar-item=""><summary><span data-titulo-md="guia:numeros-de-pin">Pin numbers</span></summary><!-- md guia:numeros-de-pin --><div class="md"><p>View › Pin numbers draws the number of each pin of the chips, according to its unit and its family. It is shown by default. The exported file carries them only if they are visible.</p></div><!-- /md --></details>
+    <details class="g-seccion" id="g-texto-y-tamanos" data-buscar-item=""><summary><span data-titulo-md="guia:texto-y-tamanos">Text and sizes</span></summary><!-- md guia:texto-y-tamanos --><div class="md"><p>The text size of a note or label is typed and shown in points (pt); the default is 5.7 pt and the range goes from 2.8 to 56.7 pt. The “Text size” slider of the export dialogs changes all the text of the figure at once.</p><p>The dialogs for exporting a plot or a capture remember what you adjusted while the data stays the same. “Reset” returns them to their default values.</p></div><!-- /md --></details>
+  </div>
+</div></section>
+</main>
+
+<!-- pie:inicio -->
+<footer class="pie"><div class="ancho pie-in">
+  <div class="pie-marca">
+    <p class="marca"><img src="../img/icono.svg" alt="" width="28" height="28"><span>Kirchi</span></p>
+    <p>Made by Misael Saúl Avila López. Free, offline circuit simulator.</p>
+  </div>
+  <div>
+    <h2>Follow</h2>
+    <ul class="pie-lista">
+      <li><a href="https://www.youtube.com/@MisaelAvila49"><i data-i="video"></i>YouTube</a></li>
+      <li><a href="https://www.tiktok.com/@misael_avila.49"><i data-i="nota"></i>TikTok</a></li>
+      <li><a href="https://github.com/MisaelAvila49"><i data-i="codigo"></i>GitHub</a></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Legal</h2>
+    <ul class="pie-lista">
+      <li><a href="https://github.com/MisaelAvila49/Kirchi/blob/main/LICENSE">Terms of use</a></li>
+      <li><a href="privacidad">Privacy</a></li>
+      <li><a href="licencias">Licenses</a></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Something wrong?</h2>
+    <p>Write to <span class="mono">misaelavila49@gmail.com</span> or leave a <a href="suggestions">suggestion</a>.</p>
+  </div>
+</div></footer>
+<!-- pie:fin -->
+
+<script src="../js/iconos.js"></script>
+<script type="module" src="../js/guia.js"></script>
+<script src="../js/menu.js"></script>
+
+
+</body></html>

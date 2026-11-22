@@ -3,10 +3,12 @@
 const TEXTOS = {
   es: { pausar_mov: "Pausar movimiento", reanudar_mov: "Reanudar movimiento",
         ampliar: "Ampliar la captura", sigue: "Sigue: ", car_pausar: "Pausar el carrusel", car_reanudar: "Reanudar el carrusel", cons_pausar: "Pausar las funciones", cons_reanudar: "Reanudar las funciones", video_play: "Reproducir el video", video_pausa: "Pausar el video", para: "Descargar para ", tambien: "También para", version: "Versión ",
-        os_windows: "Windows 10 y 11 · Microsoft Store", os_macos: "macOS · dmg universal", os_linux: "Linux · AppImage" },
+        os_windows: "Windows 10 y 11 · Microsoft Store", os_macos: "macOS · dmg universal", os_linux: "Linux · AppImage",
+        detectado: "Se detectó {so} en este equipo: va primero." },
   en: { pausar_mov: "Pause motion", reanudar_mov: "Resume motion",
         ampliar: "Enlarge the screenshot", sigue: "Next: ", car_pausar: "Pause the carousel", car_reanudar: "Resume the carousel", cons_pausar: "Pause the features", cons_reanudar: "Resume the features", video_play: "Play the video", video_pausa: "Pause the video", para: "Download for ", tambien: "Also for", version: "Version ",
-        os_windows: "Windows 10 and 11 · Microsoft Store", os_macos: "macOS · universal dmg", os_linux: "Linux · AppImage" },
+        os_windows: "Windows 10 and 11 · Microsoft Store", os_macos: "macOS · universal dmg", os_linux: "Linux · AppImage",
+        detectado: "{so} detected on this computer: it comes first." },
 };
 const raiz = document.documentElement;
 const oyentes = [];

@@ -1,5 +1,6 @@
-// Kirchi, página de descarga: selector de sistema, enlaces directos a los instaladores,
-// barra fija en el celular, ampliar capturas y tráiler de fachada. Sin listeners de scroll.
+// Kirchi: selector de sistema, enlaces directos a los instaladores, barra fija en el celular, ampliar capturas y videos de
+// fachada. Lo usan Inicio (y sus copias de sección) y Descargar; cada parte se salta si su página no tiene los elementos.
+// Sin listeners de scroll.
 import { t, alCambiar } from "./idioma.js";
 import "./trailer.js";
 
@@ -20,18 +21,22 @@ function pintarVersion() {
 let pausaGlobal = REDUCIR;
 const botonMov = document.getElementById("boton-movimiento");
 function pintarPausa() {
+  if (!botonMov) return;
   botonMov.setAttribute("aria-pressed", String(pausaGlobal));
   botonMov.setAttribute("aria-label", pausaGlobal ? t("reanudar_mov") : t("pausar_mov"));
   raiz.classList.toggle("pausado", pausaGlobal);
   document.dispatchEvent(new Event("kirchi-pausa"));
 }
-botonMov.addEventListener("click", () => { pausaGlobal = !pausaGlobal; pintarPausa(); });
+if (botonMov) botonMov.addEventListener("click", () => { pausaGlobal = !pausaGlobal; pintarPausa(); });
 
 /* Sistema: detectado por el navegador y elegible en el panel de la portada */
 const NOMBRE = { windows: "Windows", macos: "macOS", linux: "Linux" };
 const SUFIJO = { macos: "-macOS.dmg", linux: "-Linux.AppImage" };
 const ua = `${(navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || ""} ${navigator.userAgent}`;
 let sistema = /Mac/i.test(ua) && !/iPhone|iPad/i.test(ua) ? "macos" : /Linux|X11/i.test(ua) && !/Android/i.test(ua) ? "linux" : "windows";
+const detectado = sistema;
+// En Descargar, la tarjeta del sistema detectado va primero (solo al cargar: elegir otro no reacomoda las tarjetas).
+document.querySelectorAll(`[data-os-actual="${detectado}"]`).forEach((e) => e.classList.add("detectado"));
 const tiendaLista = !/^\[/.test(CFG.TIENDA);
 let assets = [];
 function enlace(so) {
@@ -54,6 +59,7 @@ function pintarSistema() {
   });
   $$("[data-os-actual]").forEach((e) => e.classList.toggle("actual", e.dataset.osActual === sistema));
   $$("[data-os]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.os === sistema)));
+  $$(".js-detectado").forEach((e) => { e.textContent = t("detectado").replace("{so}", NOMBRE[detectado]); });
 }
 /* Una sola elección de sistema para la portada y para «Descargar»: un estado (sistema) y un evento. */
 document.addEventListener("kirchi-sistema", pintarSistema);
@@ -87,13 +93,17 @@ fetch(`https://api.github.com/repos/${CFG.REPO}/releases/latest`, { headers: { A
   .catch(() => { /* sin red o sin límite de la API: los enlaces quedan en la página de versiones */ });
 
 /* Barra fija en el celular al salir de la portada */
-const fija = document.getElementById("cta-fija");
-let enPortada = true, enDescargas = false;
-const actualizarFija = () => { fija.hidden = enPortada || enDescargas; };
-new IntersectionObserver(([e]) => { enPortada = e.isIntersecting || e.boundingClientRect.top > 0; actualizarFija(); }).observe(document.getElementById("inicio"));
-new IntersectionObserver(([e]) => { enDescargas = e.isIntersecting; actualizarFija(); }).observe(document.getElementById("descargas"));
+// Se esconde en la portada y en la franja final, que ya lleva Descargar.
+const fija = document.getElementById("cta-fija"), portada = document.getElementById("inicio"), final = document.getElementById("siguiente");
+if (fija && portada) {
+  let enPortada = true, enFinal = false;
+  const actualizarFija = () => { fija.hidden = enPortada || enFinal; };
+  new IntersectionObserver(([e]) => { enPortada = e.isIntersecting || e.boundingClientRect.top > 0; actualizarFija(); }).observe(portada);
+  if (final) new IntersectionObserver(([e]) => { enFinal = e.isIntersecting; actualizarFija(); }).observe(final);
+}
 
 /* Ampliar una captura: capa propia (no <dialog>) que cierra con el botón visible, con Esc y con un clic fuera de la imagen. */
+if (document.getElementById("lupa")) {
 const lupa = document.getElementById("lupa"), lupaImg = document.getElementById("lupa-img"), lupaCuerpo = document.getElementById("lupa-cuerpo");
 const lupaCerrar = document.getElementById("lupa-cerrar");
 let origen = null;
@@ -155,3 +165,4 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") { e.preventDefault(); cerrarLupa(); }
   else if (e.key === "Tab") { e.preventDefault(); lupaCerrar.focus(); }
 });
+}

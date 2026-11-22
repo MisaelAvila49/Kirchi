@@ -1,17 +1,17 @@
-// Botones de apoyo de los proveedores que tienen enlace en config.js; los usa la sección Participa de la página principal.
+// Botones de apoyo de los proveedores que tienen enlace en config.js; los usa la página Apoya. Cada uno lleva su ícono y su color.
 import { aplicar } from "./idioma.js";
 const PROVEEDORES = [
-  ["paypal", "PayPal", "Aportación única", "One-time contribution", "tarjeta"],
-  ["mercadoPago", "Mercado Pago", "Desde México", "From Mexico", "moneda"],
-  ["githubSponsors", "GitHub Sponsors", "Única o mensual", "One-time or monthly", "apoyo"],
+  ["paypal", "PayPal", "Aportación única", "One-time contribution", "tarjeta", "k2"],
+  ["mercadoPago", "Mercado Pago", "Desde México", "From Mexico", "moneda", "k3"],
+  ["githubSponsors", "GitHub Sponsors", "Única o mensual", "One-time or monthly", "apoyo", "k4"],
 ];
 export function pintarProveedores(lista) {
   const apoyo = (window.KIRCHI && window.KIRCHI.APOYO) || {};
-  for (const [clave, texto, es, en, icono] of PROVEEDORES) {
+  for (const [clave, texto, es, en, icono, color] of PROVEEDORES) {
     if (!apoyo[clave]) continue;
     const li = document.createElement("li");
     const a = document.createElement("a");
-    a.className = "apoyo-op";
+    a.className = "apoyo-op " + color;
     a.href = apoyo[clave];
     a.rel = "noopener";
     const i = document.createElement("i");

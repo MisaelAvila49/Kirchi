@@ -3,8 +3,8 @@
 // un IntersectionObserver vigila un punto en el centro de cada bloque y una franja alrededor de la línea de lectura: el centro del espacio visible bajo la cabecera,
 // a unos 30 px del centro de la pantalla.
 // En la historia de Novedades (hist-zoom, imagen fija con tarjetas que pasan) manda otra regla, la de los BORDES: bajando, el paso nuevo
-// se activa cuando el borde de abajo de su tarjeta llega al borde de abajo de la imagen; subiendo, cuando el borde de arriba de la tarjeta
-// llega al borde de arriba de la imagen. Dos centinelas por tarjeta y dos IntersectionObserver con la imagen fija como línea.
+// se activa cuando el borde de ARRIBA de su tarjeta llega al borde de abajo de la imagen (antes de encimarse); subiendo, el de la tarjeta anterior
+// cuando su borde de ABAJO llega al borde de arriba de la imagen. Dos centinelas por tarjeta y dos IntersectionObserver con la imagen fija como línea.
 // Sin listeners de scroll y sin secuestrar el desplazamiento.
 // «Sin animación» pone cada figura debajo del texto de su paso, en el flujo normal; en pantallas angostas va siempre así.
 import "./video.js";
@@ -67,15 +67,15 @@ function historia(sec) {
       const io = new IntersectionObserver((es) => {
         if (primera) { primera = false; return; }
         const k = es.filter((e) => e.isIntersecting).map((e) => alEntrar.indexOf(e.target)).filter((i) => i >= 0);
-        if (k.length) entrar(alEntrar === infs ? Math.max(...k) : Math.min(...k));
+        if (k.length) entrar(alEntrar === sups ? Math.max(...k) : Math.min(...k));
       }, { rootMargin: region });
       alEntrar.forEach((x) => io.observe(x));
       return io;
     };
-    // Bajando: el borde de abajo de la tarjeta ya está por encima de B.
-    ioInf = nuevo(`${MAS}px 0px -${Math.max(0, Math.round(innerHeight - B))}px 0px`, infs);
-    // Subiendo: el borde de arriba de la tarjeta ya está por debajo de T.
-    ioSup = nuevo(`-${Math.round(T)}px 0px ${MAS}px 0px`, sups);
+    // Bajando: el borde de arriba de la tarjeta que entra ya está por encima de B (justo antes de encimarse con la imagen).
+    ioInf = nuevo(`${MAS}px 0px -${Math.max(0, Math.round(innerHeight - B))}px 0px`, sups);
+    // Subiendo: el borde de abajo de la tarjeta anterior ya está por debajo de T.
+    ioSup = nuevo(`-${Math.round(T)}px 0px ${MAS}px 0px`, infs);
   }
   function armarBanda() {
     if (ioBanda) ioBanda.disconnect();

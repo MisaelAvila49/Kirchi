@@ -40,7 +40,7 @@ function datos() {
     otro: opOtro.checked ? limpio('otro', 120) : '',
     falta: limpio('falta', 2000),
     kirchi: limpio('kirchi', 2000),
-    quien: limpio('quien', 60),
+    quien: limpio('quien', 60), // desplegable «¿Quién eres?» (antes botones de radio); vacío si no se elige
     correo: limpio('correo', 200),
     sitio: limpio('sitio', 200),
   };

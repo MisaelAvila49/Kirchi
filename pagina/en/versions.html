@@ -32,30 +32,31 @@
 </script>
 <link rel="stylesheet" href="../estilos.css">
 <link rel="stylesheet" href="../relato.css">
+<link rel="stylesheet" href="../paginas.css">
 <script src="../config.js"></script>
 <script src="../js/idioma-inicial.js"></script>
 </head>
 <body>
 <a class="salto" href="#contenido">Skip to content</a>
 
+<!-- cab:inicio -->
 <header class="cab"><div class="ancho cab-in">
   <a class="marca" href="./" aria-label="Kirchi, home"><img src="../img/icono.svg" alt="" width="32" height="32"><span>Kirchi</span></a>
-  <nav class="nav" aria-label="Sections">
-    <a href="trailer">Trailer</a>
-    <a href="features">Features</a>
-    <a href="whats-new">New in 3.2</a>
-    <a href="versions">Evolution</a>
-    <a href="get-involved">Get involved</a>
+  <nav class="nav" aria-label="Pages">
+    <a class="k1" href="./" aria-current="page">Home</a>
+    <a class="k3" href="whats-new">What's new</a>
+    <a class="k1" href="guide">Guide</a>
+    <a class="k2" href="suggestions">Suggestions</a>
+    <a class="k4" href="support">Support</a>
   </nav>
   <details class="menu-movil">
-    <summary class="mini">Sections</summary>
-    <nav class="menu-lista" aria-label="Sections">
-      <a href="./">Home</a>
-      <a href="trailer">Trailer</a>
-      <a href="features">Features</a>
-      <a href="whats-new">New in 3.2</a>
-      <a href="versions">Evolution</a>
-      <a href="get-involved">Get involved</a>
+    <summary class="mini">Menu</summary>
+    <nav class="menu-lista" aria-label="Pages">
+    <a class="k1" href="./" aria-current="page">Home</a>
+    <a class="k3" href="whats-new">What's new</a>
+    <a class="k1" href="guide">Guide</a>
+    <a class="k2" href="suggestions">Suggestions</a>
+    <a class="k4" href="support">Support</a>
     </nav>
   </details>
   <div class="ctrl">
@@ -66,6 +67,7 @@
     <a class="btn btn-cab" href="download"><i data-i="descargar"></i><span>Download</span></a>
   </div>
 </div></header>
+<!-- cab:fin -->
 
 <main id="contenido">
 <section class="hero" id="inicio">
@@ -81,7 +83,7 @@
       <h1 class="an marca-h1"><img src="../img/icono.svg" alt="" width="88" height="88"><span>Kirchi</span></h1>
       <p class="que an" style="--d:.08s">Free, offline circuit simulator</p>
       <p class="sub an" style="--d:.16s">Watch the voltage on every wire and the signal on a four-channel oscilloscope while it runs. Open your circuits from Proteus, LTspice, KiCad or Falstad. In English or Spanish, with no internet and no account.</p>
-      <p class="hero-acciones an" style="--d:.24s"><a class="btn-borde" id="cta-apoyo" href="get-involved"><i data-i="apoyo"></i><span>Support Kirchi</span></a></p>
+      <p class="hero-acciones an" style="--d:.24s"><a class="btn-borde" id="cta-apoyo" href="support"><i data-i="apoyo"></i><span>Support Kirchi</span></a></p>
     </div>
     <div class="instrumento an" style="--d:.2s" role="group" aria-label="Download panel">
       <div class="inst-cab mono"><span class="led"></span><span>KIRCHI <span data-version=""></span></span><span class="inst-der">Free · no account</span></div>
@@ -125,7 +127,7 @@
       <p class="trailer-aviso mono">Nothing loads from YouTube until you press play.</p>
       <p class="trailer-enlace"><a href="https://www.youtube.com/watch?v=X_N-icyevDk">Watch it on YouTube</a></p>
     </div>
-    <figure class="poster poster-d" id="trailer">
+    <figure class="poster poster-d" id="trailer" data-yt-es="jf7WSukPmgM" data-yt-en="X_N-icyevDk" data-yt-titulo-es="Novedades de Kirchi 3.2" data-yt-titulo-en="What's new in Kirchi 3.2">
       <img src="../img/trailer-en.webp" width="1280" height="720" alt="Cover of the Kirchi 3.2 what's new video: Breadboard, part two." loading="lazy">
       <a class="jugar" id="trailer-jugar" href="https://www.youtube.com/watch?v=X_N-icyevDk" role="button" aria-label="Play the trailer"><b><i data-i="reproducir"></i><span>Watch the trailer</span></b></a>
     </figure>
@@ -491,138 +493,20 @@
 </div>
 </section>
 
-<section class="desc-sec" id="descargas" aria-labelledby="t-desc"><div class="ancho">
-  <h2 class="titulo" id="t-desc"><span>Download Kirchi</span> <span class="mono v">v<span data-version-release=""></span></span></h2>
-  <p class="lead">Free and no account. Choose your system.</p>
-  <div class="os-lista">
-    <article class="os" id="windows" data-os-actual="windows">
-      <h3><button type="button" class="os-elegir" data-os="windows" aria-pressed="false"><i data-i="escritorio"></i><span>Windows</span><span class="os-marca mono">Chosen</span></button></h3>
-      <span class="etiqueta mono">Windows 10 and 11</span>
-      <p>The Microsoft Store installs and updates it by itself.</p>
-      <div class="fd-botones">
-        <a class="btn" data-tienda="" href="https://github.com/MisaelAvila49/Kirchi/releases/latest"><i data-i="descargar"></i> Microsoft Store</a>
-        <a class="btn-borde enlace-desc" data-sufijo="-Windows-instalador.exe" href="https://github.com/MisaelAvila49/Kirchi/releases/latest">Installer (.exe)</a>
-        <a class="btn-borde enlace-desc" data-sufijo="-Windows-portable.zip" href="https://github.com/MisaelAvila49/Kirchi/releases/latest">Portable (.zip)</a>
-      </div>
-      <details class="os-aviso"><summary>Security notice</summary><p>The installer is not signed with a paid certificate: SmartScreen warns about an unknown publisher. Click <span class="ui">More info</span> and <span class="ui">Run anyway</span>. The portable version runs without installing.</p></details>
-    </article>
-    <article class="os" id="macos" data-os-actual="macos">
-      <h3><button type="button" class="os-elegir" data-os="macos" aria-pressed="false"><i data-i="portatil"></i><span>macOS</span><span class="os-marca mono">Chosen</span></button></h3>
-      <span class="etiqueta mono">universal dmg</span>
-      <p>Drag Kirchi to Applications.</p>
-      <div class="fd-botones">
-        <a class="btn enlace-desc" data-sufijo="-macOS.dmg" href="https://github.com/MisaelAvila49/Kirchi/releases/latest"><i data-i="descargar"></i> <span>Download .dmg</span></a>
-      </div>
-      <details class="os-aviso"><summary>Security notice</summary><p>The app is not signed by Apple. The first time, right-click Kirchi › Open. If macOS cannot verify it, open System Settings › Privacy &amp; Security and click <span class="ui">Open Anyway</span>. If it says the app is damaged, run <span class="mono">xattr -cr /Applications/Kirchi.app</span> in Terminal.</p></details>
-    </article>
-    <article class="os" id="linux" data-os-actual="linux">
-      <h3><button type="button" class="os-elegir" data-os="linux" aria-pressed="false"><i data-i="terminal"></i><span>Linux</span><span class="os-marca mono">Chosen</span></button></h3>
-      <span class="etiqueta mono">AppImage and deb</span>
-      <p>The .deb package is for Debian and Ubuntu.</p>
-      <div class="fd-botones">
-        <a class="btn enlace-desc" data-sufijo="-Linux.AppImage" href="https://github.com/MisaelAvila49/Kirchi/releases/latest"><i data-i="descargar"></i> AppImage</a>
-        <a class="btn-borde enlace-desc" data-sufijo="-Linux.deb" href="https://github.com/MisaelAvila49/Kirchi/releases/latest">Package .deb</a>
-      </div>
-      <details class="os-aviso"><summary>Execute permission</summary><p>The AppImage needs execute permission: <span class="mono">chmod +x Kirchi-*-Linux.AppImage</span>.</p></details>
-    </article>
+<section class="siguiente" id="siguiente" aria-labelledby="t-siguiente"><div class="ancho siguiente-in">
+  <div>
+    <h2 id="t-siguiente">Kirchi grows with the people who use it</h2>
+    <p>Download it, tell me what your simulator is missing or support its development.</p>
   </div>
-</div></section>
-
-<section class="participa" id="participa" aria-label="Get involved"><div class="ancho part-in">
-  <div class="sug part-sug" id="sugerir">
-    <p class="rotulo k2"><i data-i="sugerencia"></i><span>Get involved · Suggestions</span></p>
-    <h2 id="t-sug" class="sug-titulo">What is your simulator missing?</h2>
-    <p class="lead">Kirchi grows with what the people who use it ask for. Tell me what gets in your way in the programs you use and what you would like to find in Kirchi.</p>
-    <ul class="sug-chips" aria-label="About this form">
-      <li class="mono">Two minutes</li>
-      <li class="mono">No account</li>
-      <li class="mono">Email optional</li>
-    </ul>
-    <div class="sug-caja">
-      <form id="form-sug" novalidate="">
-        <fieldset class="sug-grupo">
-          <legend>Which programs do you use or have you used?</legend>
-          <div class="sug-opciones">
-            <label class="sug-op"><input type="checkbox" name="programa" value="Proteus"><span>Proteus</span></label>
-            <label class="sug-op"><input type="checkbox" name="programa" value="KiCad"><span>KiCad</span></label>
-            <label class="sug-op"><input type="checkbox" name="programa" value="LTspice"><span>LTspice</span></label>
-            <label class="sug-op"><input type="checkbox" name="programa" value="Multisim"><span>Multisim</span></label>
-            <label class="sug-op"><input type="checkbox" name="programa" value="Tinkercad"><span>Tinkercad</span></label>
-            <label class="sug-op"><input type="checkbox" name="programa" value="Falstad"><span>Falstad</span></label>
-            <label class="sug-op"><input type="checkbox" name="programa" value="Otro" id="op-otro"><span>Other</span></label>
-          </div>
-          <label class="sug-otro" for="otro" hidden=""><span>Which one?</span><input type="text" id="otro" name="otro" maxlength="120" autocomplete="off"></label>
-        </fieldset>
-
-        <div class="sug-campo">
-          <label for="falta">What are those programs missing, or what do you dislike about them?</label>
-          <p class="sug-ayuda" id="ayuda-falta">For example: that you have to pay, that you cannot see the current flow, that a part is missing.</p>
-          <textarea id="falta" name="falta" rows="4" maxlength="2000" aria-describedby="ayuda-falta"></textarea>
-        </div>
-
-        <div class="sug-campo">
-          <label for="kirchi">What would you like Kirchi to have?</label>
-          <p class="sug-ayuda" id="ayuda-kirchi">A part, a feature, a kind of analysis, anything.</p>
-          <textarea id="kirchi" name="kirchi" rows="4" maxlength="2000" aria-describedby="ayuda-kirchi"></textarea>
-        </div>
-
-        <fieldset class="sug-grupo">
-          <legend>Who are you?</legend>
-          <div class="sug-opciones">
-            <label class="sug-op"><input type="radio" name="quien" value="Estudiante"><span>Student</span></label>
-            <label class="sug-op"><input type="radio" name="quien" value="Docente"><span>Teacher</span></label>
-            <label class="sug-op"><input type="radio" name="quien" value="Trabajo en electrónica"><span>I work in electronics</span></label>
-            <label class="sug-op"><input type="radio" name="quien" value="Por gusto"><span>Just for fun</span></label>
-            <label class="sug-op"><input type="radio" name="quien" value="Otro"><span>Other</span></label>
-          </div>
-        </fieldset>
-
-        <div class="sug-campo">
-          <label for="correo">Email (optional)</label>
-          <p class="sug-ayuda" id="ayuda-correo">Only to let you know when what you asked for is out.</p>
-          <input type="email" id="correo" name="correo" maxlength="200" autocomplete="email" aria-describedby="ayuda-correo">
-        </div>
-
-        <div class="sug-trampa" aria-hidden="true"><label for="sitio">Sitio web</label><input type="text" id="sitio" name="sitio" tabindex="-1" autocomplete="off"></div>
-
-        <p class="sug-estado" id="estado" role="status" aria-live="polite"></p>
-        <button class="btn sug-enviar" type="submit" id="enviar"><span>Send suggestion</span></button>
-        <p class="sug-nota">Answers are saved in a private spreadsheet that only the author reads. The email is optional and is not shared with anyone.</p>
-      </form>
-
-      <div class="sug-gracias" id="gracias" hidden="" tabindex="-1">
-        <p class="sug-gracias-titulo">Thank you, your suggestion arrived.</p>
-        <p>If you left your email, I will write to you when what you asked for is out.</p>
-        <div class="sug-gracias-acciones">
-          <button class="btn-borde" type="button" id="otra">Send another</button>
-          <a class="btn-borde" href="./">Back to home</a>
-          <a class="btn" href="download"><span>Download Kirchi</span></a>
-        </div>
-      </div>
-    </div>
-    <p class="sug-por-que">I read every answer, and they help me decide what comes next in each version.</p>
+  <div class="siguiente-acciones">
+    <a class="btn" href="download"><i data-i="descargar"></i><span>Download Kirchi</span></a>
+    <a class="btn-borde k2" href="suggestions"><i data-i="sugerencia"></i><span>Leave a suggestion</span></a>
+    <a class="btn-borde k4" href="support"><i data-i="apoyo"></i><span>Support Kirchi</span></a>
   </div>
-  <div class="part-apoyo" id="apoyar">
-    <p class="rotulo k4"><i data-i="apoyo"></i><span>Get involved · Voluntary support</span></p>
-    <h2 id="t-apoyar" class="sug-titulo">Help keep Kirchi going</h2>
-    <p class="lead">Kirchi is free and you can use all of it without paying anything. If it is useful to you, you can contribute so it keeps being maintained.</p>
-    <ul class="sug-chips apoyo-chips" aria-label="What your support means">
-      <li class="mono">Optional</li>
-      <li class="mono">Unlocks nothing</li>
-      <li class="mono">No account needed</li>
-    </ul>
-    <p class="apoyo-caja-titulo">Choose how to contribute</p>
-    <ul class="apoyo-lista" id="proveedores"></ul>
-    <p class="apoyo-nota">Each provider charges its own fees and handles your data under its own terms. Kirchi does not receive or store your payment data.</p>
-    <p class="sug-por-que">Your contribution pays for time to maintain Kirchi and build new versions, and for services it may need, such as cloud features in the future.</p>
-  </div>
-  <script type="module">
-    import { pintarProveedores } from "../js/proveedores.js";
-    pintarProveedores(document.getElementById("proveedores"));
-  </script>
 </div></section>
 </main>
 
+<!-- pie:inicio -->
 <footer class="pie"><div class="ancho pie-in">
   <div class="pie-marca">
     <p class="marca"><img src="../img/icono.svg" alt="" width="28" height="28"><span>Kirchi</span></p>
@@ -646,23 +530,23 @@
   </div>
   <div>
     <h2>Something wrong?</h2>
-    <p>Write to <span class="mono">misaelavila49@gmail.com</span> or leave a <a href="get-involved">suggestion</a>.</p>
+    <p>Write to <span class="mono">misaelavila49@gmail.com</span> or leave a <a href="suggestions">suggestion</a>.</p>
   </div>
 </div></footer>
+<!-- pie:fin -->
 
 <div class="lupa" id="lupa" role="dialog" aria-modal="true" aria-label="Enlarged screenshot" hidden="">
   <button class="lupa-cerrar btn" type="button" id="lupa-cerrar">Close</button>
   <div class="lupa-cuerpo" id="lupa-cuerpo"><img id="lupa-img" alt="" width="2400" height="1351"></div>
 </div>
 
-<div class="cta-fija" id="cta-fija" hidden=""><a class="btn js-dl" href="download">Download Kirchi</a><a class="btn-borde" href="get-involved">Get involved</a></div>
+<div class="cta-fija" id="cta-fija" hidden=""><a class="btn js-dl" href="download">Download Kirchi</a><a class="btn-borde" href="suggestions">Suggestions</a></div>
 
 <script src="../js/iconos.js"></script>
 <script type="module" src="../js/principal.js"></script>
 <script type="module" src="../js/historias.js"></script>
 <script type="module" src="../js/consola.js"></script>
 <script type="module" src="../js/recorrido.js"></script>
-<script type="module" src="../js/sugerencias.js"></script>
 <script type="module" src="../js/rutas.js"></script>
 <script src="../js/menu.js"></script>
 

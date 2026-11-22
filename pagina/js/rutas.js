@@ -1,13 +1,18 @@
-// Direcciones limpias para las secciones de la principal: kirchi.app/funciones en vez de kirchi.app/#uso.
+// Direcciones limpias para las secciones de Inicio: kirchi.app/funciones en vez de kirchi.app/#uso. Solo corre en Inicio y sus copias.
 // Cada dirección es una copia de la principal (la genera scripts/pagina-idiomas.mjs) con data-seccion; al abrirla se baja a su sección.
 // Dentro de la página, los enlaces a esas direcciones bajan sin recargar y cambian la dirección con history.pushState.
-// Los enlaces viejos con # siguen funcionando y se cambian a la dirección limpia.
+// Los enlaces viejos con # siguen funcionando: los de una sección de Inicio se cambian a la dirección limpia y los de lo que
+// ahora es otra página (#descargas, #participa, #sugerir, #apoyar) llevan a esa página.
+// Novedades, Descargar, Sugerencias y Apoya son páginas propias: sus enlaces navegan como cualquier otro.
 const en = document.documentElement.lang === 'en';
 const RUTAS = en
-  ? { '': 'inicio', trailer: 'trailer-sec', features: 'uso', 'whats-new': 'nuevo', versions: 'crecimiento', download: 'descargas', 'get-involved': 'participa', suggestions: 'participa', sugerencias: 'participa', support: 'participa', apoyar: 'participa' }
-  : { '': 'inicio', trailer: 'trailer-sec', funciones: 'uso', novedades: 'nuevo', versiones: 'crecimiento', descargar: 'descargas', participa: 'participa', sugerencias: 'participa', apoyar: 'participa' };
-// La ruta de cada sección es la primera que se escribe arriba; las demás (suggestions, sugerencias, support, apoyar) son alias de enlaces viejos y bajan a la misma sección.
-const DE_SECCION = Object.fromEntries(Object.entries(RUTAS).reverse().map(([r, id]) => [id, r]));
+  ? { '': 'inicio', trailer: 'trailer-sec', features: 'uso', versions: 'crecimiento' }
+  : { '': 'inicio', trailer: 'trailer-sec', funciones: 'uso', versiones: 'crecimiento' };
+const DE_SECCION = Object.fromEntries(Object.entries(RUTAS).map(([r, id]) => [id, r]));
+const MUDADAS = en
+  ? { descargas: 'download', windows: 'download#windows', macos: 'download#macos', linux: 'download#linux', participa: 'suggestions', sugerir: 'suggestions', apoyar: 'support' }
+  : { descargas: 'descargar', windows: 'descargar#windows', macos: 'descargar#macos', linux: 'descargar#linux', participa: 'sugerencias', sugerir: 'sugerencias', apoyar: 'apoyar' };
+if (MUDADAS[location.hash.slice(1)]) location.replace(location.pathname.replace(/[^/]*$/, '') + MUDADAS[location.hash.slice(1)]);
 const REDUCIR = matchMedia('(prefers-reduced-motion: reduce)');
 
 const ultimo = (ruta) => ruta.replace(/\/$/, '').split('/').pop().replace(/\.html$/, '').replace(/^index$/, '');
@@ -64,11 +69,12 @@ if (inicial && (!location.hash || location.hash === '#' + inicial)) {
   if (document.fonts) document.fonts.ready.then(otraVez);
 }
 
-// Marca en la barra (y en el menú del celular) la sección que se está viendo: la que cruza una línea cerca del tercio superior
-// de la ventana, bajo la cabecera. aria-current="location" (no "page"). Solo la marca: la dirección cambia únicamente al hacer clic.
+// Marca la sección de Inicio que se está viendo en los enlaces de sección que haya dentro de la página ([data-secciones] a), nunca en
+// la barra, que marca la página con aria-current="page". La sección es la que cruza una línea cerca del tercio superior de la ventana,
+// bajo la cabecera, y se marca con aria-current="location". Solo la marca: la dirección cambia únicamente al hacer clic.
 // Un IntersectionObserver vigila una franja de 2 px en esa línea; se rearma al cambiar el tamaño de la ventana o de la cabecera.
 (function () {
-  const enlaces = [...document.querySelectorAll(".nav a[href], .menu-lista a[href]")].map((a) => {
+  const enlaces = [...document.querySelectorAll("main [data-secciones] a[href]")].map((a) => {
     const u = new URL(a.href, location.href);
     return { a, id: u.origin === location.origin && !u.hash ? RUTAS[ultimo(u.pathname)] : undefined };
   }).filter((x) => x.id && x.id !== "inicio");
