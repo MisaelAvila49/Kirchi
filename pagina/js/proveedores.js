@@ -1,19 +1,21 @@
-// Botones de apoyo de los proveedores que tienen enlace en config.js; los usan la página principal y apoyar.html.
+// Botones de apoyo de los proveedores que tienen enlace en config.js; los usa la sección Participa de la página principal.
 import { aplicar } from "./idioma.js";
 const PROVEEDORES = [
-  ["paypal", "PayPal", "Aportación única", "One-time contribution"],
-  ["mercadoPago", "Mercado Pago", "Desde México", "From Mexico"],
-  ["githubSponsors", "GitHub Sponsors", "Única o mensual", "One-time or monthly"],
+  ["paypal", "PayPal", "Aportación única", "One-time contribution", "tarjeta"],
+  ["mercadoPago", "Mercado Pago", "Desde México", "From Mexico", "moneda"],
+  ["githubSponsors", "GitHub Sponsors", "Única o mensual", "One-time or monthly", "apoyo"],
 ];
 export function pintarProveedores(lista) {
   const apoyo = (window.KIRCHI && window.KIRCHI.APOYO) || {};
-  for (const [clave, texto, es, en] of PROVEEDORES) {
+  for (const [clave, texto, es, en, icono] of PROVEEDORES) {
     if (!apoyo[clave]) continue;
     const li = document.createElement("li");
     const a = document.createElement("a");
     a.className = "apoyo-op";
     a.href = apoyo[clave];
     a.rel = "noopener";
+    const i = document.createElement("i");
+    i.dataset.i = icono;
     const n = document.createElement("span");
     n.className = "apoyo-op-nombre";
     n.textContent = texto;
@@ -25,10 +27,11 @@ export function pintarProveedores(lista) {
     f.className = "apoyo-op-flecha";
     f.setAttribute("aria-hidden", "true");
     f.textContent = "\u2192";
-    a.append(n, d, f);
+    a.append(i, n, d, f);
     li.append(a);
     lista.append(li);
   }
+  if (window.pintarIconos) window.pintarIconos(lista);
   aplicar();
   return lista.children.length;
 }

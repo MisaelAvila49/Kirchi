@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en" data-tema="oscuro" data-otra-pagina="../licencias"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kirchi licenses and terms of use</title>
+<meta name="description" content="Kirchi is free to use under its terms of use. Third-party licenses: ngspice, Electron, libraries and typefaces, and where to get the source code.">
+<!-- seo:inicio -->
+<link rel="canonical" href="https://kirchi.app/en/licencias">
+<link rel="alternate" hreflang="es" href="https://kirchi.app/licencias">
+<link rel="alternate" hreflang="en" href="https://kirchi.app/en/licencias">
+<link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/licencias">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kirchi">
+<meta property="og:title" content="Kirchi licenses and terms of use">
+<meta property="og:description" content="Kirchi is free to use under its terms of use. Third-party licenses: ngspice, Electron, libraries and typefaces, and where to get the source code.">
+<meta property="og:url" content="https://kirchi.app/en/licencias">
+<meta property="og:image" content="https://kirchi.app/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kirchi, circuit simulator: Build step by step marking a wire on the breadboard.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:fin -->
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../img/icono-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="../img/icono-180.png">
+<link rel="stylesheet" href="../estilos.css">
+<script src="../config.js"></script>
+<script src="../js/idioma-inicial.js"></script>
+</head>
+<body>
+<a class="salto" href="#contenido">Skip to content</a>
+
+<header class="cab"><div class="ancho cab-in">
+  <a class="marca" href="./" aria-label="Kirchi, home page"><img src="../img/icono.svg" alt="" width="32" height="32"><span>Kirchi</span></a>
+  <nav class="nav" aria-label="Sections">
+    <a href="trailer">Trailer</a>
+    <a href="features">Features</a>
+    <a href="whats-new">New in 3.2</a>
+    <a href="versions">Evolution</a>
+    <a href="get-involved">Get involved</a>
+  </nav>
+  <details class="menu-movil">
+    <summary class="mini">Sections</summary>
+    <nav class="menu-lista" aria-label="Sections">
+      <a href="./">Home</a>
+      <a href="trailer">Trailer</a>
+      <a href="features">Features</a>
+      <a href="whats-new">New in 3.2</a>
+      <a href="versions">Evolution</a>
+      <a href="get-involved">Get involved</a>
+    </nav>
+  </details>
+  <div class="ctrl">
+    <div class="ctrl-herr">
+      <span class="selector-idioma" role="group" aria-label="Idioma / Language"><a class="mini" href="../licencias" data-idioma="es" hreflang="es" lang="es" aria-label="Español">ES</a><a class="mini" href="licencias" data-idioma="en" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a></span>
+    </div>
+    <a class="btn btn-cab" href="download"><i data-i="descargar"></i><span>Download</span></a>
+  </div>
+</div></header>
+
+<main id="contenido">
+<section class="legal" aria-labelledby="t-licencias">
+  <div class="ancho legal-in">
+      <p class="rotulo">Licenses</p>
+      <h1 id="t-licencias" class="legal-titulo">Licenses and terms of use</h1>
+      <p>Kirchi is free to use under its terms of use: you may share the official installers without charging for them, but not sell it or distribute modified copies. Versions up to 3.0.0 were published under MIT and 3.1.0 under Apache 2.0. Third-party components keep their own licenses.</p>
+      <ul class="enlaces">
+        <li><a href="https://github.com/MisaelAvila49/Kirchi/releases/latest">Latest version (Release)</a></li>
+        <li><a class="enlace-desc" data-sufijo="-fuentes-de-terceros.zip" href="https://github.com/MisaelAvila49/Kirchi/releases/latest">Third-party source code (.zip)</a></li>
+        <li><a href="https://github.com/MisaelAvila49/Kirchi/blob/main/LICENSE">Kirchi's terms of use</a></li>
+        <li><a href="privacidad">Privacy policy</a></li>
+        <li><a href="https://github.com/MisaelAvila49/Kirchi/blob/main/docs/licencias-terceros.md">List and details of third-party licenses</a></li>
+        <li><a href="https://github.com/MisaelAvila49/Kirchi/blob/main/docs/licencias-terceros.json">Licenses of the bundled libraries (JSON)</a></li>
+      </ul>
+      <h2>ngspice</h2>
+      <p>Analyses are solved by ngspice 47, which Kirchi runs as a separate program, in its own process and without linking it. It is built from the official source, unmodified, and ships with its license. ngspice combines several: the simulator is modified BSD, KLU and numparam are LGPL, OSDI is Mozilla Public License 2.0, sparse is MIT-style, XSPICE is public domain and the <span class="mono">table</span> code model is GNU GPL 2 or later.</p>
+      <p>Those licenses require that whoever receives the binaries can obtain the source code. Each Release publishes <span class="mono">Kirchi-X.Y.Z-fuentes-de-terceros.zip</span>, with the code of ngspice 47 and of the <span class="mono">faer</span> crate (which includes parts under MPL 2.0), along with their SHA-256 sums.</p>
+      <h2>Electron and libraries</h2>
+      <p>The interface runs on Electron, which includes Chromium. The notices for Electron and Chromium, and the licenses of every interface and engine library, ship with the app and are shown in <span class="ui">About</span>.</p>
+      <h2>Typefaces of this page</h2>
+      <p>Mona Sans, Geist Mono and Source Serif 4, under the SIL Open Font License 1.1, the same ones Kirchi uses. Notices and texts: <a href="../licencias-fuentes/OFL-mona-sans.txt">Mona Sans</a>, <a href="../licencias-fuentes/OFL-geist-mono.txt">Geist Mono</a> and <a href="../licencias-fuentes/OFL-source-serif-4.txt">Source Serif 4</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer class="pie"><div class="ancho pie-in">
+  <div class="pie-marca">
+    <p class="marca"><img src="../img/icono.svg" alt="" width="28" height="28"><span>Kirchi</span></p>
+    <p>Made by Misael Saúl Avila López. Free, offline circuit simulator.</p>
+  </div>
+  <div>
+    <h2>Follow</h2>
+    <ul class="pie-lista">
+      <li><a href="https://www.youtube.com/@MisaelAvila49"><i data-i="video"></i>YouTube</a></li>
+      <li><a href="https://www.tiktok.com/@misael_avila.49"><i data-i="nota"></i>TikTok</a></li>
+      <li><a href="https://github.com/MisaelAvila49"><i data-i="codigo"></i>GitHub</a></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Legal</h2>
+    <ul class="pie-lista">
+      <li><a href="https://github.com/MisaelAvila49/Kirchi/blob/main/LICENSE">Terms of use</a></li>
+      <li><a href="privacidad">Privacy</a></li>
+      <li><a href="licencias">Licenses</a></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Something wrong?</h2>
+    <p>Write to <span class="mono">misaelavila49@gmail.com</span> or leave a <a href="get-involved">suggestion</a>.</p>
+  </div>
+</div></footer>
+<script src="../js/iconos.js"></script>
+<script type="module" src="../js/licencias.js"></script>
+<script src="../js/menu.js"></script>
+
+
+</body></html>

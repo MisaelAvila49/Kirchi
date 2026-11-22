@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kirchi.app/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <image:image><image:loc>https://kirchi.app/img/trailer-es.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/555-es.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/bode-es.webp</image:loc></image:image>
@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://kirchi.app/en/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <image:image><image:loc>https://kirchi.app/img/trailer-en.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/555-en.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/bode-en.webp</image:loc></image:image>
@@ -71,45 +71,31 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/"/>
   </url>
   <url>
-    <loc>https://kirchi.app/apoyar</loc>
-    <lastmod>2026-11-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/apoyar"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/apoyar"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/apoyar"/>
-  </url>
-  <url>
-    <loc>https://kirchi.app/en/apoyar</loc>
-    <lastmod>2026-11-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/apoyar"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/apoyar"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/apoyar"/>
-  </url>
-  <url>
-    <loc>https://kirchi.app/sugerencias</loc>
-    <lastmod>2026-11-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/sugerencias"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/sugerencias"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/sugerencias"/>
-  </url>
-  <url>
-    <loc>https://kirchi.app/en/sugerencias</loc>
-    <lastmod>2026-11-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/sugerencias"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/sugerencias"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/sugerencias"/>
-  </url>
-  <url>
     <loc>https://kirchi.app/privacidad</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/privacidad"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/privacidad"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/privacidad"/>
   </url>
   <url>
     <loc>https://kirchi.app/en/privacidad</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/privacidad"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/privacidad"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/privacidad"/>
+  </url>
+  <url>
+    <loc>https://kirchi.app/licencias</loc>
+    <lastmod>2026-11-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/licencias"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/licencias"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/licencias"/>
+  </url>
+  <url>
+    <loc>https://kirchi.app/en/licencias</loc>
+    <lastmod>2026-11-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/licencias"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/licencias"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/licencias"/>
   </url>
 </urlset>

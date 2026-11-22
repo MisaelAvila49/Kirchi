@@ -2,6 +2,9 @@
 // El paso activo es el que tiene su BLOQUE DE TEXTO (título y párrafo, no el contenedor alto del paso) en el centro de la pantalla:
 // un IntersectionObserver vigila un punto en el centro de cada bloque y una franja alrededor de la línea de lectura: el centro del espacio visible bajo la cabecera,
 // a unos 30 px del centro de la pantalla.
+// En la historia de Novedades (hist-zoom, imagen fija con tarjetas que pasan) manda otra regla, la de los BORDES: bajando, el paso nuevo
+// se activa cuando el borde de abajo de su tarjeta llega al borde de abajo de la imagen; subiendo, cuando el borde de arriba de la tarjeta
+// llega al borde de arriba de la imagen. Dos centinelas por tarjeta y dos IntersectionObserver con la imagen fija como línea.
 // Sin listeners de scroll y sin secuestrar el desplazamiento.
 // «Sin animación» pone cada figura debajo del texto de su paso, en el flujo normal; en pantallas angostas va siempre así.
 import "./video.js";
@@ -35,13 +38,49 @@ function historia(sec) {
   let elegidoApilar = REDUCIR.matches;
   let apilado = null;
 
-  if (ctl) new ResizeObserver(() => sec.style.setProperty("--ctl-h", ctl.offsetHeight + "px")).observe(ctl);
+  if (ctl) new ResizeObserver(() => { sec.style.setProperty("--ctl-h", ctl.offsetHeight + "px"); armarBanda(); }).observe(ctl);
 
   // Punto en el centro de cada bloque de texto: cuando entra a la franja, ese paso pasa a ser el activo.
   const puntos = textos.map((t) => { const i = document.createElement("i"); i.className = "punto-centro"; i.setAttribute("aria-hidden", "true"); t.append(i); return i; });
   let ioBanda = null;
+  let ioInf = null, ioSup = null;
+  const porBordes = sec.classList.contains("hist-zoom") && !!lienzo;
+  const infs = [], sups = [];
+  if (porBordes) textos.forEach((t) => {
+    const a = document.createElement("i"); a.className = "borde-paso sup"; a.setAttribute("aria-hidden", "true");
+    const b = document.createElement("i"); b.className = "borde-paso inf"; b.setAttribute("aria-hidden", "true");
+    t.append(a, b); sups.push(a); infs.push(b);
+  });
+  // La imagen, ya pegada, ocupa de T a B (posición pegajosa del escenario más su centrado vertical). Se calcula con medidas de diseño
+  // (offsetHeight no cambia con la transición lateral de la imagen) y se rearma al cambiar el tamaño de la ventana, la cabecera o los controles.
+  function armarBordes() {
+    if (ioInf) ioInf.disconnect();
+    if (ioSup) ioSup.disconnect();
+    ioInf = ioSup = null;
+    if (!porBordes || apilado || !lienzo.offsetHeight) return;
+    const esc = lienzo.closest(".esc");
+    const tope = parseFloat(getComputedStyle(esc).top) || 0;
+    const T = tope + (esc.offsetHeight - lienzo.offsetHeight) / 2, B = T + lienzo.offsetHeight;
+    const MAS = 20000; // las tarjetas ya pasadas (arriba) o aún lejanas (abajo) siguen contando como dentro de su región
+    const nuevo = (region, alEntrar) => {
+      let primera = true;
+      const io = new IntersectionObserver((es) => {
+        if (primera) { primera = false; return; }
+        const k = es.filter((e) => e.isIntersecting).map((e) => alEntrar.indexOf(e.target)).filter((i) => i >= 0);
+        if (k.length) entrar(alEntrar === infs ? Math.max(...k) : Math.min(...k));
+      }, { rootMargin: region });
+      alEntrar.forEach((x) => io.observe(x));
+      return io;
+    };
+    // Bajando: el borde de abajo de la tarjeta ya está por encima de B.
+    ioInf = nuevo(`${MAS}px 0px -${Math.max(0, Math.round(innerHeight - B))}px 0px`, infs);
+    // Subiendo: el borde de arriba de la tarjeta ya está por debajo de T.
+    ioSup = nuevo(`-${Math.round(T)}px 0px ${MAS}px 0px`, sups);
+  }
   function armarBanda() {
     if (ioBanda) ioBanda.disconnect();
+    if (porBordes && !apilado) { ioBanda = null; armarBordes(); return; }
+    armarBordes();
     const L = linea();
     const arriba = Math.max(0, Math.round(L - BANDA)), abajo = Math.max(0, Math.round(innerHeight - L - BANDA));
     ioBanda = new IntersectionObserver((es) => {
@@ -60,6 +99,7 @@ function historia(sec) {
     if (si === apilado) return;
     apilado = si;
     sec.classList.toggle("apilado", si);
+    armarBanda();
     figs.forEach((f, i) => {
       (si ? pasos[i].querySelector(".paso-slot") : lienzo).append(f);
       f.removeAttribute("aria-hidden");

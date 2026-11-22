@@ -461,6 +461,10 @@ a.mini { display: inline-flex; align-items: center; text-decoration: none; }
 .hist-consola .esc-fig { border-radius: 12px; }
 .paso-txt { position: relative; }
 .txt-tecla { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 20px; align-items: center; }
+.borde-paso { position: absolute; left: 0; width: 2px; height: 1px; pointer-events: none; }
+/* Centinelas de los bordes de la tarjeta (borde de arriba de 3 px y de abajo de 1 px): su borde exterior queda justo en el de la tarjeta. */
+.borde-paso.sup { top: -4px; }
+.borde-paso.inf { top: calc(100% + 1px); }
 .punto-centro { position: absolute; left: 0; top: 50%; width: 2px; height: 2px; pointer-events: none; }
 .tecla { display: grid; place-items: center; min-width: 76px; height: 64px; padding: 0 14px; border-radius: 12px; font: 700 1.3rem/1 var(--mono); color: var(--ink); background: var(--surface); border: 1px solid var(--chip-line); border-bottom-width: 5px; border-bottom-color: var(--cc); }
 .paso-tecla.activo .tecla { background: var(--cc); color: #0f1216; border-color: var(--cc); }
@@ -609,8 +613,8 @@ html { scroll-padding-top: var(--cab-h, 60px); }
 .desc-sec { padding-bottom: 40px; }
 .desc-sec + .apoyo { border-top: 1px solid var(--line); background: var(--bg-2); padding-block: 40px 48px; }
 
-/* Sugerencias: página con formulario (sugerencias.html) y franja que lleva a ella desde la principal. Azul (--c2) para distinguirla del apoyo. */
-.sug { padding-block: 64px 80px; }
+/* Sugerencias: formulario al final de la principal (sección #sugerir). Azul (--c2) para distinguirla del apoyo. */
+.sug { padding-block: 64px 80px; border-top: 1px solid var(--line); }
 .sug-in { display: grid; gap: 28px 56px; align-items: start; }
 @media (min-width: 960px) { .sug-in { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } .sug-texto { position: sticky; top: 96px; } }
 .sug .rotulo { color: var(--c2); }
@@ -649,14 +653,6 @@ html { scroll-padding-top: var(--cab-h, 60px); }
 .sug-gracias-acciones { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
 .sug-gracias .btn-borde { font: 600 1.0625rem/1.2 var(--sans); cursor: pointer; padding: 16px 22px; }
 
-/* Franja de la principal que lleva al formulario */
-.sug-franja { border-top: 1px solid var(--line); padding-block: 44px; }
-.sug-franja-in { display: grid; gap: 18px 40px; align-items: center; }
-@media (min-width: 900px) { .sug-franja-in { grid-template-columns: minmax(0, 1fr) auto; } }
-.sug-franja .rotulo { color: var(--c2); }
-.sug-franja h2 { font: 750 clamp(1.5rem, 2.8vw, 2.1rem)/1.15 var(--sans); font-stretch: 106%; letter-spacing: -.015em; margin-bottom: 8px; }
-.sug-franja .lead { font-size: 1.0625rem; }
-
 /* Menú de secciones del celular: abajo de 1000 px la barra se oculta y este menú la sustituye en todas las páginas */
 .menu-movil { display: none; }
 @media (max-width: 999px) { .menu-movil { display: block; } }
@@ -668,7 +664,7 @@ html { scroll-padding-top: var(--cab-h, 60px); }
 .menu-lista { position: absolute; left: var(--gutter); right: var(--gutter); top: calc(100% + 6px); z-index: 70; display: grid; gap: 2px; padding: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 24px 50px -16px rgba(0,0,0,.75); }
 .menu-lista a { display: block; padding: 12px 14px; border-radius: 10px; color: var(--ink); text-decoration: none; font-weight: 600; }
 .menu-lista a:hover { background: var(--bg); }
-.nav a[aria-current="page"], .menu-lista a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--c2); text-decoration-thickness: 2px; text-underline-offset: .4em; }
+.nav a[aria-current="page"], .menu-lista a[aria-current="page"], .nav a[aria-current="location"], .menu-lista a[aria-current="location"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--c2); text-decoration-thickness: 2px; text-underline-offset: .4em; }
 /* En el celular la cabecera es una rejilla de dos renglones: marca y Descargar arriba; pausa, idioma y Secciones abajo */
 @media (max-width: 999px) {
   .cab-in { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "marca boton" "herr menu"; column-gap: 10px; }
@@ -687,3 +683,43 @@ html { scroll-padding-top: var(--cab-h, 60px); }
 .legal h2 { font: 700 1.25rem/1.3 var(--sans); margin: 32px 0 12px; }
 .legal p { margin: 0 0 14px; line-height: 1.6; }
 .legal a { text-decoration: underline; }
+
+/* Final de la página (variante A): insignia de peso en la fila de confianza, íconos de sistema, sección Participa y pie en columnas. */
+.solo-lector { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.os-elegir .icono { width: 1.6em; height: 1.6em; }
+
+.participa { background: var(--bg-2); border-block: 1px solid var(--line); padding-block: 64px 80px; }
+.part-in { display: grid; gap: 48px; align-items: start; }
+.part-in > * { min-width: 0; }
+@media (min-width: 960px) { .part-in { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 56px; } }
+@media (max-width: 560px) { .participa { padding-block: 44px 56px; } }
+.participa .sug { padding: 0; border: 0; }
+.participa .sug-titulo { font-size: clamp(1.7rem, 3.2vw, 2.4rem); margin-bottom: 12px; }
+.participa .lead { color: var(--ink-soft); }
+.participa .sug-caja { margin-top: 22px; }
+.participa .sug-por-que { margin-top: 16px; }
+.part-apoyo .rotulo { color: var(--c4); }
+.part-apoyo .sug-chips li { border-color: var(--c4); }
+.part-apoyo .apoyo-caja-titulo { margin: 22px 0 12px; }
+.part-apoyo .apoyo-lista { display: grid; gap: 10px; }
+.part-apoyo .apoyo-op { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "i n f" "i d f"; align-items: center; column-gap: 14px; row-gap: 2px; padding: 14px 16px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.part-apoyo .apoyo-op:hover { background: var(--surface); border-color: var(--ink); }
+.part-apoyo .apoyo-op:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.part-apoyo .apoyo-op .icono { grid-area: i; width: 1.75em; height: 1.75em; color: var(--c4); }
+.part-apoyo .apoyo-op-nombre { font: 750 1.0625rem/1.2 var(--sans); }
+.part-apoyo .apoyo-op-desc { color: var(--ink-tenue); }
+.part-apoyo .apoyo-op-flecha { color: var(--ink-soft); }
+.part-apoyo .apoyo-nota { margin-top: 16px; }
+
+.pie-in { gap: 32px 28px; }
+@media (min-width: 900px) { .pie-in { grid-template-columns: 1.3fr 1fr 1fr 1.2fr; } }
+.pie-marca p:not(.marca) { max-width: 34ch; }
+.pie-lista { display: grid; gap: 8px; }
+.pie .pie-lista li + li { margin-top: 0; }
+.pie-lista a { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+.pie-lista a:hover { text-decoration: underline; }
+.pie-lista .icono { width: 1.15em; height: 1.15em; color: var(--ink-tenue); }
+.pie .mono { color: var(--ink); overflow-wrap: anywhere; }
+.pie p a { text-decoration: underline; }
+
+.legal .enlaces { margin: 0 0 8px; }

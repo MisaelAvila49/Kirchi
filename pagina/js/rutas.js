@@ -4,9 +4,10 @@
 // Los enlaces viejos con # siguen funcionando y se cambian a la dirección limpia.
 const en = document.documentElement.lang === 'en';
 const RUTAS = en
-  ? { '': 'inicio', trailer: 'trailer-sec', features: 'uso', 'whats-new': 'nuevo', versions: 'crecimiento', download: 'descargas' }
-  : { '': 'inicio', trailer: 'trailer-sec', funciones: 'uso', novedades: 'nuevo', versiones: 'crecimiento', descargar: 'descargas' };
-const DE_SECCION = Object.fromEntries(Object.entries(RUTAS).map(([r, id]) => [id, r]));
+  ? { '': 'inicio', trailer: 'trailer-sec', features: 'uso', 'whats-new': 'nuevo', versions: 'crecimiento', download: 'descargas', 'get-involved': 'participa', suggestions: 'participa', sugerencias: 'participa', support: 'participa', apoyar: 'participa' }
+  : { '': 'inicio', trailer: 'trailer-sec', funciones: 'uso', novedades: 'nuevo', versiones: 'crecimiento', descargar: 'descargas', participa: 'participa', sugerencias: 'participa', apoyar: 'participa' };
+// La ruta de cada sección es la primera que se escribe arriba; las demás (suggestions, sugerencias, support, apoyar) son alias de enlaces viejos y bajan a la misma sección.
+const DE_SECCION = Object.fromEntries(Object.entries(RUTAS).reverse().map(([r, id]) => [id, r]));
 const REDUCIR = matchMedia('(prefers-reduced-motion: reduce)');
 
 const ultimo = (ruta) => ruta.replace(/\/$/, '').split('/').pop().replace(/\.html$/, '').replace(/^index$/, '');
@@ -62,3 +63,37 @@ if (inicial && (!location.hash || location.hash === '#' + inicial)) {
   if (document.readyState === 'complete') requestAnimationFrame(otraVez); else addEventListener('load', otraVez, { once: true });
   if (document.fonts) document.fonts.ready.then(otraVez);
 }
+
+// Marca en la barra (y en el menú del celular) la sección que se está viendo: la que cruza una línea cerca del tercio superior
+// de la ventana, bajo la cabecera. aria-current="location" (no "page"). Solo la marca: la dirección cambia únicamente al hacer clic.
+// Un IntersectionObserver vigila una franja de 2 px en esa línea; se rearma al cambiar el tamaño de la ventana o de la cabecera.
+(function () {
+  const enlaces = [...document.querySelectorAll(".nav a[href], .menu-lista a[href]")].map((a) => {
+    const u = new URL(a.href, location.href);
+    return { a, id: u.origin === location.origin && !u.hash ? RUTAS[ultimo(u.pathname)] : undefined };
+  }).filter((x) => x.id && x.id !== "inicio");
+  const secciones = [...new Set(enlaces.map((x) => x.id))].map((id) => document.getElementById(id)).filter(Boolean);
+  if (!secciones.length) return;
+  const cab = document.querySelector(".cab");
+  const dentro = new Set();
+  function marcar() {
+    // Con dos secciones en la franja (borde compartido) manda la de más abajo en el documento.
+    const activa = secciones.filter((s) => dentro.has(s)).pop();
+    enlaces.forEach(({ a, id }) => { if (activa && activa.id === id) a.setAttribute("aria-current", "location"); else if (a.getAttribute("aria-current") === "location") a.removeAttribute("aria-current"); });
+  }
+  let io = null;
+  function armar() {
+    if (io) io.disconnect();
+    dentro.clear();
+    const c = cab ? cab.offsetHeight : 0;
+    const y = Math.round(c + (innerHeight - c) / 3);
+    io = new IntersectionObserver((es) => {
+      es.forEach((e) => { if (e.isIntersecting) dentro.add(e.target); else dentro.delete(e.target); });
+      marcar();
+    }, { rootMargin: `-${y}px 0px -${Math.max(0, innerHeight - y - 2)}px 0px` });
+    secciones.forEach((s) => io.observe(s));
+  }
+  addEventListener("resize", armar);
+  if (cab) new ResizeObserver(armar).observe(cab);
+  armar();
+})();
