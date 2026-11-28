@@ -129,6 +129,13 @@
       </div>
       <p class="sug-ayuda" id="ayuda-correo">The email is only to let you know when what you asked for is out.</p>
 
+      <!-- Permiso para poner el nombre en «Kirchi te escucha» (Novedades). Sin la casilla, la sugerencia sale sin nombre. -->
+      <div class="sug-permiso">
+        <label class="sug-op"><input type="checkbox" id="permiso" name="permiso" value="Sí" aria-describedby="ayuda-permiso"><span>If it gets done, you can show my name</span></label>
+        <label class="sug-otro" for="nombre" hidden=""><span>Name to show</span><input type="text" id="nombre" name="nombre" maxlength="80" autocomplete="name"></label>
+        <p class="sug-ayuda" id="ayuda-permiso">It appears in Kirchi listens, on the What's new page, next to what changed. Without this box your suggestion is shown without a name.</p>
+      </div>
+
       <div class="sug-trampa" aria-hidden="true"><label for="sitio">Sitio web</label><input type="text" id="sitio" name="sitio" tabindex="-1" autocomplete="off"></div>
 
       <p class="sug-estado" id="estado" role="status" aria-live="polite"></p>

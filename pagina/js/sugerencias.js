@@ -24,6 +24,10 @@ const opOtro = document.getElementById('op-otro');
 const campoOtro = form.querySelector('.sug-otro');
 
 opOtro.addEventListener('change', () => { campoOtro.hidden = !opOtro.checked; if (opOtro.checked) document.getElementById('otro').focus(); });
+// Permiso para poner el nombre en «Kirchi te escucha»: el campo del nombre solo aparece con la casilla marcada.
+const permiso = document.getElementById('permiso');
+const campoNombre = form.querySelector('.sug-permiso .sug-otro');
+permiso.addEventListener('change', () => { campoNombre.hidden = !permiso.checked; if (permiso.checked) document.getElementById('nombre').focus(); });
 
 function aviso(texto, conCorreo = false) {
   estado.textContent = texto;
@@ -42,6 +46,8 @@ function datos() {
     kirchi: limpio('kirchi', 2000),
     quien: limpio('quien', 60), // desplegable «¿Quién eres?» (antes botones de radio); vacío si no se elige
     correo: limpio('correo', 200),
+    permiso: permiso.checked ? 'Sí' : 'No',
+    nombre: permiso.checked ? limpio('nombre', 80) : '',
     sitio: limpio('sitio', 200),
   };
 }
@@ -52,6 +58,7 @@ function porCorreo(d) {
     (en ? 'What they are missing: ' : 'Qué les falta: ') + d.falta,
     (en ? 'What I would like in Kirchi: ' : 'Qué me gustaría en Kirchi: ') + d.kirchi,
     (en ? 'Who I am: ' : 'Quién soy: ') + d.quien,
+    (en ? 'You can show my name: ' : 'Pueden poner mi nombre: ') + (d.permiso === 'Sí' ? (en ? 'yes, ' : 'sí, ') + d.nombre : (en ? 'no' : 'no')),
   ].join('\n\n');
   location.href = `mailto:${CONTACTO}?subject=${encodeURIComponent(en ? 'Suggestion for Kirchi' : 'Sugerencia para Kirchi')}&body=${encodeURIComponent(cuerpo)}`;
 }
@@ -73,7 +80,7 @@ form.addEventListener('submit', async (e) => {
   try {
     // no-cors: el script de Google responde con una redirección que el navegador no deja leer, pero la respuesta sí se guarda.
     await fetch(url, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(d) });
-    aviso(''); form.reset(); campoOtro.hidden = true; listo();
+    aviso(''); form.reset(); campoOtro.hidden = true; campoNombre.hidden = true; listo();
   } catch {
     aviso(T.fallo, true);
   } finally {
