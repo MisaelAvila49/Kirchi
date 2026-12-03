@@ -222,3 +222,47 @@ kbd { display: inline-block; font: 600 .8125rem/1 var(--mono); color: var(--ink)
 .apoyo-sin { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: .9375rem; }
 .apoyo-sin a { text-decoration: underline; }
 .nv-pie { margin-top: -6px; font: 500 .75rem/1.3 var(--mono); color: var(--ink-tenue); }
+
+/* Kirchi te escucha: una tarjeta por persona con su inicial (o una silueta si es Anónimo), su nombre, quién es, el canal y
+   sus programas. Cada pedido va en una frase y, debajo del rótulo En Kirchi, lo que se hizo con su versión en el color de su
+   serie (la 5.0 en tinta tenue porque todavía no está hecha). Lo que le faltaba y los textos largos van en Ver detalle. */
+.escucha { padding-block: 8px 72px; display: grid; gap: 12px; }
+.escucha .s1 { --cc: var(--c1); } .escucha .s2 { --cc: var(--c2); } .escucha .s3 { --cc: var(--c3); } .escucha .s4 { --cc: var(--c4); } .escucha .s5 { --cc: var(--ink-tenue); }
+.escucha-lista { display: grid; gap: 18px; margin-top: 8px; }
+@media (min-width: 700px) { .escucha-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1150px) { .escucha-lista { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.escucha-item { display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
+.escucha-cab { display: flex; align-items: flex-start; gap: 14px; }
+.escucha-persona { display: grid; gap: 4px; min-width: 0; }
+.escucha-avatar { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--ink); color: var(--bg); font: 800 1.5rem/1 var(--sans); font-stretch: 110%; }
+.escucha-avatar.anon { background: var(--bg); color: var(--ink-tenue); border: 1px solid var(--chip-line); }
+.escucha-avatar svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+.escucha-nombre { font: 750 1.375rem/1.15 var(--sans); font-stretch: 108%; letter-spacing: -.01em; color: var(--ink); }
+.escucha-meta { display: flex; flex-wrap: wrap; font: 500 .8125rem/1.4 var(--mono); color: var(--ink-tenue); }
+.escucha-meta span:not(:last-child)::after { content: "·"; margin: 0 8px; }
+.escucha-progs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.escucha-progs li { padding: 4px 10px; border: 1px solid var(--chip-line); border-radius: 999px; background: var(--bg); color: var(--ink); font: 600 .8125rem/1.2 var(--sans); }
+.escucha-pedidos { display: grid; gap: 14px; }
+.escucha-pedido { display: grid; gap: 6px; padding-top: 14px; border-top: 1px solid var(--line); }
+.escucha-et { font: 600 .75rem/1.3 var(--mono); color: var(--ink-tenue); }
+.escucha-cita { font: 600 1.1875rem/1.35 var(--serif); color: var(--ink); text-wrap: pretty; }
+/* Separación entre lo que pidió y lo que hizo Kirchi */
+.escucha-resp { display: grid; gap: 6px; margin-top: 10px; }
+.escucha-et-k { color: var(--cc); }
+.escucha-kirchi { display: flex; align-items: baseline; gap: 10px; font-size: .9375rem; line-height: 1.5; }
+.escucha-kirchi-txt { min-width: 0; color: var(--ink); }
+.escucha-pedido.pend .escucha-kirchi-txt { color: var(--ink-soft); }
+.escucha-ver { flex: none; display: inline-flex; align-items: baseline; gap: 5px; font: 800 1.125rem/1 var(--mono); letter-spacing: -.02em; }
+.escucha-ver b { font-weight: 800; color: var(--cc); }
+.escucha-ver i { font-style: normal; font-size: .875rem; color: var(--ink-tenue); }
+.escucha-ver-txt { font: 500 .75rem/1 var(--mono); letter-spacing: 0; color: var(--ink-tenue); }
+.escucha-det { margin-top: auto; border-top: 1px solid var(--line); }
+.escucha-det summary { cursor: pointer; padding: 12px 0 2px; font: 600 .875rem/1.4 var(--mono); color: var(--ink-soft); }
+.escucha-det summary:hover { color: var(--ink); }
+.escucha-det summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.escucha-det[open] summary { color: var(--ink); margin-bottom: 8px; }
+.escucha-dl { display: grid; gap: 10px; }
+.escucha-dl dt { font: 600 .75rem/1.3 var(--mono); color: var(--ink-tenue); }
+.escucha-dl dd { margin-top: 2px; font-size: .9375rem; line-height: 1.55; color: var(--ink-soft); }
+.escucha-sep { border: 0; border-top: 1px dashed var(--line); margin: 12px 0; }
+@media (max-width: 560px) { .escucha-item { padding: 18px; } .escucha-nombre { font-size: 1.25rem; } }
