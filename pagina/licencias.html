@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" data-tema="oscuro" data-otra-pagina="en/licencias">
+<html lang="es" data-tema="claro" data-otra-pagina="en/licenses">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,8 +8,8 @@
 <!-- seo:inicio -->
 <link rel="canonical" href="https://kirchi.app/licencias">
 <link rel="alternate" hreflang="es" href="https://kirchi.app/licencias">
-<link rel="alternate" hreflang="en" href="https://kirchi.app/en/licencias">
-<link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/licencias">
+<link rel="alternate" hreflang="en" href="https://kirchi.app/en/licenses">
+<link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/licenses">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kirchi">
 <meta property="og:title" content="Licencias y términos de uso de Kirchi">
@@ -29,8 +29,10 @@
 <link rel="stylesheet" href="estilos.css">
 <link rel="stylesheet" href="relato.css">
 <link rel="stylesheet" href="paginas.css">
+<link rel="stylesheet" href="tema.css">
 <script src="config.js"></script>
 <script src="js/idioma-inicial.js"></script>
+<script src="js/tema-inicial.js"></script>
 </head>
 <body>
 <a data-en="Skip to content" class="salto" href="#contenido">Saltar al contenido</a>
@@ -57,7 +59,8 @@
   </details>
   <div class="ctrl">
     <div class="ctrl-herr">
-      <span class="selector-idioma" role="group" aria-label="Idioma / Language"><a class="mini" href="licencias" data-idioma="es" hreflang="es" lang="es" aria-label="Español" aria-current="page">ES</a><a class="mini" href="en/licencias" data-idioma="en" hreflang="en" lang="en" aria-label="English">EN</a></span>
+      <button type="button" class="mini" id="tema" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg><span data-en="Dark">Oscuro</span></button>
+      <span class="selector-idioma" role="group" aria-label="Idioma / Language"><a class="mini" href="licencias" data-idioma="es" hreflang="es" lang="es" aria-label="Español" aria-current="page">ES</a><a class="mini" href="en/licenses" data-idioma="en" hreflang="en" lang="en" aria-label="English">EN</a></span>
     </div>
     <a class="btn btn-cab" href="descargar" data-en-href="download"><i data-i="descargar"></i><span data-en="Download">Descargar</span></a>
   </div>
@@ -107,8 +110,8 @@
     <h2 data-en="Legal">Legal</h2>
     <ul class="pie-lista">
       <li><a data-en="Terms of use" href="https://github.com/MisaelAvila49/Kirchi/blob/main/LICENSE">Términos de uso</a></li>
-      <li><a data-en="Privacy" href="privacidad">Privacidad</a></li>
-      <li><a data-en="Licenses" href="licencias">Licencias</a></li>
+      <li><a data-en="Privacy" href="privacidad" data-en-href="privacy">Privacidad</a></li>
+      <li><a data-en="Licenses" href="licencias" data-en-href="licenses">Licencias</a></li>
     </ul>
   </div>
   <div>
@@ -117,8 +120,10 @@
   </div>
 </div></footer>
 <!-- pie:fin -->
+
 <script src="js/iconos.js"></script>
 <script type="module" src="js/licencias.js"></script>
+<script type="module" src="js/tema.js"></script>
 <script src="js/menu.js"></script>
 </body>
 </html>

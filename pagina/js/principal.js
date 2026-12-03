@@ -29,7 +29,8 @@ function pintarPausa() {
 }
 if (botonMov) botonMov.addEventListener("click", () => { pausaGlobal = !pausaGlobal; pintarPausa(); });
 
-/* Sistema: detectado por el navegador y elegible en el panel de la portada */
+/* Sistema: detectado por el navegador y elegible en el panel de la portada. Bajo el botón dice qué versión se descarga hoy
+   (config.js): la 4.0 se anuncia arriba del botón con su fecha y hasta el 11 de diciembre se descarga la 3.2.0. */
 const NOMBRE = { windows: "Windows", macos: "macOS", linux: "Linux" };
 const SUFIJO = { macos: "-macOS.dmg", linux: "-Linux.AppImage" };
 const ua = `${(navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || ""} ${navigator.userAgent}`;
@@ -56,7 +57,7 @@ function pintarSistema() {
     a.href = enDescargar ? enlace(sistema) : aDescargar(sistema);
     const l = a.querySelector(".js-dl-txt"); if (l) l.textContent = t("para") + NOMBRE[sistema];
   });
-  $$(".js-dl-dato").forEach((e) => { e.textContent = `${t("version")}${CFG.VERSION} · ${t("os_" + sistema)}`; });
+  $$(".js-dl-dato").forEach((e) => { e.textContent = `${t("descargas")}${CFG.VERSION} · ${t("os_" + sistema)}`; });
   $$(".js-otros").forEach((c) => {
     c.replaceChildren();
     const s = document.createElement("span"); s.textContent = t("tambien"); c.append(s);

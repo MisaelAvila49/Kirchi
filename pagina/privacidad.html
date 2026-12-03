@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" data-tema="oscuro" data-otra-pagina="en/privacidad">
+<html lang="es" data-tema="claro" data-otra-pagina="en/privacy">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,8 +8,8 @@
 <!-- seo:inicio -->
 <link rel="canonical" href="https://kirchi.app/privacidad">
 <link rel="alternate" hreflang="es" href="https://kirchi.app/privacidad">
-<link rel="alternate" hreflang="en" href="https://kirchi.app/en/privacidad">
-<link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/privacidad">
+<link rel="alternate" hreflang="en" href="https://kirchi.app/en/privacy">
+<link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/privacy">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kirchi">
 <meta property="og:title" content="Política de privacidad de Kirchi">
@@ -29,8 +29,10 @@
 <link rel="stylesheet" href="estilos.css">
 <link rel="stylesheet" href="relato.css">
 <link rel="stylesheet" href="paginas.css">
+<link rel="stylesheet" href="tema.css">
 <script src="config.js"></script>
 <script src="js/idioma-inicial.js"></script>
+<script src="js/tema-inicial.js"></script>
 </head>
 <body>
 <a data-en="Skip to content" class="salto" href="#contenido">Saltar al contenido</a>
@@ -57,7 +59,8 @@
   </details>
   <div class="ctrl">
     <div class="ctrl-herr">
-      <span class="selector-idioma" role="group" aria-label="Idioma / Language"><a class="mini" href="privacidad" data-idioma="es" hreflang="es" lang="es" aria-label="Español" aria-current="page">ES</a><a class="mini" href="en/privacidad" data-idioma="en" hreflang="en" lang="en" aria-label="English">EN</a></span>
+      <button type="button" class="mini" id="tema" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg><span data-en="Dark">Oscuro</span></button>
+      <span class="selector-idioma" role="group" aria-label="Idioma / Language"><a class="mini" href="privacidad" data-idioma="es" hreflang="es" lang="es" aria-label="Español" aria-current="page">ES</a><a class="mini" href="en/privacy" data-idioma="en" hreflang="en" lang="en" aria-label="English">EN</a></span>
     </div>
     <a class="btn btn-cab" href="descargar" data-en-href="download"><i data-i="descargar"></i><span data-en="Download">Descargar</span></a>
   </div>
@@ -79,7 +82,7 @@
       <p data-en="<strong>Assistant (optional).</strong> The MCP assistant is off by default. If the user turns it on, Kirchi talks only to the assistant client running on the same computer. What that client does with the information depends on it and its provider."><strong>Asistente (opcional).</strong> El asistente por el protocolo MCP viene apagado. Si el usuario lo activa, Kirchi se comunica solo con el cliente del asistente que corre en el mismo equipo. Lo que ese cliente haga con la información depende de él y de su proveedor.</p>
       <p data-en="<strong>Third-party components.</strong> Kirchi includes ngspice, which runs as a separate program on the same computer and does not use the network either."><strong>Componentes de terceros.</strong> Kirchi incluye ngspice, que se ejecuta como programa aparte en el mismo equipo y tampoco usa la red.</p>
       <h2 data-en="On this website">En esta página</h2>
-      <p data-en="<strong>Suggestions form.</strong> What you write in <a href=&quot;sugerencias&quot;>Suggestions</a> (the programs you use, your answers, who you are and your email if you choose to leave it) is stored in a Google spreadsheet owned by Kirchi&#39;s author, only to read the suggestions and, if you left an email, to reply. It is not shared with anyone or used for advertising. To have one of your answers deleted, write to misaelavila49@gmail.com."><strong>Formulario de sugerencias.</strong> Lo que escribes en <a href="sugerencias">Sugerencias</a> (los programas que usas, tus respuestas, quién eres y el correo si decides dejarlo) se guarda en una hoja de cálculo de Google del autor de Kirchi, solo para leer las sugerencias y, si dejaste correo, responderte. No se comparte con nadie ni se usa para publicidad. Para que se borre una respuesta tuya, escribe a misaelavila49@gmail.com.</p>
+      <p data-en="<strong>Suggestions form.</strong> What you write in <a href=&quot;sugerencias&quot;>Suggestions</a> (the programs you use, your answers, who you are and your email if you choose to leave it) is stored in a Google spreadsheet owned by Kirchi&#39;s author, only to read the suggestions and, if you left an email, to reply. It is not shared with anyone or used for advertising. The email is optional. The name you type appears in What&#39;s new, next to what changed, only if you tick the box that allows it; without the box, your suggestion is shown without a name. To have one of your answers deleted, write to misaelavila49@gmail.com."><strong>Formulario de sugerencias.</strong> Lo que escribes en <a href="sugerencias">Sugerencias</a> (los programas que usas, tus respuestas, quién eres y el correo si decides dejarlo) se guarda en una hoja de cálculo de Google del autor de Kirchi, solo para leer las sugerencias y, si dejaste correo, responderte. No se comparte con nadie ni se usa para publicidad. El correo es opcional. El nombre que escribes sale en Novedades, junto a lo que cambió, solo si marcas la casilla de permiso; sin ella, tu sugerencia se muestra sin nombre. Para que se borre una respuesta tuya, escribe a misaelavila49@gmail.com.</p>
       <p data-en="<strong>Videos.</strong> The trailer loads nothing from YouTube until you play it. When you play it, youtube-nocookie.com is used and Google&#39;s policies apply."><strong>Videos.</strong> El tráiler no carga nada de YouTube hasta que lo reproduces. Al reproducirlo se usa youtube-nocookie.com y aplican las políticas de Google.</p>
       <p data-en="<strong>No tracking.</strong> The website uses no cookies, analytics or ads. Your language and theme preference is kept only in your browser."><strong>Sin rastreo.</strong> La página no usa cookies, estadísticas ni anuncios. La preferencia de idioma y de tema se guarda solo en tu navegador.</p>
       <h2 data-en="General">General</h2>
@@ -108,8 +111,8 @@
     <h2 data-en="Legal">Legal</h2>
     <ul class="pie-lista">
       <li><a data-en="Terms of use" href="https://github.com/MisaelAvila49/Kirchi/blob/main/LICENSE">Términos de uso</a></li>
-      <li><a data-en="Privacy" href="privacidad">Privacidad</a></li>
-      <li><a data-en="Licenses" href="licencias">Licencias</a></li>
+      <li><a data-en="Privacy" href="privacidad" data-en-href="privacy">Privacidad</a></li>
+      <li><a data-en="Licenses" href="licencias" data-en-href="licenses">Licencias</a></li>
     </ul>
   </div>
   <div>
@@ -118,7 +121,9 @@
   </div>
 </div></footer>
 <!-- pie:fin -->
+
 <script src="js/iconos.js"></script>
+<script type="module" src="js/tema.js"></script>
 <script src="js/menu.js"></script>
 </body>
 </html>

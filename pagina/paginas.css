@@ -51,7 +51,7 @@
 .nv-estado { min-height: 1.4em; margin-top: 8px; font: 500 .8125rem/1.4 var(--mono); color: var(--ink-tenue); }
 .nv-lista { display: grid; gap: 22px; padding-block: 18px 72px; }
 .nv { --cc: var(--c3); background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
-.nv.s2 { --cc: var(--c2); } .nv.s1 { --cc: var(--c1); }
+.nv.s2 { --cc: var(--c2); } .nv.s1 { --cc: var(--c1); } .nv.s4 { --cc: var(--c4); }
 .nv-ver { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .nv-ver h2, .nv-ver h3 { font: 800 1.75rem/1 var(--mono); letter-spacing: -.03em; color: var(--cc); }
 .nv-fecha { font: 500 .8125rem/1.4 var(--mono); color: var(--ink-tenue); }
@@ -98,6 +98,14 @@ span.md { display: inline; font-size: inherit; color: inherit; }
   .nv-grande .nv-medio { grid-row: 1 / span 2; align-self: start; }
   .nv-grande .nv-pleg { grid-column: 1 / -1; }
 }
+/* Capturas de la 4.0 bajo los puntos: una columna en el teléfono y tres en pantalla ancha, cada una con su pie */
+.nv-capturas { display: grid; gap: 18px; grid-column: 1 / -1; }
+@media (min-width: 700px) { .nv-capturas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .nv-capturas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.nv-captura { display: grid; gap: 8px; align-content: start; margin: 0; min-width: 0; }
+.nv-captura img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border-radius: 10px; border: 1px solid var(--line); background: var(--bg-2); }
+.nv-captura figcaption { font-size: .9375rem; color: var(--ink-soft); }
+.nv-grande.s4 { border-color: color-mix(in srgb, var(--c4) 55%, var(--line)); }
 .nv-grande .nv-ver h2 { font-size: 2.4rem; }
 .nv-grande .nv-puntos li { color: var(--ink); }
 .nv-rejilla { display: grid; gap: 18px; align-items: start; }

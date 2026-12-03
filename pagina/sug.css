@@ -1,0 +1,21 @@
+/* Sugerencias (propuesta): el formulario cabe en la primera vista. Dos columnas parejas, preguntas de texto lado a lado,
+   campos más bajos y el botón junto a su nota. */
+.sug.pag-dos { padding-block: 40px 56px; }
+@media (min-width: 1000px) {
+  .pag-dos-in { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 32px 64px; }
+  .pag-dos-txt .pag-titulo { font-size: clamp(2.6rem, 4.2vw, 3.9rem); }
+  .sug-textos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 20px; }
+  .sug-textos .sug-campo { display: grid; grid-template-rows: auto 1fr auto; }
+}
+.sug-caja { padding: 22px 24px; }
+.sug-grupo { margin-bottom: 18px; }
+.sug-campo { margin-bottom: 16px; }
+.sug-grupo legend, .sug-campo > label { font-size: 1rem; margin-bottom: 6px; }
+.sug-ayuda { font-size: .8125rem; margin-bottom: 8px; }
+.sug-op { min-height: 40px; padding: 6px 12px; font-size: .875rem; }
+.sug textarea { min-height: 92px; }
+.sug select, .sug input[type="email"], .sug input[type="text"] { min-height: 44px; padding: 9px 12px; }
+.sug-fila + .sug-ayuda { margin: 6px 0 14px; }
+.sug-permiso { margin: 0 0 16px; }
+.sug-enviar { margin-top: 2px; }
+.sug-nota { font-size: .8125rem; }

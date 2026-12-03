@@ -4,14 +4,16 @@
 // Los enlaces viejos con # siguen funcionando: los de una sección de Inicio se cambian a la dirección limpia y los de lo que
 // ahora es otra página (#descargas, #participa, #sugerir, #apoyar) llevan a esa página.
 // Novedades, Descargar, Sugerencias y Apoya son páginas propias: sus enlaces navegan como cualquier otro.
+// Desde el Inicio nuevo (3 dic 2026) /funciones baja al recorrido del 555 y /versiones es una copia de Novedades que baja a
+// «Cómo ha crecido Kirchi» (js/seccion.js); los # viejos de esas secciones (#uso, #crecimiento) llevan a esas direcciones.
 const en = document.documentElement.lang === 'en';
 const RUTAS = en
-  ? { '': 'inicio', trailer: 'trailer-sec', features: 'uso', versions: 'crecimiento' }
-  : { '': 'inicio', trailer: 'trailer-sec', funciones: 'uso', versiones: 'crecimiento' };
+  ? { '': 'inicio', trailer: 'trailer-sec', features: 'recorrido' }
+  : { '': 'inicio', trailer: 'trailer-sec', funciones: 'recorrido' };
 const DE_SECCION = Object.fromEntries(Object.entries(RUTAS).map(([r, id]) => [id, r]));
 const MUDADAS = en
-  ? { descargas: 'download', windows: 'download#windows', macos: 'download#macos', linux: 'download#linux', participa: 'suggestions', sugerir: 'suggestions', apoyar: 'support' }
-  : { descargas: 'descargar', windows: 'descargar#windows', macos: 'descargar#macos', linux: 'descargar#linux', participa: 'sugerencias', sugerir: 'sugerencias', apoyar: 'apoyar' };
+  ? { descargas: 'download', windows: 'download#windows', macos: 'download#macos', linux: 'download#linux', participa: 'suggestions', sugerir: 'suggestions', apoyar: 'support', uso: 'features', crecimiento: 'versions' }
+  : { descargas: 'descargar', windows: 'descargar#windows', macos: 'descargar#macos', linux: 'descargar#linux', participa: 'sugerencias', sugerir: 'sugerencias', apoyar: 'apoyar', uso: 'funciones', crecimiento: 'versiones' };
 if (MUDADAS[location.hash.slice(1)]) location.replace(location.pathname.replace(/[^/]*$/, '') + MUDADAS[location.hash.slice(1)]);
 const REDUCIR = matchMedia('(prefers-reduced-motion: reduce)');
 

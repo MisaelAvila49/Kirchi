@@ -1,0 +1,35 @@
+/* P3 «Un circuito, de principio a fin»: la escena es una ventana de Kirchi con las pestañas de vista en su barra. */
+.rp-pest { display: inline-flex; gap: 2px; text-transform: none; letter-spacing: 0; font: 500 .75rem/1 var(--sans); }
+.rp-pest > span, .rp-pest b { padding: 5px 9px; border-radius: 6px; color: #9ba6b2; }
+.rp-pest b { font-weight: 650; color: #0f1216; background: var(--cc); }
+.rp-marco .pant-cab { gap: 8px; }
+.rp-ext { text-transform: none; letter-spacing: 0; }
+
+.rp-hero { --col: min(560px, 42vw); width: var(--col); padding: 26px 28px 26px; }
+.rp-hero .pag-titulo { font-size: clamp(2.2rem, 4vw, 3.3rem); margin: 6px 0 12px; }
+.rp-hero .lead { font-size: 1.0625rem; color: var(--ink-soft); }
+.rp-conf { margin-top: 18px; gap: 8px 18px; }
+
+.cierre { padding-block: 64px 72px; border-top: 1px solid var(--line); }
+.cierre-in { display: grid; gap: 28px 56px; align-items: end; }
+@media (min-width: 900px) { .cierre-in { grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr); } }
+.cierre h2 { font: 750 clamp(1.6rem, 3vw, 2.4rem)/1.1 var(--sans); font-stretch: 108%; letter-spacing: -.02em; margin-bottom: 16px; }
+.rp-resto { display: grid; gap: 8px 32px; }
+@media (min-width: 700px) { .rp-resto { grid-template-columns: 1fr 1fr; } }
+.rp-resto li { position: relative; padding-left: 18px; color: var(--ink-soft); }
+.rp-resto li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; border-radius: 2px; background: var(--c1); }
+.cierre-cta { display: grid; gap: 16px; justify-items: start; }
+
+@media (max-width: 859.98px) {
+  .rp-hero { --col: 100%; padding: 16px; }
+  .rp-hero .pag-titulo { font-size: 1.9rem; margin: 2px 0 8px; }
+  .rp-hero .lead { font-size: .9375rem; }
+  .rp-pest > span, .rp-pest b { padding: 4px 6px; font-size: .6875rem; }
+}
+
+/* Sitio: la portada del recorrido lleva el logo original de Kirchi y un h2 (el h1 de la página es «Kirchi»). */
+.rp-logo { display: flex; align-items: center; gap: 8px; }
+.rp-logo img { width: 22px; height: 22px; }
+.rp-hero h2.pag-titulo { font: 800 clamp(2.2rem, 4vw, 3.3rem)/1.02 var(--sans); font-stretch: 112%; letter-spacing: -.025em; }
+.rp-tarjeta h3 { margin-top: 2px; }
+@media (max-width: 859.98px) { .rp-hero h2.pag-titulo { font-size: 1.9rem; } }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-tema="oscuro" data-otra-pagina="../sugerencias"><head>
+<html lang="en" data-tema="claro" data-otra-pagina="../sugerencias"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Suggestions for Kirchi: what is your simulator missing?</title>
@@ -31,9 +31,12 @@
 </script>
 <link rel="stylesheet" href="../estilos.css">
 <link rel="stylesheet" href="../relato.css">
-<link rel="stylesheet" href="paginas.css?v=20261203">
+<link rel="stylesheet" href="../paginas.css?v=20261203">
+<link rel="stylesheet" href="../sug.css">
+<link rel="stylesheet" href="../tema.css">
 <script src="../config.js"></script>
 <script src="../js/idioma-inicial.js"></script>
+<script src="../js/tema-inicial.js"></script>
 </head>
 <body>
 <a class="salto" href="#contenido">Skip to content</a>
@@ -60,6 +63,7 @@
   </details>
   <div class="ctrl">
     <div class="ctrl-herr">
+      <button type="button" class="mini" id="tema" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"></path></svg><span>Dark</span></button>
       <span class="selector-idioma" role="group" aria-label="Idioma / Language"><a class="mini" href="../sugerencias" data-idioma="es" hreflang="es" lang="es" aria-label="Español">ES</a><a class="mini" href="suggestions" data-idioma="en" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a></span>
     </div>
     <a class="btn btn-cab" href="download"><i data-i="descargar"></i><span>Download</span></a>
@@ -68,6 +72,7 @@
 <!-- cab:fin -->
 
 <main id="contenido">
+
 <section class="sug pag-dos" id="sugerir" aria-labelledby="t-sug"><div class="ancho pag-dos-in">
   <div class="pag-dos-txt">
     <p class="rotulo k2"><i data-i="sugerencia"></i><span>Suggestions</span></p>
@@ -97,16 +102,18 @@
         <label class="sug-otro" for="otro" hidden=""><span>Which one?</span><input type="text" id="otro" name="otro" maxlength="120" autocomplete="off"></label>
       </fieldset>
 
+      <div class="sug-textos">
       <div class="sug-campo">
         <label for="falta">What are those programs missing, or what do you dislike about them?</label>
         <p class="sug-ayuda" id="ayuda-falta">For example: that you have to pay, that you cannot see the current flow, that a part is missing.</p>
-        <textarea id="falta" name="falta" rows="4" maxlength="2000" aria-describedby="ayuda-falta"></textarea>
+        <textarea id="falta" name="falta" rows="3" maxlength="2000" aria-describedby="ayuda-falta"></textarea>
       </div>
 
       <div class="sug-campo">
         <label for="kirchi">What would you like Kirchi to have?</label>
         <p class="sug-ayuda" id="ayuda-kirchi">A part, a feature, a kind of analysis, anything.</p>
-        <textarea id="kirchi" name="kirchi" rows="4" maxlength="2000" aria-describedby="ayuda-kirchi"></textarea>
+        <textarea id="kirchi" name="kirchi" rows="3" maxlength="2000" aria-describedby="ayuda-kirchi"></textarea>
+      </div>
       </div>
 
       <!-- «¿Quién eres?» va como desplegable junto al correo, en la misma fila. El valor que se envía es el mismo de antes. -->
@@ -158,7 +165,6 @@
   <section class="escucha" id="escucha" aria-labelledby="t-escucha">
     <p class="rotulo k2"><i data-i="comunidad"></i><span>Kirchi listens</span></p>
     <h2 id="t-escucha">Comments that changed Kirchi</h2>
-    <p class="lead">Who asked, which program they used and what Kirchi did about it.</p>
     <div class="escucha-lista">
       <article class="escucha-item">
         <div class="escucha-cab">
@@ -166,19 +172,39 @@
           <div class="escucha-persona">
             <p class="escucha-nombre">Anonymous</p>
             <p class="escucha-meta mono"><span>Likes electronics</span><span>Facebook</span></p>
-            <ul class="escucha-progs" aria-label="Program"><li>Tinkercad</li></ul>
+            <ul class="escucha-progs" aria-label="Program"><li>Flowcode</li><li>Niple</li><li>MPLAB</li></ul>
           </div>
         </div>
         <ul class="escucha-pedidos">
-          <li class="escucha-pedido s4">
+          <li class="escucha-pedido s5 pend">
             <p class="escucha-et mono">Asked for</p>
-            <p class="escucha-cita">Parts that scale and do not overlap.</p>
-            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono">In Kirchi</p><p class="escucha-kirchi"><span class="escucha-ver"><b class="s4">4.0</b></span><span class="escucha-kirchi-txt"><span class="ui">Between pins</span> stretches the part standing or across 3 to 10 holes, and on the breadboard the lower part covers the one above it, without overlapping.</span></p></div>
+            <p class="escucha-cita">PIC microcontrollers, with visual programming like Flowcode or Niple.</p>
+            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono">What comes next</p><p class="escucha-kirchi"><span class="escucha-ver"><span class="escucha-ver-txt">No date yet</span></span><span class="escucha-kirchi-txt">PICs are not on the roadmap yet: 5.0 brings Arduino Uno.</span></p></div>
           </li>
         </ul>
         <details class="escucha-det">
           <summary>See details</summary>
-          <dl class="escucha-dl"><div><dt>Was missing</dt><dd>In Tinkercad parts cannot be made smaller or larger to fit between the two pins. The breadboard looks messy, with untidy connections, and parts overlap on the same strip.</dd></div><div><dt>Asked for, in full</dt><dd>Parts that scale and do not overlap, as in real life.</dd></div></dl>
+          <dl class="escucha-dl"><div><dt>Was missing</dt><dd>Everyone has Arduino already and the classic chips are being left behind. Uses the digital parts a lot.</dd></div><div><dt>Asked for, in full</dt><dd>PIC microcontrollers, not Arduino, with visual programming like Flowcode or Niple, or C and assembly as in MPLAB.</dd></div></dl>
+        </details>
+      </article>
+      <article class="escucha-item">
+        <div class="escucha-cab">
+          <span class="escucha-avatar anon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="4"></circle><path d="M4.5 20.5c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6"></path></svg></span>
+          <div class="escucha-persona">
+            <p class="escucha-nombre">Anonymous</p>
+            <p class="escucha-meta mono"><span>Likes electronics</span><span>Facebook</span></p>
+          </div>
+        </div>
+        <ul class="escucha-pedidos">
+          <li class="escucha-pedido s5 pend">
+            <p class="escucha-et mono">Asked for</p>
+            <p class="escucha-cita">Simulating systems with relays, contactors and motors.</p>
+            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono">What comes next</p><p class="escucha-kirchi"><span class="escucha-ver"><span class="escucha-ver-txt">No date yet</span></span><span class="escucha-kirchi-txt">Contactors, start and stop push buttons, thermal overload relay and three-phase motors. The relay, the DC motor and stepper motors were already there.</span></p></div>
+          </li>
+        </ul>
+        <details class="escucha-det">
+          <summary>See details</summary>
+          <dl class="escucha-dl"><div><dt>Was missing</dt><dd>Building electrical controls, such as start and stop, reversing or star-delta.</dd></div><div><dt>Asked for, in full</dt><dd>Whether systems with relays, contactors and motors can be simulated.</dd></div></dl>
         </details>
       </article>
       <article class="escucha-item">
@@ -207,6 +233,27 @@
           <span class="escucha-avatar anon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="4"></circle><path d="M4.5 20.5c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6"></path></svg></span>
           <div class="escucha-persona">
             <p class="escucha-nombre">Anonymous</p>
+            <p class="escucha-meta mono"><span>Likes electronics</span><span>Facebook</span></p>
+            <ul class="escucha-progs" aria-label="Program"><li>Tinkercad</li></ul>
+          </div>
+        </div>
+        <ul class="escucha-pedidos">
+          <li class="escucha-pedido s4">
+            <p class="escucha-et mono">Asked for</p>
+            <p class="escucha-cita">Parts that scale and do not overlap.</p>
+            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono">In Kirchi</p><p class="sale-40-fila"><span class="sale-40"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg><span>Out Dec 11</span></span></p><p class="escucha-kirchi"><span class="escucha-ver"><b class="s4">4.0</b></span><span class="escucha-kirchi-txt"><span class="ui">Between pins</span> stretches the part standing or across 3 to 10 holes, and on the breadboard the lower part covers the one above it, without overlapping.</span></p></div>
+          </li>
+        </ul>
+        <details class="escucha-det">
+          <summary>See details</summary>
+          <dl class="escucha-dl"><div><dt>Was missing</dt><dd>In Tinkercad parts cannot be made smaller or larger to fit between the two pins. The breadboard looks messy, with untidy connections, and parts overlap on the same strip.</dd></div><div><dt>Asked for, in full</dt><dd>Parts that scale and do not overlap, as in real life.</dd></div></dl>
+        </details>
+      </article>
+      <article class="escucha-item">
+        <div class="escucha-cab">
+          <span class="escucha-avatar anon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="4"></circle><path d="M4.5 20.5c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6"></path></svg></span>
+          <div class="escucha-persona">
+            <p class="escucha-nombre">Anonymous</p>
             <p class="escucha-meta mono"><span>Likes electronics</span><span>YouTube</span></p>
             <ul class="escucha-progs" aria-label="Program"><li>Other simulators</li></ul>
           </div>
@@ -215,7 +262,7 @@
           <li class="escucha-pedido s4">
             <p class="escucha-et mono">Asked for</p>
             <p class="escucha-cita">L293 and L298 motor drivers, microcontrollers and displays.</p>
-            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono">In Kirchi</p><p class="escucha-kirchi"><span class="escucha-ver"><b class="s4">4.0</b></span><span class="escucha-kirchi-txt">The L293D and the L298, the latter tested with a motor that turns both ways. The Arduino Uno and the character LCD arrive in 5.0.</span></p></div>
+            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono">In Kirchi</p><p class="sale-40-fila"><span class="sale-40"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg><span>Out Dec 11</span></span></p><p class="escucha-kirchi"><span class="escucha-ver"><b class="s4">4.0</b></span><span class="escucha-kirchi-txt">The L293D and the L298, the latter tested with a motor that turns both ways. The Arduino Uno and the character LCD arrive in 5.0.</span></p></div>
           </li>
         </ul>
         <details class="escucha-det">
@@ -235,13 +282,13 @@
         <ul class="escucha-pedidos">
           <li class="escucha-pedido s4">
             <p class="escucha-et mono">Asked for</p>
-            <p class="escucha-cita">Import SPICE models or create custom parts, and one program that opens LTspice, KiCad and Proteus.</p>
-            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono">In Kirchi</p><p class="escucha-kirchi"><span class="escucha-ver"><b class="s4">4.0</b></span><span class="escucha-kirchi-txt"><span class="ui">Assign model</span> gives a gray box a SPICE model, with a preview of its pins, and Kirchi opens Proteus, KiCad, LTspice and Falstad files.</span></p></div>
+            <p class="escucha-cita">Import SPICE models or create custom parts, and the Pro'sKit BX-4112 breadboard.</p>
+            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono">In Kirchi</p><p class="sale-40-fila"><span class="sale-40"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg><span>Out Dec 11</span></span></p><p class="escucha-kirchi"><span class="escucha-ver"><b class="s4">4.0</b></span><span class="escucha-kirchi-txt"><span class="ui">Assign model</span> gives a gray box a SPICE model, with a preview of its pins, and the 840-point BX‑4112 arrives with its rails split in half, measured from the photos of the board that were sent.</span></p></div>
           </li>
         </ul>
         <details class="escucha-det">
           <summary>See details</summary>
-          <dl class="escucha-dl"><div><dt>Program</dt><dd>Proteus 8.15, LTspice and KiCad</dd></div><div><dt>Was missing</dt><dd>A project from a newer Proteus does not open in an older one. A TL484 without a model could not be imported.</dd></div><div><dt>Asked for, in full</dt><dd>Importing SPICE models or creating custom parts, and a single program that opens LTspice, KiCad and Proteus.</dd></div></dl>
+          <dl class="escucha-dl"><div><dt>Program</dt><dd>Proteus 8.15, LTspice and KiCad</dd></div><div><dt>Was missing</dt><dd>A TL484 without a model could not be imported, and the breadboard in Kirchi was not the one used.</dd></div><div><dt>Asked for, in full</dt><dd>Importing SPICE models or creating custom parts, and the Pro'sKit BX-4112 breadboard.</dd></div></dl>
         </details>
       </article>
       <article class="escucha-item">
@@ -311,6 +358,7 @@
     </div>
   </section>
 </div>
+
 </main>
 
 <!-- pie:inicio -->
@@ -331,8 +379,8 @@
     <h2>Legal</h2>
     <ul class="pie-lista">
       <li><a href="https://github.com/MisaelAvila49/Kirchi/blob/main/LICENSE">Terms of use</a></li>
-      <li><a href="privacidad">Privacy</a></li>
-      <li><a href="licencias">Licenses</a></li>
+      <li><a href="privacy">Privacy</a></li>
+      <li><a href="licenses">Licenses</a></li>
     </ul>
   </div>
   <div>
@@ -344,6 +392,7 @@
 
 <script src="../js/iconos.js"></script>
 <script type="module" src="../js/sugerencias.js"></script>
+<script type="module" src="../js/tema.js"></script>
 <script src="../js/menu.js"></script>
 
 

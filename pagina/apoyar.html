@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" data-tema="oscuro" data-otra-pagina="en/support">
+<html lang="es" data-tema="claro" data-otra-pagina="en/support">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -33,8 +33,10 @@
 <link rel="stylesheet" href="estilos.css">
 <link rel="stylesheet" href="relato.css">
 <link rel="stylesheet" href="paginas.css">
+<link rel="stylesheet" href="tema.css">
 <script src="config.js"></script>
 <script src="js/idioma-inicial.js"></script>
+<script src="js/tema-inicial.js"></script>
 </head>
 <body>
 <a data-en="Skip to content" class="salto" href="#contenido">Saltar al contenido</a>
@@ -61,6 +63,7 @@
   </details>
   <div class="ctrl">
     <div class="ctrl-herr">
+      <button type="button" class="mini" id="tema" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg><span data-en="Dark">Oscuro</span></button>
       <span class="selector-idioma" role="group" aria-label="Idioma / Language"><a class="mini" href="apoyar" data-idioma="es" hreflang="es" lang="es" aria-label="Español" aria-current="page">ES</a><a class="mini" href="en/support" data-idioma="en" hreflang="en" lang="en" aria-label="English">EN</a></span>
     </div>
     <a class="btn btn-cab" href="descargar" data-en-href="download"><i data-i="descargar"></i><span data-en="Download">Descargar</span></a>
@@ -69,6 +72,7 @@
 <!-- cab:fin -->
 
 <main id="contenido">
+
 <section class="pag-dos apoyo-pag" id="apoyar" aria-labelledby="t-apoyar"><div class="ancho pag-dos-in">
   <div class="pag-dos-txt">
     <p class="rotulo k4"><i data-i="apoyo"></i><span data-en="Voluntary support">Apoyo voluntario</span></p>
@@ -85,13 +89,14 @@
     <p class="apoyo-caja-titulo" data-en="Choose how to contribute">Elige cómo aportar</p>
     <ul class="apoyo-lista" id="proveedores"></ul>
     <p class="apoyo-nota" data-en="Each provider charges its own fees and handles your data under its own terms. Kirchi does not receive or store your payment data.">Cada proveedor cobra sus propias comisiones y trata tus datos según sus condiciones. Kirchi no recibe ni guarda tus datos de pago.</p>
-    <p class="apoyo-sin" data-en="No money? Sharing Kirchi or leaving a <a href=&quot;suggestions&quot;>suggestion</a> also helps.">¿Sin dinero? También ayuda compartir Kirchi o dejar una <a href="sugerencias">sugerencia</a>.</p>
+    <p class="apoyo-sin" data-en="No money? Sharing Kirchi or leaving a <a href=&quot;suggestions&quot;>suggestion</a> also helps.">¿Sin dinero? También ayuda compartir Kirchi o dejar una <a href="sugerencias" data-en-href="suggestions">sugerencia</a>.</p>
   </div>
   <script type="module">
     import { pintarProveedores } from "./js/proveedores.js";
     pintarProveedores(document.getElementById("proveedores"));
   </script>
 </div></section>
+
 </main>
 
 <!-- pie:inicio -->
@@ -112,8 +117,8 @@
     <h2 data-en="Legal">Legal</h2>
     <ul class="pie-lista">
       <li><a data-en="Terms of use" href="https://github.com/MisaelAvila49/Kirchi/blob/main/LICENSE">Términos de uso</a></li>
-      <li><a data-en="Privacy" href="privacidad">Privacidad</a></li>
-      <li><a data-en="Licenses" href="licencias">Licencias</a></li>
+      <li><a data-en="Privacy" href="privacidad" data-en-href="privacy">Privacidad</a></li>
+      <li><a data-en="Licenses" href="licencias" data-en-href="licenses">Licencias</a></li>
     </ul>
   </div>
   <div>
@@ -124,6 +129,7 @@
 <!-- pie:fin -->
 
 <script src="js/iconos.js"></script>
+<script type="module" src="js/tema.js"></script>
 <script src="js/menu.js"></script>
 </body>
 </html>

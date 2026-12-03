@@ -2,202 +2,250 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kirchi.app/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <image:image><image:loc>https://kirchi.app/img/trailer-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/555-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/bode-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/exportar/01-esquema-pdf-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/exportar/02-protoboard-png-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/exportar/03-osciloscopio-svg-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/exportar/04-bom-jlcpcb-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/exportar/05-video-mp4-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/plantillas-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/asistente-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/contador-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cambiar-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/pasos-0-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cable-1-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cable-2-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cable-3-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cable-4-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cable-5-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cable-6-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/red-a-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/red-b-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/red-c-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/limpio-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/grabacion-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/amp-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/piezas-vivo-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/fabricar-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/armado-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/plantillas-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/calc-555-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/orig-proteus.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/orig-ltspice.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/orig-kicad.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/orig-falstad-colpitts.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/imp-proteus-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/imp-ltspice-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/imp-kicad-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/imp-falstad-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/limpio-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/mesa-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/gen-830-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/pb-400-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/paso-0-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cable-1-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cable-2-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cable-3-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cable-4-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cable-5-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cable-6-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/red-a-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/red-b-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/red-c-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-generar-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-trazar-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-revisar-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/ver3d-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/exp-pdf-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/exp-png-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/exp-svg-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/exp-bom-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/gerber-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/grabar-es.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/"/>
   </url>
   <url>
     <loc>https://kirchi.app/en/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <image:image><image:loc>https://kirchi.app/img/trailer-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/555-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/bode-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/exportar/01-esquema-pdf-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/exportar/02-protoboard-png-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/exportar/03-osciloscopio-svg-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/exportar/04-bom-jlcpcb-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/exportar/05-video-mp4-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/plantillas-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/asistente-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/contador-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cambiar-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/pasos-0-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cable-1-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cable-2-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cable-3-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cable-4-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cable-5-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/cable-6-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/red-a-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/red-b-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/red-c-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/limpio-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/grabacion-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/amp-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/piezas-vivo-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/fabricar-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/armado-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/plantillas-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/calc-555-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/orig-proteus.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/orig-ltspice.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/orig-kicad.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/orig-falstad-colpitts.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/imp-proteus-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/imp-ltspice-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/imp-kicad-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/imp-falstad-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/limpio-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/mesa-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/gen-830-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/pb-400-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/paso-0-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cable-1-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cable-2-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cable-3-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cable-4-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cable-5-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cable-6-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/red-a-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/red-b-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/red-c-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-generar-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-trazar-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-revisar-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/ver3d-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/exp-pdf-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/exp-png-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/exp-svg-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/exp-bom-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/gerber-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/grabar-en.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/"/>
   </url>
   <url>
     <loc>https://kirchi.app/novedades</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cinta-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-generar-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-trazar-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-revisar-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-kicad-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/exportar-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/pb-antes-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/pb-despues-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/amp-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/piezas-vivo-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/fabricar-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/armado-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/freerouting-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/ver3d-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/kicad-libreria-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/piezas-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/config-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/atajos-es.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/trailer-es.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/novedades/trailer-31-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/videos/protoboard-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/videos/importar-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/novedades/tutorial-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/piezas-vivo-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/videos/grabar-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/exportar/03-osciloscopio-svg-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/amp-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/mesa-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/imp-proteus-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/tutorial-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/grabar-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/exp-svg-es.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/novedades"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/whats-new"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/whats-new"/>
   </url>
   <url>
     <loc>https://kirchi.app/en/whats-new</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/cinta-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-generar-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-trazar-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-revisar-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-kicad-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/exportar-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/pb-antes-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/pb-despues-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/amp-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/piezas-vivo-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/fabricar-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/armado-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/freerouting-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/ver3d-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/kicad-libreria-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/piezas-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/config-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/atajos-en.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/trailer-en.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/novedades/trailer-31-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/videos/protoboard-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/videos/importar-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/novedades/tutorial-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/piezas-vivo-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/videos/grabar-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/exportar/03-osciloscopio-svg-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/amp-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/mesa-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/imp-proteus-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/tutorial-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/grabar-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/exp-svg-en.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/novedades"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/whats-new"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/whats-new"/>
   </url>
   <url>
     <loc>https://kirchi.app/guia</loc>
-    <lastmod>2026-11-22</lastmod>
-    <image:image><image:loc>https://kirchi.app/img/guia/empieza-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/videos/f5-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/armado-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/555-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/bode-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/videos/importar-es.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/fabricar-es.webp</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <image:image><image:loc>https://kirchi.app/img/c/limpio-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/f5-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/armado-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/bode-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/imp-proteus-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-revisar-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/ver3d-es.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/guia"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/guide"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/guide"/>
   </url>
   <url>
     <loc>https://kirchi.app/en/guide</loc>
-    <lastmod>2026-11-22</lastmod>
-    <image:image><image:loc>https://kirchi.app/img/guia/empieza-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/videos/f5-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/v32/armado-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/555-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/bode-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/videos/importar-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://kirchi.app/img/fabricar-en.webp</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <image:image><image:loc>https://kirchi.app/img/c/limpio-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/f5-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/armado-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/bode-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/imp-proteus-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/placa-revisar-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://kirchi.app/img/c/ver3d-en.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/guia"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/guide"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/guide"/>
   </url>
   <url>
     <loc>https://kirchi.app/descargar</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/descargar"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/download"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/download"/>
   </url>
   <url>
     <loc>https://kirchi.app/en/download</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/descargar"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/download"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/download"/>
   </url>
   <url>
     <loc>https://kirchi.app/sugerencias</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/sugerencias"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/suggestions"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/suggestions"/>
   </url>
   <url>
     <loc>https://kirchi.app/en/suggestions</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/sugerencias"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/suggestions"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/suggestions"/>
   </url>
   <url>
     <loc>https://kirchi.app/apoyar</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/apoyar"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/support"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/support"/>
   </url>
   <url>
     <loc>https://kirchi.app/en/support</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/apoyar"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/support"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/support"/>
   </url>
   <url>
     <loc>https://kirchi.app/privacidad</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/privacidad"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/privacidad"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/privacy"/>
   </url>
   <url>
-    <loc>https://kirchi.app/en/privacidad</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://kirchi.app/en/privacy</loc>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/privacidad"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/privacidad"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/privacy"/>
   </url>
   <url>
     <loc>https://kirchi.app/licencias</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/licencias"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/licencias"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/licencias"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/licenses"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/licenses"/>
   </url>
   <url>
-    <loc>https://kirchi.app/en/licencias</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://kirchi.app/en/licenses</loc>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/licencias"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/licencias"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/licencias"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/licenses"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/licenses"/>
   </url>
 </urlset>

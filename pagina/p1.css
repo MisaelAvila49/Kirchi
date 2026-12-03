@@ -1,0 +1,175 @@
+/* P1 «Novedades»: la página Novedades con, arriba, lo nuevo de la 4.0 y el recorrido de versiones.
+   Las dos historias avanzan con el scroll (base de scrollytelling aprobada en nov 2026): el estado de cada figura
+   es función pura de t = i + u, sin transiciones CSS con duración en lo que mueve el scroll.
+   Se carga después de estilos.css, relato.css y paginas.css; usa sus variables y colores de versión. */
+
+.sonda-gutter { position: absolute; left: 0; top: 0; width: var(--gutter); height: 0; visibility: hidden; pointer-events: none; }
+.p1-cab { padding-block: 36px 4px; }
+.p1-cab .pag-titulo { margin-bottom: 8px; }
+.p1-cab .lead { max-width: 64ch; }
+
+/* ===== Barra de controles de las dos historias ===== */
+.sc .ctl, .cr .ctl { width: calc(100% - 2 * var(--gutter)); margin: 0 auto; position: sticky; justify-content: space-between; gap: 8px 16px; }
+.sc-nav { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.sc-nav .ctl-estado { display: inline-block; min-width: 9.5em; text-align: center; margin: 0; }
+.sc-nav .ctl-anim { margin-left: 8px; display: inline-flex; }
+.sc-nav [data-prev], .sc-nav [data-next] { display: inline-flex; align-items: center; gap: .45em; }
+.sc-cab, .cr .sc-cab { width: calc(100% - 2 * var(--gutter)); max-width: none; margin-bottom: 8px; }
+.sc-cab .titulo { margin: 4px 0 6px; }
+
+/* ===== 1. Nuevo en la 4.0: escena pegajosa y tarjetas que cambian de lado ===== */
+.sc { position: relative; padding-top: 28px; --col: min(440px, 33vw); --alto: calc(100svh - var(--cab-h, 60px) - var(--ctl-h, 56px)); }
+.sc-escena {
+  position: sticky; top: calc(var(--cab-h, 60px) + var(--ctl-h, 56px)); height: var(--alto); overflow: clip; z-index: 1;
+  /* Retícula del osciloscopio, como la traza de versiones. */
+  background-image: linear-gradient(var(--rej) 1px, transparent 1px), linear-gradient(90deg, var(--rej) 1px, transparent 1px);
+  background-size: 100% 48px, 48px 100%;
+}
+.sc-mov { position: absolute; left: 0; top: 0; width: 600px; will-change: transform; }
+.sc-titulos { display: grid; align-items: end; text-align: center; min-height: 2.7em; margin-bottom: 10px; }
+.sc-titulos > span { grid-area: 1 / 1; font: 650 1rem/1.3 var(--sans); color: var(--ink); opacity: 0; }
+.sc-pant { border-top-width: 3px; }
+.sc-pant .pant-cuerpo { padding: 0; aspect-ratio: 2560 / 1417; overflow: hidden; background: var(--pantalla); }
+.js .sc[data-modo="animado"] .sc-pant .pant-cuerpo { aspect-ratio: auto; height: var(--pant-h, auto); }
+.sc-pant .pant-der { font-variant-numeric: tabular-nums; }
+.sc-zoom { position: absolute; inset: 0; transform-origin: 0 0; will-change: transform; }
+.sc-capa { position: absolute; inset: 0; }
+.sc-zoom img { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; object-fit: cover; border: 0; border-radius: 0; opacity: 0; }
+
+.sc-pasos { position: relative; z-index: 2; margin-top: calc(-1 * var(--alto)); pointer-events: none; }
+.sc-paso { position: relative; min-height: var(--alto); }
+.sc-pega { position: sticky; top: calc(var(--cab-h, 60px) + var(--ctl-h, 56px)); height: var(--alto); display: flex; align-items: center; padding-inline: var(--gutter); }
+.sc-paso[data-lado="der"] .sc-pega { justify-content: flex-end; }
+.sc-tarjeta {
+  pointer-events: auto; width: var(--col); padding: 24px 26px 26px;
+  background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--line); border-radius: 16px;
+  box-shadow: 0 30px 70px -30px rgba(0, 0, 0, .75);
+}
+.sc-tarjeta.activa { border-top-color: var(--cc); }
+.sc-tarjeta:focus-visible { outline: 2px solid var(--cc); outline-offset: 3px; }
+.sc-tarjeta h3 { font: 720 clamp(1.3rem, 2.2vw, 1.75rem)/1.15 var(--sans); font-stretch: 106%; margin-bottom: 8px; }
+.sc-tarjeta p:not(.ver-mini) { color: var(--ink-soft); }
+.sc-tarjeta p + p { margin-top: 8px; }
+/* Paso con secuencia nombrada: la lista de la tarjeta se marca hasta el cuadro que está en la pantalla. */
+.sc-lista { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 6px; counter-reset: sc; }
+.sc-lista li { counter-increment: sc; display: flex; align-items: center; gap: 10px; font-size: .875rem; color: var(--ink-tenue); }
+.sc-lista li::before { content: counter(sc); display: grid; place-items: center; inline-size: 22px; block-size: 22px; flex: none; border-radius: 50%; border: 1.5px solid var(--line); font: 600 .75rem/1 var(--mono); }
+.sc-lista li.hecho { color: var(--ink-soft); }
+.sc-lista li.hecho::before { border-color: var(--cc); }
+.sc-lista li.ahora { color: var(--ink); font-weight: 600; }
+.sc-lista li.ahora::before { background: var(--cc); border-color: var(--cc); color: var(--sobre-cc); }
+.sc-fija { display: none; }
+.sc-fija figcaption { font-size: .75rem; color: var(--ink-tenue); padding: 6px 10px 8px; }
+.sc-fija .pant-cuerpo { padding: 0; }
+.sc-fija .pant-cuerpo img { border: 0; border-radius: 0; }
+
+@media (max-width: 859px) {
+  .sc { --col: 100%; }
+  .sc .ctl, .cr .ctl { padding-block: 8px; gap: 6px; }
+  .sc .canales-b { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 2px; scrollbar-width: thin; }
+  .sc .canal-b { flex: none; padding: 7px 10px; min-height: 34px; }
+  .sc-nav { width: 100%; flex-wrap: nowrap; gap: 6px; }
+  .sc-nav .mini { padding: 8px 9px; min-height: 34px; white-space: nowrap; }
+  .sc-nav .ctl-largo { display: none; }
+  .sc-nav [data-prev], .sc-nav [data-next] { min-width: 40px; justify-content: center; }
+  .sc-nav .ctl-estado { min-width: 0; flex: 1; font-size: .75rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sc-nav .ctl-anim { margin-left: 0; }
+  .sc-pega { align-items: flex-end; justify-content: flex-start; padding-bottom: 14px; }
+  .sc-paso[data-lado="der"] .sc-pega { justify-content: flex-start; }
+  .sc-tarjeta { padding: 14px 16px 16px; box-shadow: 0 -10px 40px -10px rgba(0, 0, 0, .7); }
+  .sc-tarjeta h3 { font-size: 1.15rem; margin-bottom: 4px; }
+  .sc-tarjeta p:not(.ver-mini) { font-size: .9375rem; line-height: 1.5; }
+  .sc-tarjeta .ver-mini { margin-bottom: 2px; }
+  /* En el teléfono la lista de la secuencia es una fila de números; solo el cuadro en pantalla lleva su nombre. */
+  .sc-lista { grid-auto-flow: column; justify-content: start; gap: 8px; margin-top: 10px; }
+  .sc-lista li:not(.ahora) { font-size: 0; gap: 0; }
+  .sc-titulos { min-height: 2.6em; margin-bottom: 6px; }
+  .sc-titulos > span { font-size: .8125rem; }
+}
+/* Estilos copiados ocultan el estado y «Sin animación» en pantallas angostas: aquí se necesitan. */
+@media (max-width: 959px) { .sc .ctl-estado, .sc .ctl-anim, .cr .ctl-estado, .cr .ctl-anim { display: inline-flex; align-items: center; justify-content: center; } }
+
+/* «Sin animación» (y sin JavaScript): cada paso con su captura fija debajo del texto. */
+html:not(.js) .sc-escena, .sc[data-modo="apilado"] .sc-escena { display: none; }
+html:not(.js) .sc-pasos, .sc[data-modo="apilado"] .sc-pasos { margin: 0 auto; max-width: 920px; padding: 8px var(--gutter) 24px; pointer-events: auto; }
+html:not(.js) .sc-paso, .sc[data-modo="apilado"] .sc-paso { height: auto !important; min-height: 0; padding-block: 28px; border-top: 1px solid var(--line); }
+.sc[data-modo="apilado"] .sc-paso:first-child { border-top: 0; }
+html:not(.js) .sc-pega, .sc[data-modo="apilado"] .sc-pega { position: static; height: auto; display: block; padding: 0; }
+html:not(.js) .sc-tarjeta, .sc[data-modo="apilado"] .sc-tarjeta { width: auto; padding: 0; background: none; border: 0; box-shadow: none; }
+html:not(.js) .sc-fija, .sc[data-modo="apilado"] .sc-fija { display: block; margin-top: 18px; }
+html:not(.js) .sc-lista, .sc[data-modo="apilado"] .sc-lista { display: none; }
+.sc-fija.sc-fija-cuadros { display: none; }
+html:not(.js) .sc-fija-cuadros, .sc[data-modo="apilado"] .sc-fija-cuadros { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+html:not(.js) .ctl [data-prev], html:not(.js) .ctl [data-next], html:not(.js) .ctl [data-estado], html:not(.js) .ctl [data-anim],
+[data-modo="apilado"] .ctl [data-prev], [data-modo="apilado"] .ctl [data-next], [data-modo="apilado"] .ctl [data-estado] { display: none; }
+
+/* ===== 2. Cómo ha crecido Kirchi: traza que se dibuja y pista que avanza con el scroll ===== */
+.cr { padding-top: 64px; --n: 7; --alto: calc(100svh - var(--cab-h, 60px) - var(--ctl-h, 56px)); --tope: 54px; --alto-svg: 64px; }
+.cr .ctl { justify-content: flex-end; }
+.cr-alto { position: relative; }
+.cr-escena { position: sticky; top: calc(var(--cab-h, 60px) + var(--ctl-h, 56px)); height: var(--alto); overflow: clip; display: grid; grid-template-rows: auto minmax(0, 1fr); }
+.cr-traza { position: relative; height: 136px; margin-inline: var(--gutter); }
+.cr-traza::before {
+  content: ""; position: absolute; inset: 34px 0 4px; pointer-events: none;
+  background-image: linear-gradient(var(--rej) 1px, transparent 1px), linear-gradient(90deg, var(--rej2) 1px, transparent 1px);
+  background-size: 100% 19px, calc(100% / var(--n)) 100%; border-bottom: 1px solid var(--line);
+}
+.cr-titulo { position: relative; text-align: center; font: 600 .9375rem/1.3 var(--sans); color: var(--ink-soft); padding-top: 8px; }
+.cr-svg { position: absolute; left: 0; top: var(--tope); width: 100%; height: var(--alto-svg); overflow: visible; }
+.cr-svg path { fill: none; stroke: var(--cc); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.cr-base path { opacity: .25; }
+.cr-punto { position: absolute; left: 0; top: 0; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--cc, var(--c1)); box-shadow: 0 0 0 4px var(--bg), 0 0 14px var(--cc, var(--c1)); will-change: transform; }
+.cr-vers { position: absolute; inset: 0; }
+.cr-ver {
+  position: absolute; left: var(--x, 0); top: calc(var(--tope) + var(--y, 0px) - 10px); translate: -50% -100%;
+  font: 600 .875rem/1 var(--mono); color: var(--ink-soft); background: var(--bg); border: 1px solid var(--chip-line); border-top: 3px solid var(--cc); border-radius: 8px; padding: 7px 11px; min-height: 32px; cursor: pointer;
+}
+.cr-ver:hover { color: var(--ink); border-color: var(--cc); }
+.cr-ver[aria-current] { background: var(--cc); color: var(--sobre-cc); border-color: var(--cc); }
+.cr-ver:focus-visible { outline: 2px solid var(--cc); outline-offset: 3px; }
+
+.cr-pista { display: flex; min-height: 0; will-change: transform; }
+.cr-panel {
+  flex: 0 0 100%; height: 100%; container-type: size; display: grid; align-items: center;
+  grid-template-columns: minmax(0, 1fr) 60%; gap: 48px; padding: 12px var(--gutter) 20px;
+}
+.cr-txt, .cr-fig { will-change: opacity; }
+.cr-panel .ver { font: 800 clamp(4.5rem, 9vw, 8.5rem)/.95 var(--mono); letter-spacing: -.05em; color: var(--cc); margin-bottom: 14px; }
+.cr-panel h3 { font: 720 clamp(1.3rem, 2.2vw, 1.85rem)/1.15 var(--sans); font-stretch: 106%; margin-bottom: 10px; }
+.cr-txt p:not(.ver):not(.rec-accion) { color: var(--ink-soft); max-width: 46ch; }
+.cr-fig { justify-self: end; width: min(100%, calc((100cqh - 32px - 40px) * 1.6 + 2px)); }
+.cr-fig .pant-cuerpo { aspect-ratio: 16 / 10; display: grid; grid-template-rows: minmax(0, 1fr); align-items: center; min-height: 0; overflow: hidden; }
+.cr-fig .pant-cuerpo img { height: 100%; max-height: 100%; object-fit: contain; }
+.cr-fig .video-fig { height: 100%; }
+.cr .video-play { display: grid; }
+
+@media (max-width: 859px) {
+  .cr { --tope: 58px; --alto-svg: 40px; }
+  .cr-traza { height: 108px; }
+  .cr-traza::before { inset: 26px 0 4px; }
+  .cr-titulo-mas { display: none; }
+  .cr-titulo { font-size: .8125rem; padding-top: 4px; }
+  .cr-ver { font-size: .75rem; padding: 5px 6px; min-height: 26px; }
+  .cr-panel { grid-template-columns: minmax(0, 1fr); align-content: start; align-items: start; gap: 12px; padding-top: 10px; }
+  .cr-fig { order: -1; width: 100%; justify-self: stretch; }
+  .cr-panel .ver { font-size: 2.2rem; margin-bottom: 2px; }
+  .cr-panel h3 { font-size: 1.15rem; margin-bottom: 4px; }
+  .cr-txt p:not(.ver) { font-size: .9375rem; line-height: 1.5; }
+  .cr .rec-accion { margin-top: 12px; }
+  .cr .rec-accion .btn { padding: 10px 16px; font-size: .9375rem; }
+}
+
+/* «Sin animación»: lista vertical, cada versión con su pantalla. */
+html:not(.js) .cr-traza, .cr[data-modo="apilado"] .cr-traza { display: none; }
+html:not(.js) .cr-alto, .cr[data-modo="apilado"] .cr-alto { height: auto !important; }
+html:not(.js) .cr-escena, .cr[data-modo="apilado"] .cr-escena { position: static; height: auto; display: block; overflow: visible; }
+html:not(.js) .cr-pista, .cr[data-modo="apilado"] .cr-pista { display: block; transform: none !important; width: calc(100% - 2 * var(--gutter)); max-width: 920px; margin-inline: auto; }
+html:not(.js) .cr-panel, .cr[data-modo="apilado"] .cr-panel { display: block; height: auto; container-type: normal; padding: 28px 0; border-top: 1px solid var(--line); }
+.cr[data-modo="apilado"] .cr-panel:first-child { border-top: 0; }
+html:not(.js) .cr-txt, html:not(.js) .cr-fig, .cr[data-modo="apilado"] .cr-txt, .cr[data-modo="apilado"] .cr-fig { opacity: 1 !important; }
+html:not(.js) .cr-fig, .cr[data-modo="apilado"] .cr-fig { width: 100%; margin-top: 18px; }
+html:not(.js) .cr-fig .pant-cuerpo img, .cr[data-modo="apilado"] .cr-fig .pant-cuerpo img { height: auto; }
+.cr[data-modo="apilado"] .cr-panel .ver { font-size: clamp(3rem, 7vw, 5rem); }
+
+/* ===== 3. Resto de Novedades: rótulo de la 4.0 que aún no sale ===== */
+.p1-todas { padding-top: 40px; }

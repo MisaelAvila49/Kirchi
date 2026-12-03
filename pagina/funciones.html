@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" data-seccion="uso" data-tema="oscuro" data-otra-pagina="en/features">
+<html lang="es" data-seccion="recorrido" data-tema="claro" data-otra-pagina="en/features">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -36,8 +36,12 @@
 <link rel="stylesheet" href="estilos.css">
 <link rel="stylesheet" href="relato.css">
 <link rel="stylesheet" href="paginas.css">
+<link rel="stylesheet" href="rp.css">
+<link rel="stylesheet" href="p3.css">
+<link rel="stylesheet" href="tema.css">
 <script src="config.js"></script>
 <script src="js/idioma-inicial.js"></script>
+<script src="js/tema-inicial.js"></script>
 </head>
 <body>
 <a data-en="Skip to content" class="salto" href="#contenido">Saltar al contenido</a>
@@ -65,6 +69,7 @@
   <div class="ctrl">
     <div class="ctrl-herr">
       <button class="mini mini-icono" id="boton-movimiento" type="button" aria-pressed="false" aria-label="Pausar movimiento"><span class="ic-p"><i data-i="pausa"></i></span><span class="ic-r"><i data-i="reproducir"></i></span></button>
+      <button type="button" class="mini" id="tema" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg><span data-en="Dark">Oscuro</span></button>
       <span class="selector-idioma" role="group" aria-label="Idioma / Language"><a class="mini" href="funciones" data-idioma="es" hreflang="es" lang="es" aria-label="Español" aria-current="page">ES</a><a class="mini" href="en/features" data-idioma="en" hreflang="en" lang="en" aria-label="English">EN</a></span>
     </div>
     <a class="btn btn-cab" href="descargar" data-en-href="download"><i data-i="descargar"></i><span data-en="Download">Descargar</span></a>
@@ -106,6 +111,7 @@
         <button type="button" class="canal-os k2" data-os="macos">macOS</button>
         <button type="button" class="canal-os k3" data-os="linux">Linux</button>
       </div>
+      <p class="sale-40-bloque"><b class="sale-40-ver">4.0</b><span class="sale-40"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span data-en="Out December 11">Sale el 11 de diciembre</span></span></p>
       <a class="btn btn-grande js-dl" href="descargar" data-en-href="download" id="cta-principal"><i data-i="descargar"></i><span class="js-dl-txt" data-en="Download">Descargar</span></a>
       <p class="dato js-dl-dato"></p>
     </div>
@@ -116,7 +122,8 @@
   <li class="k1"><i data-i="gratis"></i><span data-en="Free">Gratis</span></li>
   <li class="k2"><i data-i="sincuenta"></i><span data-en="No account">Sin cuenta</span></li>
   <li class="k3"><i data-i="sinconexion"></i><span data-en="Offline, no data sent">Sin internet y sin enviar datos</span></li>
-  <li class="k4" title="Instalador de Windows de 97.7 MB y de 335 a 345 MB de memoria con mil piezas abiertas, medido en Kirchi 3.1.1." data-en-title="Windows installer of 97.7 MB and 335 to 345 MB of memory with a thousand parts open, measured in Kirchi 3.1.1."><i data-i="ligero"></i><span data-en="Light: under 100 MB">Ligero: menos de 100 MB</span><span class="solo-lector" data-en=". Windows installer of 97.7 MB and 335 to 345 MB of memory with a thousand parts open, measured in Kirchi 3.1.1.">. Instalador de Windows de 97.7 MB y de 335 a 345 MB de memoria con mil piezas abiertas, medido en Kirchi 3.1.1.</span></li>
+  <!-- LIGERO 4.0 (lote AZ, 28 nov 2026): instalador de Windows de la rama v4.0 construido con electron-builder (nsis, sin publicar), 101,309,841 bytes; memoria con mil piezas en 1080p, tres corridas de 283, 277 y 284 MB (lote AM, docs/interno/versiones/4.0.0/rendimiento-resultados.md). Al publicar, se vuelve a medir el instalador firmado. -->
+  <li class="k4" title="Instalador de Windows de 100 MB y de 277 a 284 MB de memoria con mil piezas abiertas, medido en Kirchi 4.0." data-en-title="Windows installer of 100 MB and 277 to 284 MB of memory with a thousand parts open, measured in Kirchi 4.0."><i data-i="ligero"></i><span data-en="Light: a 100 MB installer">Ligero: instalador de 100 MB</span><span class="solo-lector" data-en=". Windows installer of 100 MB and 277 to 284 MB of memory with a thousand parts open, measured in Kirchi 4.0.">. Instalador de Windows de 100 MB y de 277 a 284 MB de memoria con mil piezas abiertas, medido en Kirchi 4.0.</span></li>
   <li class="k1"><i data-i="web"></i><span data-en="English and Spanish">Español e inglés</span></li>
   <li class="k2"><i data-i="kirchi"></i><span data-en="Windows, macOS and Linux">Windows, macOS y Linux</span></li>
 </ul></div></section>
@@ -126,7 +133,6 @@
     <div class="trailer-cab">
       <p class="rotulo k3"><i data-i="video"></i><span data-en="Trailer">Tráiler</span></p>
       <h2 class="titulo" id="t-trailer" data-en="See it work before you install it">Míralo funcionar antes de instalarlo</h2>
-      <p class="trailer-aviso mono" data-en="Nothing loads from YouTube until you press play.">Hasta que lo reproduzcas no se carga nada de YouTube.</p>
       <p class="trailer-enlace"><a href="https://www.youtube.com/watch?v=jf7WSukPmgM" data-en-href="https://www.youtube.com/watch?v=X_N-icyevDk" data-en="Watch it on YouTube">Verlo en YouTube</a></p>
     </div>
     <figure class="poster poster-d" id="trailer" data-yt-es="jf7WSukPmgM" data-yt-en="X_N-icyevDk" data-yt-titulo-es="Novedades de Kirchi 3.2" data-yt-titulo-en="What&#39;s new in Kirchi 3.2">
@@ -136,363 +142,155 @@
   </div>
 </div></section>
 
-<section class="consola-sec" id="uso" aria-labelledby="t-uso"><div class="ancho">
-  <header class="hist-cab">
-    <p class="rotulo k2"><i data-i="osciloscopio"></i><span data-en="Day to day">Día a día</span></p>
-    <h2 class="titulo" id="t-uso" data-en="What you do with Kirchi">Qué haces con Kirchi</h2>
-  </header>
-  <div class="consola k1" data-consola>
-    <div class="cons-teclas" role="tablist" aria-orientation="vertical" data-en-aria-label="Features" aria-label="Funciones">
-      <button type="button" role="tab" class="cons-tecla k1" id="cons-tab-0" aria-controls="cons-pan-0" aria-selected="true" tabindex="0"><span class="tecla mono" aria-hidden="true">F5</span><span class="cons-tit" data-en="Press F5 and watch the voltage">Pulsa F5 y mira el voltaje</span><span class="cons-barra" aria-hidden="true"><i></i></span></button>
-      <button type="button" role="tab" class="cons-tecla k2" id="cons-tab-1" aria-controls="cons-pan-1" aria-selected="false" tabindex="-1"><span class="tecla mono" aria-hidden="true" data-en="Measure">Medir</span><span class="cons-tit" data-en="Measure like in the lab">Mide como en el laboratorio</span><span class="cons-barra" aria-hidden="true"><i></i></span></button>
-      <button type="button" role="tab" class="cons-tecla k3" id="cons-tab-2" aria-controls="cons-pan-2" aria-selected="false" tabindex="-1"><span class="tecla mono" aria-hidden="true">Bode</span><span class="cons-tit" data-en="Analyze with ngspice">Analiza con ngspice</span><span class="cons-barra" aria-hidden="true"><i></i></span></button>
-      <button type="button" role="tab" class="cons-tecla k4" id="cons-tab-3" aria-controls="cons-pan-3" aria-selected="false" tabindex="-1"><span class="tecla mono" aria-hidden="true">ƒx</span><span class="cons-tit" data-en="Calculate and build the circuit">Calcula y arma el circuito</span><span class="cons-barra" aria-hidden="true"><i></i></span></button>
-      <button type="button" role="tab" class="cons-tecla k1" id="cons-tab-4" aria-controls="cons-pan-4" aria-selected="false" tabindex="-1"><span class="tecla mono" aria-hidden="true">REC</span><span class="cons-tit" data-en="Record your practice on video">Graba tu práctica en video</span><span class="cons-barra" aria-hidden="true"><i></i></span></button>
-      <button type="button" role="tab" class="cons-tecla k2" id="cons-tab-5" aria-controls="cons-pan-5" aria-selected="false" tabindex="-1"><span class="tecla mono" aria-hidden="true">PNG</span><span class="cons-tit" data-en="Export for your report">Exporta para tu reporte</span><span class="cons-barra" aria-hidden="true"><i></i></span></button>
-      <button type="button" role="tab" class="cons-tecla k3" id="cons-tab-6" aria-controls="cons-pan-6" aria-selected="false" tabindex="-1"><span class="tecla mono" aria-hidden="true" data-en="Templates">Plantillas</span><span class="cons-tit" data-en="Start from a template">Empieza desde una plantilla</span><span class="cons-barra" aria-hidden="true"><i></i></span></button>
-      <button type="button" role="tab" class="cons-tecla k4" id="cons-tab-7" aria-controls="cons-pan-7" aria-selected="false" tabindex="-1"><span class="tecla mono" aria-hidden="true" data-en="AI">IA</span><span class="cons-tit" data-en="An AI assistant, if you want one">Un asistente de IA, si quieres</span><span class="cons-barra" aria-hidden="true"><i></i></span></button>
-    </div>
-    <div class="cons-lecturas" aria-live="off">
-      <p class="cons-lec k1" id="cons-lec-0" data-en="Wires are colored by voltage and current moves through every branch. Eight speeds, from ×10 to ×0.001.">Los cables se pintan según su voltaje y la corriente se mueve por cada rama. Ocho velocidades, de ×10 a ×0.001.</p>
-      <p class="cons-lec k2" id="cons-lec-1" data-en="Multimeter, four-channel oscilloscope and, with right click › Measure, probes on any wire.">Multímetro, osciloscopio de cuatro canales y, con clic derecho › Medir, puntas sobre cualquier cable.</p>
-      <p class="cons-lec k3" id="cons-lec-2" data-en="Bode, Fourier and transient, with cursors and ranges you can type.">Bode, Fourier y transitorio, con cursores y rangos que se escriben.</p>
-      <p class="cons-lec k4" id="cons-lec-3" data-en="Six calculators show the equation with your values, pick commercial values and place the circuit.">Seis calculadoras muestran la ecuación con tus valores, eligen valores comerciales y colocan el circuito.</p>
-      <p class="cons-lec k1" id="cons-lec-4" data-en="Record the Kirchi window as MP4, with pause and with or without a microphone, to explain a circuit or hand in a lab practice.">Graba la ventana de Kirchi en MP4, con pausa y con o sin micrófono, para explicar un circuito o entregar una práctica.</p>
-      <p class="cons-lec k2" id="cons-lec-5" data-en="Schematics and plots as PNG, SVG and PDF, and the window as MP4 video.">Esquemas y gráficas en PNG, SVG y PDF, y la ventana en video MP4.</p>
-      <p class="cons-lec k3" id="cons-lec-6" data-en="Fifteen circuits ready to simulate, from the voltage divider to the 555.">Quince circuitos listos para simular, del divisor de voltaje al 555.</p>
-      <p class="cons-lec k4" id="cons-lec-7" data-en="An assistant like Claude can build, simulate and measure in Kirchi through the MCP protocol. It comes off and everything happens on your computer.">Un asistente como Claude puede armar, simular y medir en Kirchi por el protocolo MCP. Viene apagado y todo ocurre en tu computadora.</p>
-    </div>
-    <div class="cons-pantalla">
-      <div class="cons-panel activo" role="tabpanel" id="cons-pan-0" aria-labelledby="cons-tab-0" aria-describedby="cons-lec-0" tabindex="0">
-        <figure class="pant cons-fig k1" data-video>
-          <div class="pant-cab mono"><b class="canal-et">CH1</b><span data-en="Simulate">Simular</span><span class="pant-der">F5</span></div>
-          <div class="pant-cuerpo"><div class="video-fig">
-            <video muted playsinline loop preload="none" src="videos/f5-es.mp4" data-en-src="videos/f5-en.mp4" poster="videos/f5-es.webp" data-en-poster="videos/f5-en.webp" width="1280" height="800" data-en-aria-label="Kirchi simulating a circuit: wires change color with the voltage and the current moves." aria-label="Kirchi simulando un circuito: los cables cambian de color con el voltaje y la corriente se mueve."></video>
-            <button type="button" class="video-play" aria-label="Reproducir el video"><span class="vp-r"><i data-i="reproducir"></i></span><span class="vp-p"><i data-i="pausa"></i></span></button>
-          </div></div>
-        </figure>
-      </div>
-      <div class="cons-panel" role="tabpanel" id="cons-pan-1" aria-labelledby="cons-tab-1" aria-describedby="cons-lec-1" tabindex="0" inert>
-        <figure class="pant cons-fig k2">
-          <div class="pant-cab mono"><b class="canal-et">CH2</b><span data-en="Measure">Medir</span><span class="pant-der">CH1 · CH2 · CH3 · CH4</span></div>
-          <div class="pant-cuerpo"><img src="img/555-es.webp" data-en-src="img/555-en.webp" width="2280" height="1283" loading="lazy" data-en-alt="Four-channel oscilloscope with the signals of a 555 astable and its probes on the schematic." alt="Osciloscopio de cuatro canales con las señales de un 555 astable y sus sondas sobre el esquema."></div>
-        </figure>
-      </div>
-      <div class="cons-panel" role="tabpanel" id="cons-pan-2" aria-labelledby="cons-tab-2" aria-describedby="cons-lec-2" tabindex="0" inert>
-        <figure class="pant cons-fig k3">
-          <div class="pant-cab mono"><b class="canal-et">CH3</b><span data-en="Analyze">Analizar</span><span class="pant-der">ngspice 47</span></div>
-          <div class="pant-cuerpo"><img src="img/bode-es.webp" data-en-src="img/bode-en.webp" width="1360" height="765" loading="lazy" data-en-alt="Bode plot of a 60 Hz notch filter, with the schematic and the analysis panel." alt="Diagrama de Bode de un filtro notch de 60 Hz, con el esquema y el panel de análisis."></div>
-        </figure>
-      </div>
-      <div class="cons-panel" role="tabpanel" id="cons-pan-3" aria-labelledby="cons-tab-3" aria-describedby="cons-lec-3" tabindex="0" inert>
-        <figure class="pant cons-fig k4" data-video>
-          <div class="pant-cab mono"><b class="canal-et">CH4</b><span data-en="Calculators">Calculadoras</span><span class="pant-der">6</span></div>
-          <div class="pant-cuerpo"><div class="video-fig">
-            <video muted playsinline loop preload="none" src="videos/calculadora-es.mp4" data-en-src="videos/calculadora-en.mp4" poster="videos/calculadora-es.webp" data-en-poster="videos/calculadora-en.webp" width="1280" height="800" data-en-aria-label="A Kirchi calculator showing the equation with your values and placing the circuit." aria-label="Una calculadora de Kirchi que muestra la ecuación con tus valores y coloca el circuito."></video>
-            <button type="button" class="video-play" aria-label="Reproducir el video"><span class="vp-r"><i data-i="reproducir"></i></span><span class="vp-p"><i data-i="pausa"></i></span></button>
-          </div></div>
-        </figure>
-      </div>
-      <div class="cons-panel" role="tabpanel" id="cons-pan-4" aria-labelledby="cons-tab-4" aria-describedby="cons-lec-4" tabindex="0" inert>
-        <figure class="pant cons-fig k1" data-video>
-          <div class="pant-cab mono"><b class="canal-et">CH5</b><span data-en="Record">Grabar</span><span class="pant-der">MP4</span></div>
-          <div class="pant-cuerpo"><div class="video-fig">
-            <video muted playsinline loop preload="none" src="videos/grabar-es.mp4" data-en-src="videos/grabar-en.mp4" poster="videos/grabar-es.webp" data-en-poster="videos/grabar-en.webp" width="1280" height="800" data-en-aria-label="Kirchi recording the screen while simulating a 555, with the recording time, Pause and Stop in view." aria-label="Kirchi grabando la pantalla mientras simula un 555, con el tiempo de grabación, Pausar y Detener a la vista."></video>
-            <button type="button" class="video-play" aria-label="Reproducir el video"><span class="vp-r"><i data-i="reproducir"></i></span><span class="vp-p"><i data-i="pausa"></i></span></button>
-          </div></div>
-        </figure>
-      </div>
-      <div class="cons-panel" role="tabpanel" id="cons-pan-5" aria-labelledby="cons-tab-5" aria-describedby="cons-lec-5" tabindex="0" inert>
-        <figure class="pant cons-fig k2" data-carrusel>
-          <div class="pant-cab mono"><b class="canal-et">CH6</b><span data-en="Export">Exportar</span><span class="pant-der">PNG · SVG · PDF · MP4</span></div>
-          <div class="pant-cuerpo car">
-            <div class="car-visor" aria-live="off" aria-roledescription="carousel" data-en-aria-label="Export formats" aria-label="Formatos de exportación">
-              <img class="car-lamina activa" role="tabpanel" id="car-lam-0" aria-labelledby="car-tab-0" aria-hidden="false" src="img/exportar/01-esquema-pdf-es.webp" data-en-src="img/exportar/01-esquema-pdf-en.webp" width="1280" height="800" loading="lazy" data-en-alt="The circuit schematic exported to PDF." alt="Esquema del circuito exportado a PDF.">
-              <img class="car-lamina" role="tabpanel" id="car-lam-1" aria-labelledby="car-tab-1" aria-hidden="true" src="img/exportar/02-protoboard-png-es.webp" data-en-src="img/exportar/02-protoboard-png-en.webp" width="1280" height="800" loading="lazy" data-en-alt="Breadboard exported to PNG." alt="Protoboard exportada a PNG.">
-              <img class="car-lamina" role="tabpanel" id="car-lam-2" aria-labelledby="car-tab-2" aria-hidden="true" src="img/exportar/03-osciloscopio-svg-es.webp" data-en-src="img/exportar/03-osciloscopio-svg-en.webp" width="1280" height="800" loading="lazy" data-en-alt="Oscilloscope plot exported to SVG." alt="Gráfica del osciloscopio exportada a SVG.">
-              <img class="car-lamina" role="tabpanel" id="car-lam-3" aria-labelledby="car-tab-3" aria-hidden="true" src="img/exportar/04-bom-jlcpcb-es.webp" data-en-src="img/exportar/04-bom-jlcpcb-en.webp" width="1280" height="800" loading="lazy" data-en-alt="Bill of materials for JLCPCB." alt="Lista de materiales para JLCPCB.">
-              <img class="car-lamina" role="tabpanel" id="car-lam-4" aria-labelledby="car-tab-4" aria-hidden="true" src="img/exportar/05-video-mp4-es.webp" data-en-src="img/exportar/05-video-mp4-en.webp" width="1280" height="800" loading="lazy" data-en-alt="Window recording as MP4 video." alt="Grabación de la ventana en video MP4.">
-              <span class="car-rotulo mono" aria-hidden="true">PDF</span>
-            </div>
-            <div class="car-pie">
-              <div class="car-tabs" role="tablist" data-en-aria-label="Export formats" aria-label="Formatos de exportación">
-              <button type="button" role="tab" class="car-tab" id="car-tab-0" aria-controls="car-lam-0" aria-selected="true" tabindex="0" data-fmt="PDF" data-lbl-es="Esquema en PDF" data-lbl-en="Schematic as PDF"><span class="car-barra"><i></i></span><span class="car-fmt">PDF</span></button>
-              <button type="button" role="tab" class="car-tab" id="car-tab-1" aria-controls="car-lam-1" aria-selected="false" tabindex="-1" data-fmt="PNG" data-lbl-es="Protoboard en PNG" data-lbl-en="Breadboard as PNG"><span class="car-barra"><i></i></span><span class="car-fmt">PNG</span></button>
-              <button type="button" role="tab" class="car-tab" id="car-tab-2" aria-controls="car-lam-2" aria-selected="false" tabindex="-1" data-fmt="SVG" data-lbl-es="Gráfica en SVG" data-lbl-en="Plot as SVG"><span class="car-barra"><i></i></span><span class="car-fmt">SVG</span></button>
-              <button type="button" role="tab" class="car-tab" id="car-tab-3" aria-controls="car-lam-3" aria-selected="false" tabindex="-1" data-fmt="CSV" data-lbl-es="Lista de materiales JLCPCB" data-lbl-en="JLCPCB bill of materials"><span class="car-barra"><i></i></span><span class="car-fmt">CSV</span></button>
-              <button type="button" role="tab" class="car-tab" id="car-tab-4" aria-controls="car-lam-4" aria-selected="false" tabindex="-1" data-fmt="MP4" data-lbl-es="Video MP4" data-lbl-en="MP4 video"><span class="car-barra"><i></i></span><span class="car-fmt">MP4</span></button>
-              </div>
-              <div class="car-fila">
-                <p class="car-sigue mono"></p>
-                <button type="button" class="car-pausa" aria-pressed="false" aria-label="Pausar el carrusel"><span class="vp-p"><i data-i="pausa"></i></span><span class="vp-r"><i data-i="reproducir"></i></span></button>
-              </div>
-              <p class="car-nota mono" data-en="The slides change by themselves every 4 s while this step is active. Click or press a key to stop them.">Las láminas cambian solas cada 4 s mientras este paso está activo. Un clic o una tecla las detiene.</p>
-            </div>
-          </div>
-        </figure>
-      </div>
-      <div class="cons-panel" role="tabpanel" id="cons-pan-6" aria-labelledby="cons-tab-6" aria-describedby="cons-lec-6" tabindex="0" inert>
-        <figure class="pant cons-fig k3">
-          <div class="pant-cab mono"><b class="canal-et">CH7</b><span data-en="Templates">Plantillas</span><span class="pant-der">15</span></div>
-          <div class="pant-cuerpo"><img src="img/plantillas-es.webp" data-en-src="img/plantillas-en.webp" width="1152" height="720" loading="lazy" data-en-alt="List of the templates included in Kirchi, ready to simulate." alt="Lista de plantillas incluidas en Kirchi, listas para simular."></div>
-        </figure>
-      </div>
-      <div class="cons-panel" role="tabpanel" id="cons-pan-7" aria-labelledby="cons-tab-7" aria-describedby="cons-lec-7" tabindex="0" inert>
-        <figure class="pant cons-fig k4">
-          <div class="pant-cab mono"><b class="canal-et">CH8</b><span data-en="Assistant">Asistente</span><span class="pant-der">MCP</span></div>
-          <div class="pant-cuerpo"><img src="img/asistente-es.webp" data-en-src="img/asistente-en.webp" width="1264" height="790" loading="lazy" data-en-alt="Kirchi with the AI assistant connected through the MCP protocol, building and measuring a circuit." alt="Kirchi con el asistente de IA conectado por el protocolo MCP, armando y midiendo un circuito."></div>
-        </figure>
-      </div>
-    </div>
-    <div class="cons-ctl">
-      <div class="cons-fila">
-        <button type="button" class="cons-pausa" aria-pressed="false" data-en-aria-label="Pause the features" aria-label="Pausar las funciones"><span class="vp-p"><i data-i="pausa"></i></span><span class="vp-r"><i data-i="reproducir"></i></span></button>
-        <p class="cons-sigue mono"></p>
-      </div>
-      <p class="cons-nota mono" data-en="The features change by themselves, once: 6 s per screenshot and as long as each video lasts. A click, a key or the pause button stops them.">Las funciones cambian solas, una vez: 6 s cada captura y lo que dure cada video. Un clic, una tecla o el botón de pausa las detienen.</p>
-    </div>
-  </div>
-</div></section>
+<section class="rp" id="recorrido" data-modo="animado" aria-label="Un 555, de la plantilla a la placa" data-en-aria-label="A 555, from template to board">
 
-<section class="disparo" id="abre" data-en-aria-label="Download" aria-label="Descargar"><div class="rejilla-osc" aria-hidden="true"></div><div class="ancho disparo-in">
-  <div><h2 data-en="Open your first circuit today">Abre hoy tu primer circuito</h2><p data-en="Free, no account, and everything happens on your computer.">Gratis, sin cuenta, y todo ocurre en tu computadora.</p></div>
-  <div class="cta-bloque centro">
-    <a class="btn btn-grande js-dl" href="descargar" data-en-href="download"><i data-i="descargar"></i><span class="js-dl-txt" data-en="Download">Descargar</span></a>
-    <p class="otros js-otros"></p>
-    <p class="dato js-dl-dato"></p>
-  </div>
-</div></section>
-
-<section class="hist hist-zoom" id="nuevo" aria-labelledby="t-nuevo" data-historia="zoom"><div class="ancho">
-  <header class="hist-cab">
-    <p class="rotulo k1"><i data-i="nuevo"></i><span data-en="New in 3.2">Nuevo en la 3.2</span></p>
-    <h2 class="titulo" id="t-nuevo" data-en="The breadboard, second part">La protoboard, segunda parte</h2>
-  </header>
-  <div class="ctl ctl-zoom" role="group" data-en-aria-label="New features controls" aria-label="Controles de las novedades">
-    <div class="canales-b">
-      <button type="button" class="mini canal-b k3" data-ir="0" aria-label="Casi todo lo nuevo es para la protoboard" data-en-aria-label="Almost everything new is for the breadboard"><b data-en="3.2">3.2</b></button>
-      <button type="button" class="mini canal-b k2" data-ir="1" aria-label="Cambiar protoboards" data-en-aria-label="Change breadboards"><b data-en="Change">Cambiar</b></button>
-      <button type="button" class="mini canal-b k3" data-ir="2" aria-label="Armar paso a paso" data-en-aria-label="Build step by step"><b data-en="Build">Armar</b></button>
-      <button type="button" class="mini canal-b k4" data-ir="3" aria-label="Los cables, en el orden de la señal" data-en-aria-label="The wires, in signal order"><b data-en="Wires">Cables</b></button>
-      <button type="button" class="mini canal-b k1" data-ir="4" aria-label="Un solo valor por red" data-en-aria-label="One value per net"><b data-en="Nets">Redes</b></button>
-      <button type="button" class="mini canal-b k2" data-ir="5" aria-label="Lienzo limpio con osciloscopio flotante" data-en-aria-label="Clean canvas with a floating oscilloscope"><b data-en="Canvas">Lienzo</b></button>
-      <button type="button" class="mini canal-b k3" data-ir="6" aria-label="El osciloscopio entra al video" data-en-aria-label="The oscilloscope goes into the video"><b data-en="Record">Grabar</b></button>
-    </div>
-    <button type="button" class="mini" data-prev data-en="‹ Previous">‹ Anterior</button>
-    <button type="button" class="mini" data-next data-en="Next ›">Siguiente ›</button>
-    <span class="ctl-estado mono" data-estado></span>
-    <button type="button" class="mini ctl-anim" data-anim aria-pressed="false" data-en="No animation">Sin animación</button>
-  </div>
-  <div class="hist-grid">
-    <div class="esc"><div class="esc-lienzo">
-        <figure class="pant esc-fig k3" data-fig="0">
-          <div class="pant-cuerpo"><div class="zoom-capa">
-            <img class="cuadro activo" src="img/v32/contador-es.webp" data-en-src="img/v32/contador-en.webp" width="2560" height="1417" loading="lazy" alt="Contador de 0 a 99 en dos protoboards de 830 en Kirchi." data-en-alt="A 0 to 99 counter on two 830 breadboards in Kirchi.">
-          </div></div>
-        </figure>
-        <figure class="pant esc-fig k2" data-fig="1">
-          <div class="pant-cuerpo"><div class="zoom-capa">
-            <img class="cuadro activo" src="img/v32/cambiar-es.webp" data-en-src="img/v32/cambiar-en.webp" width="2560" height="1417" loading="lazy" alt="Menú del clic derecho con Cambiar protoboards abierto y sus combinaciones de placas." data-en-alt="Right-click menu with Change breadboards open and its board combinations.">
-          </div></div>
-        </figure>
-        <figure class="pant esc-fig k3" data-fig="2">
-          <div class="pant-cuerpo"><div class="zoom-capa">
-            <img class="cuadro activo" src="img/v32/pasos-0-es.webp" data-en-src="img/v32/pasos-0-en.webp" width="2560" height="1417" loading="lazy" alt="Armar paso a paso en su primer paso: el NE555 sobre el canal central." data-en-alt="Build step by step on its first step: the NE555 over the center channel.">
-          </div></div>
-        </figure>
-        <figure class="pant esc-fig k4" data-fig="3" data-cuadros>
-          <div class="pant-cuerpo"><div class="zoom-capa">
-            <img class="cuadro activo" src="img/v32/cable-1-es.webp" data-en-src="img/v32/cable-1-en.webp" width="2560" height="1417" loading="lazy" alt="Armar paso a paso en los cables de señal, con el cable actual marcado en la protoboard." data-en-alt="Build step by step on the signal wires, with the current wire marked on the breadboard.">
-            <img class="cuadro" src="img/v32/cable-2-es.webp" data-en-src="img/v32/cable-2-en.webp" width="2560" height="1417" loading="lazy" alt="Armar paso a paso marcando el cable 2 de la etapa del 555 en la protoboard." data-en-alt="Build step by step marking wire 2 of the 555 stage on the breadboard." aria-hidden="true">
-            <img class="cuadro" src="img/v32/cable-3-es.webp" data-en-src="img/v32/cable-3-en.webp" width="2560" height="1417" loading="lazy" alt="Armar paso a paso marcando el cable 3 de la etapa del 555 en la protoboard." data-en-alt="Build step by step marking wire 3 of the 555 stage on the breadboard." aria-hidden="true">
-            <img class="cuadro" src="img/v32/cable-4-es.webp" data-en-src="img/v32/cable-4-en.webp" width="2560" height="1417" loading="lazy" alt="Armar paso a paso marcando el cable 4 de la etapa del 555 en la protoboard." data-en-alt="Build step by step marking wire 4 of the 555 stage on the breadboard." aria-hidden="true">
-            <img class="cuadro" src="img/v32/cable-5-es.webp" data-en-src="img/v32/cable-5-en.webp" width="2560" height="1417" loading="lazy" alt="Armar paso a paso marcando el cable 5 de la etapa del 555 en la protoboard." data-en-alt="Build step by step marking wire 5 of the 555 stage on the breadboard." aria-hidden="true">
-            <img class="cuadro" src="img/v32/cable-6-es.webp" data-en-src="img/v32/cable-6-en.webp" width="2560" height="1417" loading="lazy" alt="Armar paso a paso marcando el cable 6 de la etapa del 555 en la protoboard." data-en-alt="Build step by step marking wire 6 of the 555 stage on the breadboard." aria-hidden="true">
-          </div></div>
-        </figure>
-        <figure class="pant esc-fig k1" data-fig="4" data-cuadros>
-          <div class="pant-cuerpo"><div class="zoom-capa">
-            <img class="cuadro activo" src="img/v32/red-a-es.webp" data-en-src="img/v32/red-a-en.webp" width="2560" height="1417" loading="lazy" alt="Protoboard simulándose con un valor por red y la red bajo el ratón marcada." data-en-alt="Breadboard running with one value per net and the net under the pointer marked.">
-            <img class="cuadro" src="img/v32/red-b-es.webp" data-en-src="img/v32/red-b-en.webp" width="2560" height="1417" loading="lazy" alt="Otra red de la protoboard marcada al pasar el ratón, con su único valor." data-en-alt="Another breadboard net marked on hover, with its single value." aria-hidden="true">
-            <img class="cuadro" src="img/v32/red-c-es.webp" data-en-src="img/v32/red-c-en.webp" width="2560" height="1417" loading="lazy" alt="Otra red de la protoboard marcada al pasar el ratón, con su único valor." data-en-alt="Another breadboard net marked on hover, with its single value." aria-hidden="true">
-          </div></div>
-        </figure>
-        <figure class="pant esc-fig k2" data-fig="5">
-          <div class="pant-cuerpo"><div class="zoom-capa">
-            <img class="cuadro activo" src="img/v32/limpio-es.webp" data-en-src="img/v32/limpio-en.webp" width="2560" height="1417" loading="lazy" alt="Lienzo limpio con el esquema, la protoboard y el osciloscopio en un panel flotante." data-en-alt="Clean canvas with the schematic, the breadboard and the oscilloscope in a floating panel.">
-          </div></div>
-        </figure>
-        <figure class="pant esc-fig k3" data-fig="6">
-          <div class="pant-cuerpo"><div class="zoom-capa">
-            <img class="cuadro activo" src="img/v32/grabacion-es.webp" data-en-src="img/v32/grabacion-en.webp" width="2560" height="1417" loading="lazy" alt="Grabación de pantalla con el osciloscopio en su propia ventana dentro del cuadro." data-en-alt="Screen recording with the oscilloscope in its own window inside the frame.">
-          </div></div>
-        </figure>
-    </div></div>
-    <div class="pasos">
-      <article class="paso k3" data-paso="0" data-etq="3.2" data-lado="izq" data-foco="0.5 0.5 1" tabindex="-1">
-        <div class="paso-txt">
-        <p class="ver-mini mono" aria-hidden="true">1 / 7</p>
-        <h3 data-en="Almost everything new is for the breadboard">Casi todo lo nuevo es para la protoboard</h3>
-        <p data-en="A 0 to 99 counter built on two 830 breadboards, running in Kirchi 3.2.">Un contador de 0 a 99 armado en dos protoboards de 830, simulándose en Kirchi 3.2.</p></div>
-        <div class="paso-slot"></div>
-      </article>
-      <article class="paso k2" data-paso="1" data-etq="Cambiar" data-lado="der" data-foco="0.2 0.64 1.35" tabindex="-1">
-        <div class="paso-txt">
-        <p class="ver-mini mono" aria-hidden="true">2 / 7</p>
-        <h3 data-en="Change breadboards">Cambiar protoboards</h3>
-        <p data-en="Right click spreads the circuit over the breadboards you already placed, of 830, 400 or 170 points, or changes it to another combination.">El clic derecho reparte el circuito en las protoboards que ya pusiste, de 830, 400 o 170 puntos, o lo cambia a otra combinación.</p></div>
-        <div class="paso-slot"></div>
-      </article>
-      <article class="paso k3" data-paso="2" data-etq="Armar" data-lado="izq" data-foco="0.5 0.39 1.3" tabindex="-1">
-        <div class="paso-txt">
-        <p class="ver-mini mono" aria-hidden="true">3 / 7</p>
-        <h3 data-en="Build step by step">Armar paso a paso</h3>
-        <p data-en="Build step by step shows how to build the breadboard: first the chips, then the jumpers to the rails, resistors and capacitors.">Armar paso a paso muestra cómo armar la protoboard: primero los integrados, luego los puentes a los rieles, las resistencias y capacitores.</p></div>
-        <div class="paso-slot"></div>
-      </article>
-      <article class="paso k4" data-paso="3" data-etq="Cables" data-lado="der" data-foco="0.5 0.415 1.25" tabindex="-1">
-        <div class="paso-txt">
-        <p class="ver-mini mono" aria-hidden="true">4 / 7</p>
-        <h3 data-en="The wires, in signal order">Los cables, en el orden de la señal</h3>
-        <p data-en="Finally come the wires, one at a time and in the order the signal follows.">Al final van los cables, uno por uno y en el orden que sigue la señal.</p></div>
-        <div class="paso-slot"></div>
-      </article>
-      <article class="paso k1" data-paso="4" data-etq="Redes" data-lado="izq" data-foco="0.5 0.39 1.35" tabindex="-1">
-        <div class="paso-txt">
-        <p class="ver-mini mono" aria-hidden="true">5 / 7</p>
-        <h3 data-en="One value per net">Un solo valor por red</h3>
-        <p data-en="In colors and values, each net shows a single value, and hovering marks all its holes.">En colores y valores, cada red lleva un solo valor, y al pasar el ratón se marcan todos sus agujeros.</p>
-        <p data-en="Voltage colors take their scale from the signals: a small voltage now shows its color.">Los colores de voltaje toman la escala de las señales: un voltaje chico ya se ve de color.</p></div>
-        <div class="paso-slot"></div>
-      </article>
-      <article class="paso k2" data-paso="5" data-etq="Lienzo" data-lado="izq" data-foco="0.5 0.62 1" tabindex="-1">
-        <div class="paso-txt">
-        <p class="ver-mini mono" aria-hidden="true">6 / 7</p>
-        <h3 data-en="Clean canvas with a floating oscilloscope">Lienzo limpio con osciloscopio flotante</h3>
-        <p data-en="The clean canvas has a bar with Simulate, Record and the oscilloscope in a floating panel.">El lienzo limpio tiene una barra con Simular, Grabar y el osciloscopio en un panel flotante.</p>
-        <p data-en="The arrow next to Simulate chooses whether the schematic or the breadboard is simulated.">La flecha junto a Simular elige si se simula el esquema o la protoboard.</p></div>
-        <div class="paso-slot"></div>
-      </article>
-      <article class="paso k3" data-paso="6" data-etq="Grabar" data-lado="izq" data-foco="0.7 0.33 1.35" tabindex="-1">
-        <div class="paso-txt">
-        <p class="ver-mini mono" aria-hidden="true">7 / 7</p>
-        <h3 data-en="The oscilloscope goes into the video">El osciloscopio entra al video</h3>
-        <p data-en="When recording, an oscilloscope open in its own window goes into the video.">Al grabar, el osciloscopio abierto en su propia ventana entra al video.</p></div>
-        <div class="paso-slot"></div>
-      </article>
+  <div class="rp-barra">
+    <div class="rp-controles">
+      <button type="button" class="mini" data-ir="-1" data-en="‹ Previous" aria-label="Paso anterior" data-en-aria-label="Previous step">‹ Anterior</button>
+      <span class="rp-cuenta" aria-hidden="true"><b>1</b>&nbsp;/&nbsp;27</span>
+      <button type="button" class="mini" data-ir="1" data-en="Next ›" aria-label="Paso siguiente" data-en-aria-label="Next step">Siguiente ›</button>
+      <button type="button" class="mini rp-sin" aria-pressed="false" data-en="No animation">Sin animación</button>
     </div>
   </div>
-  <p class="nota-cuadros mono" data-en="In Wires and Nets the screenshot changes by itself every 1.6 s while the step is active. The pause button at the top stops it.">En Cables y Redes la captura cambia sola cada 1.6 s mientras el paso está activo. El botón de pausa de arriba la detiene.</p>
-</div></section>
-
-<section class="recorrido" id="crecimiento" aria-labelledby="t-crec">
-<div class="ancho rec-cab">
-  <header class="hist-cab">
-    <p class="rotulo k1"><i data-i="nuevo"></i><span data-en="Version by version">Versión por versión</span></p>
-    <h2 class="titulo" id="t-crec" data-en="How Kirchi has grown">Cómo ha crecido Kirchi</h2>
-  </header>
-  <button type="button" class="mini ctl-anim" data-anim aria-pressed="false" data-en="No animation">Sin animación</button>
-</div>
-<div class="rec-alto">
-  <div class="rec-cents" aria-hidden="true">
-    <i class="rec-cent" style="--i:0"></i>
-    <i class="rec-cent" style="--i:1"></i>
-    <i class="rec-cent" style="--i:2"></i>
-    <i class="rec-cent" style="--i:3"></i>
-    <i class="rec-cent" style="--i:4"></i>
-    <i class="rec-cent" style="--i:5"></i>
+  <div class="rp-escena" aria-hidden="true">
+    <p class="rp-titulo"><span></span><span></span></p>
+    <figure class="rp-marco pant k1" data-marco="plan" data-ar="1.77778"><div class="pant-cab"><span class="rp-pest"><b><span data-en="Schematic">Esquema</span></b><span data-en="Breadboard">Protoboard</span><span data-en="Board">Placa</span></span><span class="pant-der"><span data-en="Templates">Plantillas</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/plantillas-es.webp" data-en-src="img/c/plantillas-en.webp" data-img="plantillas" alt="El panel Plantillas con el 555 astable elegido y colocado en el esquema." data-en-alt="The Templates panel with the 555 astable chosen and placed in the schematic." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k1" data-marco="calc" data-ar="1.77778"><div class="pant-cab"><span class="rp-pest"><b><span data-en="Schematic">Esquema</span></b><span data-en="Breadboard">Protoboard</span><span data-en="Board">Placa</span></span><span class="pant-der"><span data-en="Calculators">Calculadoras</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/calc-555-es.webp" data-en-src="img/c/calc-555-en.webp" data-img="calc-555" alt="La calculadora 555 astable con la ecuación de la frecuencia, el ciclo de trabajo y los valores comerciales de R1 y R2." data-en-alt="The 555 astable calculator with the frequency equation, the duty cycle and the standard values of R1 and R2." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k2" data-marco="o_pr" data-ar="1.77778"><div class="pant-cab"><span class="canal-et">Proteus</span><span class="rp-ext">.pdsprj</span><span class="pant-der"><span data-en="The original">El original</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/orig-proteus.webp" alt="La computadora analógica, abierta en Proteus." data-en-alt="The analog computer, open in Proteus." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k2" data-marco="o_lt" data-ar="1.77778"><div class="pant-cab"><span class="canal-et">LTspice</span><span class="rp-ext">.asc</span><span class="pant-der"><span data-en="The original">El original</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/orig-ltspice.webp" alt="Tres rectificadores, abiertos en LTspice." data-en-alt="Three rectifiers, open in LTspice." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k2" data-marco="o_ki" data-ar="1.77742"><div class="pant-cab"><span class="canal-et">KiCad</span><span class="rp-ext">.kicad_sch</span><span class="pant-der"><span data-en="The original">El original</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/orig-kicad.webp" alt="Un amplificador, abierto en KiCad." data-en-alt="An amplifier, open in KiCad." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k2" data-marco="o_fa" data-ar="1.77857"><div class="pant-cab"><span class="canal-et">Falstad</span><span class="rp-ext">.txt</span><span class="pant-der"><span data-en="The original">El original</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/orig-falstad-colpitts.webp" alt="Un oscilador Colpitts, abierto en Falstad." data-en-alt="A Colpitts oscillator, open in Falstad." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k2" data-marco="k_pr" data-ar="1.77821"><div class="pant-cab"><span class="rp-pest"><b><span data-en="Schematic">Esquema</span></b><span data-en="Breadboard">Protoboard</span><span data-en="Board">Placa</span></span><span class="pant-der"><span data-en="Kirchi">Kirchi</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/imp-proteus-es.webp" data-en-src="img/c/imp-proteus-en.webp" data-img="imp-proteus" alt="La misma computadora analógica, abierta en Kirchi." data-en-alt="The same analog computer, open in Kirchi." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k2" data-marco="k_lt" data-ar="1.77821"><div class="pant-cab"><span class="rp-pest"><b><span data-en="Schematic">Esquema</span></b><span data-en="Breadboard">Protoboard</span><span data-en="Board">Placa</span></span><span class="pant-der"><span data-en="Kirchi">Kirchi</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/imp-ltspice-es.webp" data-en-src="img/c/imp-ltspice-en.webp" data-img="imp-ltspice" alt="Los mismos rectificadores, abiertos en Kirchi." data-en-alt="The same rectifiers, open in Kirchi." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k2" data-marco="k_ki" data-ar="1.77838"><div class="pant-cab"><span class="rp-pest"><b><span data-en="Schematic">Esquema</span></b><span data-en="Breadboard">Protoboard</span><span data-en="Board">Placa</span></span><span class="pant-der"><span data-en="Kirchi">Kirchi</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/imp-kicad-es.webp" data-en-src="img/c/imp-kicad-en.webp" data-img="imp-kicad" alt="El mismo amplificador, abierto en Kirchi." data-en-alt="The same amplifier, open in Kirchi." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k2" data-marco="k_fa" data-ar="1.77714"><div class="pant-cab"><span class="rp-pest"><b><span data-en="Schematic">Esquema</span></b><span data-en="Breadboard">Protoboard</span><span data-en="Board">Placa</span></span><span class="pant-der"><span data-en="Kirchi">Kirchi</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/imp-falstad-es.webp" data-en-src="img/c/imp-falstad-en.webp" data-img="imp-falstad" alt="El mismo oscilador Colpitts, abierto en Kirchi." data-en-alt="The same Colpitts oscillator, open in Kirchi." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k1" data-marco="esq" data-ar="1.77778"><div class="pant-cab"><span class="rp-pest"><b><span data-en="Schematic">Esquema</span></b><span data-en="Breadboard">Protoboard</span><span data-en="Board">Placa</span></span><span class="pant-der"><span data-en="Simulating">Simulando</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/limpio-es.webp" data-en-src="img/c/limpio-en.webp" data-img="limpio" alt="El 555 simulando en el esquema, con un valor por red y el osciloscopio flotante con las cuatro señales." data-en-alt="The 555 simulating in the schematic, with one value per net and the floating oscilloscope with the four signals." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k3" data-marco="mesa" data-ar="1.77778"><div class="pant-cab"><span class="rp-pest"><span data-en="Schematic">Esquema</span><b><span data-en="Breadboard">Protoboard</span></b><span data-en="Board">Placa</span></span><span class="pant-der"><span data-en="To place">Por colocar</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/mesa-es.webp" data-en-src="img/c/mesa-en.webp" data-img="mesa" alt="El esquema y una protoboard vacía lado a lado, con la mesa Por colocar y las piezas del 555." data-en-alt="The schematic and an empty breadboard side by side, with the To place area and the 555 parts." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k3" data-marco="gen" data-ar="1.77778"><div class="pant-cab"><span class="rp-pest"><span data-en="Schematic">Esquema</span><b><span data-en="Breadboard">Protoboard</span></b><span data-en="Board">Placa</span></span><span class="pant-der"><span data-en="Generate breadboard">Generar protoboard</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/gen-830-es.webp" data-en-src="img/c/gen-830-en.webp" data-img="gen-830" alt="El 555 armado por Generar protoboard en una protoboard de 830." data-en-alt="The 555 built by Generate breadboard on an 830 breadboard." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k3" data-marco="p400" data-ar="1.77778"><div class="pant-cab"><span class="rp-pest"><span data-en="Schematic">Esquema</span><b><span data-en="Breadboard">Protoboard</span></b><span data-en="Board">Placa</span></span><span class="pant-der"><span data-en="One 400">Una de 400</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/pb-400-es.webp" data-en-src="img/c/pb-400-en.webp" data-img="pb-400" alt="El mismo 555 acomodado en una protoboard de 400." data-en-alt="The same 555 arranged on a 400 breadboard." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k3" data-marco="armar" data-ar="1.77778"><div class="pant-cab"><span class="rp-pest"><span data-en="Schematic">Esquema</span><b><span data-en="Breadboard">Protoboard</span></b><span data-en="Board">Placa</span></span><span class="pant-der"><span data-en="Build step by step">Armar paso a paso</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/paso-0-es.webp" data-en-src="img/c/paso-0-en.webp" data-img="paso-0" alt="Armar paso a paso en la protoboard de 400: el NE555 sobre el canal central." data-en-alt="Build step by step on the 400 breadboard: the NE555 across the center channel." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/cable-1-es.webp" data-en-src="img/c/cable-1-en.webp" data-img="cable-1" alt="Armar paso a paso en la protoboard de 400: cable 1." data-en-alt="Build step by step on the 400 breadboard: wire 1." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/cable-2-es.webp" data-en-src="img/c/cable-2-en.webp" data-img="cable-2" alt="Armar paso a paso en la protoboard de 400: cable 2." data-en-alt="Build step by step on the 400 breadboard: wire 2." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/cable-3-es.webp" data-en-src="img/c/cable-3-en.webp" data-img="cable-3" alt="Armar paso a paso en la protoboard de 400: cable 3." data-en-alt="Build step by step on the 400 breadboard: wire 3." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/cable-4-es.webp" data-en-src="img/c/cable-4-en.webp" data-img="cable-4" alt="Armar paso a paso en la protoboard de 400: cable 4." data-en-alt="Build step by step on the 400 breadboard: wire 4." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/cable-5-es.webp" data-en-src="img/c/cable-5-en.webp" data-img="cable-5" alt="Armar paso a paso en la protoboard de 400: cable 5." data-en-alt="Build step by step on the 400 breadboard: wire 5." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/cable-6-es.webp" data-en-src="img/c/cable-6-en.webp" data-img="cable-6" alt="Armar paso a paso en la protoboard de 400: cable 6." data-en-alt="Build step by step on the 400 breadboard: wire 6." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k3" data-marco="red" data-ar="1.77778"><div class="pant-cab"><span class="rp-pest"><span data-en="Schematic">Esquema</span><b><span data-en="Breadboard">Protoboard</span></b><span data-en="Board">Placa</span></span><span class="pant-der"><span data-en="Simulating">Simulando</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/red-a-es.webp" data-en-src="img/c/red-a-en.webp" data-img="red-a" alt="La protoboard de 400 simulando, con un valor por red y el osciloscopio debajo." data-en-alt="The 400 breadboard simulating, with one value per net and the oscilloscope below." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/red-b-es.webp" data-en-src="img/c/red-b-en.webp" data-img="red-b" alt="El ratón sobre una red muestra su nombre." data-en-alt="The mouse over a net shows its name." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/red-c-es.webp" data-en-src="img/c/red-c-en.webp" data-img="red-c" alt="El ratón sobre otra red." data-en-alt="The mouse over another net." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k4" data-marco="placa" data-ar="1.77778"><div class="pant-cab"><span class="rp-pest"><span data-en="Schematic">Esquema</span><span data-en="Breadboard">Protoboard</span><b><span data-en="Board">Placa</span></b></span><span class="pant-der"><span data-en="Generate board">Generar placa</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/placa-generar-es.webp" data-en-src="img/c/placa-generar-en.webp" data-img="placa-generar" alt="La placa del 555 recién generada, con una línea amarilla por cada conexión que falta." data-en-alt="The 555 board just generated, with a yellow line for each missing connection." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/placa-trazar-es.webp" data-en-src="img/c/placa-trazar-en.webp" data-img="placa-trazar" alt="La placa del 555 trazada con Freerouting." data-en-alt="The 555 board routed with Freerouting." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/placa-revisar-es.webp" data-en-src="img/c/placa-revisar-en.webp" data-img="placa-revisar" alt="La placa del 555 con el panel Revisión de la placa sin errores." data-en-alt="The 555 board with the board check panel and no errors." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k4" data-marco="v3d" data-ar="1.77778"><div class="pant-cab"><span class="rp-pest"><span data-en="Schematic">Esquema</span><span data-en="Breadboard">Protoboard</span><b><span data-en="Board">Placa</span></b></span><span class="pant-der"><span data-en="View in 3D">Ver en 3D</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/ver3d-es.webp" data-en-src="img/c/ver3d-en.webp" data-img="ver3d" alt="La placa del 555 en 3D dentro de Kirchi, con sus vistas, giro y zoom." data-en-alt="The 555 board in 3D inside Kirchi, with its views, rotation and zoom." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k1" data-marco="exp" data-ar="1.77778"><div class="pant-cab"><span class="canal-et">555</span><span data-en="Export">Exportar</span><span class="pant-der"><span data-en="Files">Archivos</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/exp-pdf-es.webp" data-en-src="img/c/exp-pdf-en.webp" data-img="exp-pdf" alt="El esquema del 555 exportado a PDF." data-en-alt="The 555 schematic exported to PDF." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/exp-png-es.webp" data-en-src="img/c/exp-png-en.webp" data-img="exp-png" alt="La protoboard del 555 exportada a PNG." data-en-alt="The 555 breadboard exported to PNG." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/exp-svg-es.webp" data-en-src="img/c/exp-svg-en.webp" data-img="exp-svg" alt="Una gráfica del osciloscopio exportada a SVG." data-en-alt="An oscilloscope plot exported to SVG." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/exp-bom-es.webp" data-en-src="img/c/exp-bom-en.webp" data-img="exp-bom" alt="La lista de materiales del 555 para JLCPCB." data-en-alt="The 555 bill of materials for JLCPCB." loading="lazy" decoding="async"><img class="rp-cuadro" src="img/c/gerber-es.webp" data-en-src="img/c/gerber-en.webp" data-img="gerber" alt="El aviso de Gerber guardados del 555." data-en-alt="The Gerbers saved notice for the 555." loading="lazy" decoding="async"></div></div></figure>
+    <figure class="rp-marco pant k1" data-marco="grab" data-ar="1.77778"><div class="pant-cab"><span class="rp-pest"><b><span data-en="Schematic">Esquema</span></b><span data-en="Breadboard">Protoboard</span><span data-en="Board">Placa</span></span><span class="pant-der"><span data-en="Recording">Grabando</span></span></div><div class="rp-vista"><div class="rp-lienzo"><img class="rp-cuadro" src="img/c/grabar-es.webp" data-en-src="img/c/grabar-en.webp" data-img="grabar" alt="Kirchi grabando la pantalla con el 555, con el osciloscopio en una ventana aparte." data-en-alt="Kirchi recording the screen with the 555, with the oscilloscope in a separate window." loading="lazy" decoding="async"></div></div></figure>
+    
   </div>
-  <div class="rec-escena">
-    <div class="rec-traza">
-      <div class="rec-base"><svg class="rec-svg" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="k1" d="M0 90H200"/><path class="k2" d="M200 90V69L214 74H400"/><path class="k2" d="M400 74V53L414 58H600"/><path class="k3" d="M600 58V37L614 42H800"/><path class="k3" d="M800 42V21L814 26H1000"/><path class="k3" d="M1000 26V5L1014 10H1200"/></svg></div>
-      <div class="rec-viva"><svg class="rec-svg" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="k1" d="M0 90H200"/><path class="k2" d="M200 90V69L214 74H400"/><path class="k2" d="M400 74V53L414 58H600"/><path class="k3" d="M600 58V37L614 42H800"/><path class="k3" d="M800 42V21L814 26H1000"/><path class="k3" d="M1000 26V5L1014 10H1200"/></svg></div>
-      <span class="rec-punto" aria-hidden="true"></span>
-      <div class="rec-vers" role="group" data-en-aria-label="Version controls" aria-label="Controles de versiones">
-        <button type="button" class="rec-ver k1" style="--i:0;--y:90" data-ir="0"><b>1.0</b></button>
-        <button type="button" class="rec-ver k2" style="--i:1;--y:74" data-ir="1"><b>2.0</b></button>
-        <button type="button" class="rec-ver k2" style="--i:2;--y:58" data-ir="2"><b>2.2</b></button>
-        <button type="button" class="rec-ver k3" style="--i:3;--y:42" data-ir="3"><b>3.0</b></button>
-        <button type="button" class="rec-ver k3" style="--i:4;--y:26" data-ir="4"><b>3.1</b></button>
-        <button type="button" class="rec-ver k3" style="--i:5;--y:10" data-ir="5"><b>3.2</b></button>
+  <ol class="rp-pasos">
+    <li class="rp-paso rp-portada" id="paso-0" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"plan":{"f":[0.5,0.5,1]}}}'>
+      <div class="rp-tarjeta rp-hero k1">
+        <p class="rotulo k1 rp-logo"><img src="img/icono.svg" alt="" width="22" height="22"><span data-en="One circuit, start to finish">Un circuito, de principio a fin</span></p>
+        <h2 class="pag-titulo" data-en="A 555, from template to board">Un 555, de la plantilla a la placa</h2>
+        <p class="lead" data-en="One circuit goes through Kirchi: a 555 astable that blinks an LED. Scroll down and watch it go from the schematic to the breadboard, to the board and to video.">Un solo circuito recorre Kirchi: un 555 astable que hace parpadear un LED. Baja y míralo pasar del esquema a la protoboard, a la placa y al video.</p>
+        <ul class="confianza rp-conf"><li class="k1"><i data-i="gratis"></i><span data-en="Free">Gratis</span></li><li class="k2"><i data-i="sinconexion"></i><span data-en="Offline">Sin internet</span></li><li class="k3"><i data-i="sincuenta"></i><span data-en="No account">Sin cuenta</span></li></ul>
       </div>
-    </div>
-    <div class="rec-pista">
-      <article class="rec-panel k1 activo" data-etq="1.0">
-        <div class="rec-txt">
-          <p class="ver mono" aria-hidden="true">1.0</p>
-          <h3 data-en="The first public version">La primera versión pública</h3>
-          <p data-en="Real-time simulation with colored voltages, oscilloscope, multimeter and generator, and analysis with ngspice.">Simulación en tiempo real con voltajes en color, osciloscopio, multímetro y generador, y análisis con ngspice.</p>
-        </div>
-        <figure class="pant rec-fig k1">
-          <div class="pant-cab mono"><b class="canal-et">CH1</b><span data-en="Simulate">Simular</span><span class="pant-der">1.0</span></div>
-          <div class="pant-cuerpo"><img src="img/amp-es.webp" data-en-src="img/amp-en.webp" width="2060" height="1159" loading="lazy" data-en-alt="A one-transistor amplifier being simulated, with colored voltages, two multimeters and the oscilloscope." alt="Un amplificador de un transistor simulándose, con voltajes en color, dos multímetros y el osciloscopio."></div>
-        </figure>
-      </article>
-      <article class="rec-panel k2" data-etq="2.0" inert>
-        <div class="rec-txt">
-          <p class="ver mono" aria-hidden="true">2.0</p>
-          <h3 data-en="Parts that change while you simulate">Piezas que cambian mientras simulas</h3>
-          <p data-en="Light, temperature and position sensors with their live knob, MSI logic and the data of every part: package, pins and datasheet.">Sensores de luz, temperatura y posición con su perilla en vivo, lógica MSI y los datos de cada pieza: encapsulado, pines y hoja de datos.</p>
-        </div>
-        <figure class="pant rec-fig k2">
-          <div class="pant-cab mono"><b class="canal-et">CH2</b><span data-en="Parts">Piezas</span><span class="pant-der">2.0</span></div>
-          <div class="pant-cuerpo"><img src="img/piezas-vivo-es.webp" data-en-src="img/piezas-vivo-en.webp" width="1100" height="690" loading="lazy" data-en-alt="A divider with a photoresistor in Kirchi, with low light and high light side by side and its live knob." alt="Un divisor con una fotorresistencia en Kirchi, con luz baja y luz alta lado a lado y su perilla en vivo."></div>
-        </figure>
-      </article>
-      <article class="rec-panel k2" data-etq="2.2" inert>
-        <div class="rec-txt">
-          <p class="ver mono" aria-hidden="true">2.2</p>
-          <h3 data-en="Open circuits from other programs">Abre circuitos de otros programas</h3>
-          <p data-en="Proteus 8 and 9, LTspice, KiCad 7 to 9, Falstad and SPICE, with a report of what was approximated.">Proteus 8 y 9, LTspice, KiCad 7 a 9, Falstad y SPICE, con un informe de lo que se aproximó.</p>
-        </div>
-        <figure class="pant rec-fig k2" data-video>
-          <div class="pant-cab mono"><b class="canal-et">CH2</b><span data-en="Import">Importar</span><span class="pant-der">Ctrl+O</span></div>
-          <div class="pant-cuerpo"><div class="video-fig">
-            <video muted playsinline loop preload="none" src="videos/importar-es.mp4" data-en-src="videos/importar-en.mp4" poster="videos/importar-es.webp" data-en-poster="videos/importar-en.webp" width="1280" height="800" data-en-aria-label="A Proteus circuit opening in Kirchi, with its import report." aria-label="Un circuito de Proteus que se abre en Kirchi, con su informe de importación."></video>
-            <button type="button" class="video-play" aria-label="Reproducir el video"><span class="vp-r"><i data-i="reproducir"></i></span><span class="vp-p"><i data-i="pausa"></i></span></button>
-          </div></div>
-        </figure>
-      </article>
-      <article class="rec-panel k3" data-etq="3.0" inert>
-        <div class="rec-txt">
-          <p class="ver mono" aria-hidden="true">3.0</p>
-          <h3 data-en="The breadboard">La protoboard</h3>
-          <p data-en="Boards of 830, 400 and 170 points. With right click, <span class=&quot;ui&quot;>Build breadboard</span> and <span class=&quot;ui&quot;>Build schematic</span> match the two views, and each hole shows whether the part fits, does not fit or shorts.">Placas de 830, 400 y 170 puntos. Con el clic derecho, <span class="ui">Generar protoboard</span> y <span class="ui">Generar esquema</span> igualan las dos vistas, y cada agujero marca si la pieza cabe, no cabe o hace corto.</p>
-        </div>
-        <figure class="pant rec-fig k3" data-video>
-          <div class="pant-cab mono"><b class="canal-et">CH3</b><span data-en="Breadboard">Protoboard</span><span class="pant-der">830 · 400 · 170</span></div>
-          <div class="pant-cuerpo"><div class="video-fig">
-            <video muted playsinline loop preload="none" src="videos/protoboard-es.mp4" data-en-src="videos/protoboard-en.mp4" poster="videos/protoboard-es.webp" data-en-poster="videos/protoboard-en.webp" width="1280" height="800" data-en-aria-label="Building the breadboard from the schematic with a right click, and the finished breadboard." aria-label="Generar protoboard desde el esquema con el clic derecho, y la protoboard armada."></video>
-            <button type="button" class="video-play" aria-label="Reproducir el video"><span class="vp-r"><i data-i="reproducir"></i></span><span class="vp-p"><i data-i="pausa"></i></span></button>
-          </div></div>
-        </figure>
-      </article>
-      <article class="rec-panel k3" data-etq="3.1" inert>
-        <div class="rec-txt">
-          <p class="ver mono" aria-hidden="true">3.1</p>
-          <h3 data-en="Export for manufacturing, and in English">Exportar para fabricar, y en inglés</h3>
-          <p data-en="The KiCad project and the JLCPCB bill of materials come from the schematic, with a sixteen-step guide. Kirchi is also available in English.">El proyecto de KiCad y la lista de materiales para JLCPCB salen del esquema, con una guía de dieciséis pasos. Kirchi también se usa en inglés.</p>
-        </div>
-        <figure class="pant rec-fig k3">
-          <div class="pant-cab mono"><b class="canal-et">CH3</b><span data-en="Manufacture">Fabricar</span><span class="pant-der">KiCad · JLCPCB · EN</span></div>
-          <div class="pant-cuerpo"><img src="img/fabricar-es.webp" data-en-src="img/fabricar-en.webp" width="1000" height="625" loading="lazy" data-en-alt="Kirchi's Export for manufacturing dialog, with the KiCad footprint and the destination of each part." alt="Diálogo Exportar para fabricar de Kirchi, con la huella de KiCad y el destino de cada pieza."></div>
-        </figure>
-      </article>
-      <article class="rec-panel k3" data-etq="3.2" inert>
-        <div class="rec-txt">
-          <p class="ver mono" aria-hidden="true">3.2</p>
-          <h3 data-en="The breadboard, step by step">La protoboard, paso a paso</h3>
-          <p data-en="Build step by step, a right click to change breadboards and a single value per net while it runs.">Armar paso a paso, el clic derecho para cambiar de protoboard y un solo valor por red mientras simula.</p>
-          <p class="rec-accion"><a class="btn js-dl" href="descargar" data-en-href="download"><i data-i="descargar"></i><span class="js-dl-txt" data-en="Download">Descargar</span></a></p>
-        </div>
-        <figure class="pant rec-fig k3">
-          <div class="pant-cab mono"><b class="canal-et">CH3</b><span data-en="Breadboard">Protoboard</span><span class="pant-der">3.2</span></div>
-          <div class="pant-cuerpo"><img src="img/v32/armado-es.webp" data-en-src="img/v32/armado-en.webp" width="1130" height="706" loading="lazy" data-en-alt="Build step by step on a 555 breadboard, with the current wire marked." alt="Armar paso a paso en la protoboard de un 555, con el cable actual marcado."></div>
-        </figure>
-      </article>
-    </div>
-  </div>
-</div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="A canvas with the 555 astable from the templates">Un lienzo con el 555 astable de las plantillas</p></div>
+    </li>
+    <li class="rp-paso" id="paso-1" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"plan":{"f":[0.2,0.42,2.0]}}}'>
+      <div class="rp-tarjeta k1"><h3 data-en="Start from a &lt;em class=&quot;realce&quot;&gt;template&lt;/em&gt;">Empieza con una <em class="realce">plantilla</em></h3><p data-en="The &lt;span class=&quot;ui&quot;&gt;Templates&lt;/span&gt; panel has fifteen circuits ready to simulate. &lt;span class=&quot;ui&quot;&gt;555 astable&lt;/span&gt; places an LED that blinks at a little over 1 Hz.">El panel <span class="ui">Plantillas</span> trae quince circuitos listos para simular. <span class="ui">555 astable</span> coloca un LED que parpadea a poco más de 1 Hz.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The 555 astable template">La plantilla 555 astable</p></div>
+    </li>
+    <li class="rp-paso" id="paso-2" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"o_pr":{"f":[0.5,0.5,1],"k":[0,0,0.64,0.62],"km":[0,0,0.84,0.54]},"k_pr":{"f":[0.5,0.5,1],"k":[0.36,0.38,0.64,0.62],"km":[0.16,0.46,0.84,0.54]}}}'>
+      <div class="rp-tarjeta k2"><h3 data-en="Already have it in &lt;em class=&quot;realce&quot;&gt;another program&lt;/em&gt;?">¿Ya lo tienes en <em class="realce">otro programa</em>?</h3><p data-en="&lt;kbd&gt;Ctrl+O&lt;/kbd&gt; or drag the file into the window. A Proteus 8 or 9 project opens as a new document, with a report of what was approximated, and the original file is not modified."><kbd>Ctrl+O</kbd> o arrastrar el archivo a la ventana. Un proyecto de Proteus 8 o 9 se abre como documento nuevo, con un informe de lo aproximado, y el archivo original no se modifica.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="Proteus, .pdsprj">Proteus, .pdsprj</p></div>
+    </li>
+    <li class="rp-paso" id="paso-3" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"o_lt":{"f":[0.5,0.5,1],"k":[0,0,0.64,0.62],"km":[0,0,0.84,0.54]},"k_lt":{"f":[0.5,0.5,1],"k":[0.36,0.38,0.64,0.62],"km":[0.16,0.46,0.84,0.54]}}}'>
+      <div class="rp-tarjeta k2"><h3 data-en="From &lt;em class=&quot;realce&quot;&gt;LTspice&lt;/em&gt;">De <em class="realce">LTspice</em></h3><p data-en="An .asc arrives with its sources, its diodes and its analysis. The source program is recognized by the file&#x27;s contents, not its extension.">Un .asc llega con sus fuentes, sus diodos y su análisis. El programa de origen se reconoce por el contenido del archivo, no por su extensión.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="LTspice, .asc">LTspice, .asc</p></div>
+    </li>
+    <li class="rp-paso" id="paso-4" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"o_ki":{"f":[0.5,0.5,1],"k":[0,0,0.64,0.62],"km":[0,0,0.84,0.54]},"k_ki":{"f":[0.5,0.5,1],"k":[0.36,0.38,0.64,0.62],"km":[0.16,0.46,0.84,0.54]}}}'>
+      <div class="rp-tarjeta k2"><h3 data-en="From &lt;em class=&quot;realce&quot;&gt;KiCad&lt;/em&gt;">De <em class="realce">KiCad</em></h3><p data-en="A .kicad_sch schematic from KiCad 7 to 9. A source that fed a rail becomes that rail&#x27;s voltage, and Kirchi says so.">Un esquema .kicad_sch de KiCad 7 a 9. Una fuente que alimentaba un riel pasa a ser el voltaje de ese riel, y Kirchi lo avisa.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="KiCad, .kicad_sch">KiCad, .kicad_sch</p></div>
+    </li>
+    <li class="rp-paso" id="paso-5" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"o_fa":{"f":[0.5,0.5,1],"k":[0,0,0.64,0.62],"km":[0,0,0.84,0.54]},"k_fa":{"f":[0.5,0.5,1],"k":[0.36,0.38,0.64,0.62],"km":[0.16,0.46,0.84,0.54]}}}'>
+      <div class="rp-tarjeta k2"><h3 data-en="From &lt;em class=&quot;realce&quot;&gt;Falstad&lt;/em&gt;">De <em class="realce">Falstad</em></h3><p data-en="The text Falstad (CircuitJS) exports opens and simulates. What has no equivalent stays as a gray box with its pins, and &lt;span class=&quot;ui&quot;&gt;Replace with…&lt;/span&gt; or &lt;span class=&quot;ui&quot;&gt;Assign model&lt;/span&gt; solve it.">El texto que exporta Falstad (CircuitJS) se abre y simula. Lo que no tiene equivalencia queda como caja gris con sus pines, y <span class="ui">Reemplazar por…</span> o <span class="ui">Asignar modelo</span> lo resuelven.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="Falstad, .txt">Falstad, .txt</p></div>
+    </li>
+    <li class="rp-paso" id="paso-6" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"calc":{"f":[0.2,0.45,1.9]}}}'>
+      <div class="rp-tarjeta k1"><h3 data-en="Another &lt;em class=&quot;realce&quot;&gt;frequency&lt;/em&gt;? Calculate it">¿Otra <em class="realce">frecuencia</em>? Calcúlala</h3><p data-en="Back to the 555. &lt;span class=&quot;ui&quot;&gt;Calculators&lt;/span&gt; › &lt;span class=&quot;ui&quot;&gt;555 astable&lt;/span&gt; asks for the frequency, the duty cycle and the capacitor, and gives R1 and R2 in standard values with the equation and the frequency they really give. &lt;span class=&quot;ui&quot;&gt;Generate circuit&lt;/span&gt; places it.">De vuelta al 555. <span class="ui">Calculadoras</span> › <span class="ui">555 astable</span> pide la frecuencia, el ciclo de trabajo y el capacitor, y da R1 y R2 en valores comerciales con la ecuación y la frecuencia que de verdad salen. <span class="ui">Generar circuito</span> lo coloca.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The 555 astable calculator">La calculadora 555 astable</p></div>
+    </li>
+    <li class="rp-paso" id="paso-7" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"esq":{"f":[0.25,0.5,2.0]}}}'>
+      <div class="rp-tarjeta k1"><h3 data-en="To the schematic, and &lt;em class=&quot;realce&quot;&gt;F5&lt;/em&gt;">Al esquema, y <em class="realce">F5</em></h3><p data-en="&lt;kbd&gt;F5&lt;/kbd&gt; simulates and &lt;kbd&gt;V&lt;/kbd&gt; puts each net&#x27;s voltage on the schematic. Probes A to D take each signal to the oscilloscope."><kbd>F5</kbd> simula y <kbd>V</kbd> pone el voltaje de cada red sobre el esquema. Las sondas A a D llevan cada señal al osciloscopio.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The 555 simulating in the schematic">El 555 simulando en el esquema</p></div>
+    </li>
+    <li class="rp-paso" id="paso-8" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"esq":{"f":[0.8,0.78,2.6]}}}'>
+      <div class="rp-tarjeta k3"><h3 data-en="The &lt;em class=&quot;realce&quot;&gt;oscilloscope&lt;/em&gt;, over the canvas">El <em class="realce">osciloscopio</em>, sobre el lienzo</h3><p data-en="Four channels, one per probe. On the clean canvas the oscilloscope sits in a panel that moves, resizes and remembers where it was.">Cuatro canales, uno por sonda. En el lienzo limpio el osciloscopio va en un panel que se mueve, cambia de tamaño y recuerda dónde quedó.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The four signals of the 555">Las cuatro señales del 555</p></div>
+    </li>
+    <li class="rp-paso" id="paso-9" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"mesa":{"f":[0.5,0.5,1]}}}'>
+      <div class="rp-tarjeta k3"><h3 data-en="The window splits &lt;em class=&quot;realce&quot;&gt;in two&lt;/em&gt;">La ventana se parte <em class="realce">en dos</em></h3><p data-en="The schematic is the plan and the breadboard is what you build. Both views share the parts: the schematic&#x27;s wait in the &lt;span class=&quot;ui&quot;&gt;To place&lt;/span&gt; area.">El esquema es el plano y la protoboard lo que se arma. Las dos vistas comparten las piezas: las del esquema esperan en la mesa <span class="ui">Por colocar</span>.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="Schematic and breadboard, side by side">Esquema y protoboard, lado a lado</p></div>
+    </li>
+    <li class="rp-paso" id="paso-10" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"mesa":{"f":[0.64,0.5,1.5]}}}'>
+      <div class="rp-tarjeta k3"><h3 data-en="&lt;em class=&quot;realce&quot;&gt;Green&lt;/em&gt; if it fits"><em class="realce">Verde</em> si cabe</h3><p data-en="As you drag a part, the holes turn green if it fits, red if it does not and yellow if it shorts.">Al arrastrar una pieza, los agujeros se marcan en verde si cabe, en rojo si no cabe y en amarillo si hace corto.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="An 830-point breadboard">Una protoboard de 830 puntos</p></div>
+    </li>
+    <li class="rp-paso" id="paso-11" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"gen":{"f":[0.5,0.58,1.15]}}}'>
+      <div class="rp-tarjeta k3"><h3 data-en="Or let it build &lt;em class=&quot;realce&quot;&gt;itself&lt;/em&gt;">O que se arme <em class="realce">sola</em></h3><p data-en="&lt;span class=&quot;ui&quot;&gt;Generate breadboard&lt;/span&gt;, on the Breadboard tab or with a right-click, places the schematic&#x27;s parts and wires: the NE555 across the center channel, the resistors standing up from the rail and straight wires. A single &lt;kbd&gt;Ctrl+Z&lt;/kbd&gt; undoes it."><span class="ui">Generar protoboard</span>, en la pestaña Protoboard o con el clic derecho, coloca las piezas y los cables del esquema: el NE555 sobre el canal central, las resistencias de pie desde el riel y los cables rectos. Un solo <kbd>Ctrl+Z</kbd> lo deshace.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The 555, generated on an 830">El 555, generado en una de 830</p></div>
+    </li>
+    <li class="rp-paso" id="paso-12" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"p400":{"f":[0.5,0.63,1.4]}}}'>
+      <div class="rp-tarjeta k3"><h3 data-en="Have a &lt;em class=&quot;realce&quot;&gt;400&lt;/em&gt; one?">¿Tienes una <em class="realce">de 400</em>?</h3><p data-en="Right-click › &lt;span class=&quot;ui&quot;&gt;Change breadboards&lt;/span&gt; offers one or two 830s, one or two 400s, an 830 with a 400 and a 170, and marks the one that fits with &lt;span class=&quot;ui&quot;&gt;suggested&lt;/span&gt;. The same 555 is arranged on the 400.">Clic derecho › <span class="ui">Cambiar protoboards</span> ofrece una o dos de 830, una o dos de 400, una de 830 con una de 400 y una de 170, y marca con <span class="ui">sugerida</span> la que conviene. El mismo 555 se acomoda en la de 400.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The 555 on a 400 breadboard">El 555 en una protoboard de 400</p></div>
+    </li>
+    <li class="rp-paso" id="paso-13" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"armar":{"f":[0.5,0.62,1.35],"c":0}}}'>
+      <div class="rp-tarjeta k3"><h3 data-en="Build &lt;em class=&quot;realce&quot;&gt;step by step&lt;/em&gt;"><em class="realce">Armar</em> paso a paso</h3><p data-en="Kirchi tells you how to build it on your bench, part by part. First the NE555 across the center channel, notch to the left.">Kirchi dice cómo armarla en la mesa, pieza por pieza. Primero el NE555 sobre el canal central, con la muesca a la izquierda.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The first step">El primer paso</p></div>
+    </li>
+    <li class="rp-paso" id="paso-14" tabindex="-1" data-lado="izq" data-cap="" data-largo="" data-e='{"m":{"armar":{"f":[0.5,0.62,1.35],"c":1}}}'>
+      <div class="rp-tarjeta k3"><h3 data-en="Wire &lt;em class=&quot;realce&quot;&gt;by wire&lt;/em&gt;">Cable <em class="realce">por cable</em></h3><p data-en="Signal wires go one at a time, in the order the signal follows, with the holes for each end.">Los cables de señal van de uno en uno, en el orden que sigue la señal, con los agujeros de cada punta.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The first wire">El primer cable</p></div>
+    </li>
+    <li class="rp-paso" id="paso-15" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"armar":{"f":[0.5,0.62,1.35],"c":6}}}'>
+      <div class="rp-tarjeta k3"><h3 data-en="Up to the &lt;em class=&quot;realce&quot;&gt;sixth&lt;/em&gt; wire">Hasta el <em class="realce">sexto</em> cable</h3><p data-en="The arrow keys go from wire to wire, and a click on a line jumps to that wire. As you scrolled, wires 2 to 5 went by here.">Las flechas del teclado van de cable en cable y un clic en una línea salta a ese cable. Al bajar, aquí pasaron los cables 2 a 5.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The sixth wire">El sexto cable</p></div>
+    </li>
+    <li class="rp-paso" id="paso-16" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"red":{"f":[0.5,0.47,2.1],"c":0}}}'>
+      <div class="rp-tarjeta k3"><h3 data-en="F5, now &lt;em class=&quot;realce&quot;&gt;on the breadboard&lt;/em&gt;">F5, ahora <em class="realce">en la protoboard</em></h3><p data-en="What is actually built is simulated. Strips are tinted by their voltage, &lt;kbd&gt;V&lt;/kbd&gt; puts one value on each net, and the mouse over a net shows its name.">Se simula lo que de verdad está armado. Las tiras se tiñen según su voltaje, <kbd>V</kbd> pone un valor en cada red y el ratón sobre una red dice su nombre.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The 555 breadboard, simulating">La protoboard del 555, simulando</p></div>
+    </li>
+    <li class="rp-paso" id="paso-17" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"red":{"f":[0.5,0.5,1.0],"c":2}}}'>
+      <div class="rp-tarjeta k3"><h3 data-en="Probes in &lt;em class=&quot;realce&quot;&gt;free holes&lt;/em&gt;">Las <em class="realce">sondas</em>, en agujeros libres</h3><p data-en="Right-click › &lt;span class=&quot;ui&quot;&gt;Measure&lt;/span&gt; plugs the oscilloscope probes into free holes of the net. Below, the four signals keep going, now from what is built.">Clic derecho › <span class="ui">Medir</span> clava las puntas del osciloscopio en agujeros libres de la red. Abajo siguen las cuatro señales, ahora de lo armado.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="What is built and the oscilloscope">Lo armado y el osciloscopio</p></div>
+    </li>
+    <li class="rp-paso" id="paso-18" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"placa":{"f":[0.45,0.55,1.3],"c":0}}}'>
+      <div class="rp-tarjeta k4"><h3 data-en="The &lt;em class=&quot;realce&quot;&gt;Board&lt;/em&gt; tab">La pestaña <em class="realce">Placa</em></h3><p data-en="&lt;span class=&quot;ui&quot;&gt;Generate board&lt;/span&gt; places the schematic&#x27;s parts with their KiCad footprint and a yellow line for each missing connection. KiCad 9 or 10 works behind the scenes."><span class="ui">Generar placa</span> coloca las piezas del esquema con su huella de KiCad y una línea amarilla por cada conexión que falta. KiCad 9 o 10 trabaja por detrás.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The 555 board">La placa del 555</p></div>
+    </li>
+    <li class="rp-paso" id="paso-19" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"placa":{"f":[0.45,0.55,1.3],"c":1}}}'>
+      <div class="rp-tarjeta k4"><h3 data-en="&lt;em class=&quot;realce&quot;&gt;Autoroute&lt;/em&gt;">Trazar <em class="realce">automático</em></h3><p data-en="Freerouting routes the tracks separately and with no window: for the 555 that is 19 tracks and 0 vias, in half a second. One &lt;kbd&gt;Ctrl+Z&lt;/kbd&gt; removes them.">Freerouting traza las pistas aparte y sin ventana: en el 555 son 19 pistas y 0 vías, en medio segundo. Un <kbd>Ctrl+Z</kbd> las quita.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The routed board">La placa trazada</p></div>
+    </li>
+    <li class="rp-paso" id="paso-20" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"placa":{"f":[0.86,0.4,2.0],"c":2}}}'>
+      <div class="rp-tarjeta k4"><h3 data-en="Check &lt;em class=&quot;realce&quot;&gt;rules&lt;/em&gt;">Revisar <em class="realce">reglas</em></h3><p data-en="KiCad checks the board behind the scenes: 8 of 8 parts placed, 0 to route, 0 errors and 0 warnings.">KiCad revisa la placa por detrás: 8 de 8 piezas colocadas, 0 por trazar, 0 errores y 0 avisos.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="Board check">Revisión de la placa</p></div>
+    </li>
+    <li class="rp-paso" id="paso-21" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"v3d":{"f":[0.5,0.5,1.2]}}}'>
+      <div class="rp-tarjeta k4"><h3 data-en="View &lt;em class=&quot;realce&quot;&gt;in 3D&lt;/em&gt;">Ver <em class="realce">en 3D</em></h3><p data-en="The board with KiCad&#x27;s 3D models, without leaving Kirchi. Drag to rotate, wheel to zoom, and six fixed views.">La placa con los modelos 3D de KiCad, sin salir de Kirchi. Se gira arrastrando, se acerca con la rueda y tiene seis vistas fijas.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The 555 in 3D">El 555 en 3D</p></div>
+    </li>
+    <li class="rp-paso" id="paso-22" tabindex="-1" data-lado="izq" data-cap="" data-largo="" data-e='{"m":{"exp":{"f":[0.5,0.5,1],"c":0}}}'>
+      <div class="rp-tarjeta k1"><h3 data-en="Export for the &lt;em class=&quot;realce&quot;&gt;report&lt;/em&gt;">Exportar para el <em class="realce">reporte</em></h3><p data-en="The schematic as PDF, the breadboard as PNG and the oscilloscope plot as SVG, of the same 555.">El esquema en PDF, la protoboard en PNG y la gráfica del osciloscopio en SVG, del mismo 555.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The schematic as PDF">El esquema en PDF</p></div>
+    </li>
+    <li class="rp-paso" id="paso-23" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"exp":{"f":[0.5,0.5,1],"c":3}}}'>
+      <div class="rp-tarjeta k3"><h3 data-en="And what &lt;em class=&quot;realce&quot;&gt;the factory&lt;/em&gt; asks for">Y lo que pide <em class="realce">la fábrica</em></h3><p data-en="The bill of materials for JLCPCB, with each part&#x27;s footprint, and the KiCad project.">La lista de materiales para JLCPCB, con la huella de cada pieza, y el proyecto de KiCad.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="The bill of materials">La lista de materiales</p></div>
+    </li>
+    <li class="rp-paso" id="paso-24" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"exp":{"f":[0.5,0.5,1.6],"c":4}}}'>
+      <div class="rp-tarjeta k4"><h3 data-en="The &lt;em class=&quot;realce&quot;&gt;Gerber&lt;/em&gt; zip">El zip de <em class="realce">Gerber</em></h3><p data-en="&lt;span class=&quot;ui&quot;&gt;Export Gerber&lt;/span&gt; saves the zip you upload to JLCPCB, with the seven layers and the drill files."><span class="ui">Exportar Gerber</span> guarda el zip que se sube a JLCPCB, con las siete capas y los taladros.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="Gerbers saved">Gerber guardados</p></div>
+    </li>
+    <li class="rp-paso" id="paso-25" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"grab":{"f":[0.5,0.4,1.3]}}}'>
+      <div class="rp-tarjeta k1"><h3 data-en="&lt;em class=&quot;realce&quot;&gt;Record&lt;/em&gt; it on video"><em class="realce">Grábalo</em> en video</h3><p data-en="&lt;span class=&quot;ui&quot;&gt;Record&lt;/span&gt;, at the top bar, records the Kirchi window as MP4 while you simulate, with pause and with or without a microphone. The oscilloscope in its own window goes into the video in its place. It works for handing in the lab."><span class="ui">Grabar</span>, arriba en la barra, graba la ventana de Kirchi en MP4 mientras simulas, con pausa y con o sin micrófono. El osciloscopio en su ventana aparte entra al video en su lugar. Sirve para entregar la práctica.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="Recording the 555 lab">Grabando la práctica del 555</p></div>
+    </li>
+    <li class="rp-paso" id="paso-26" tabindex="-1" data-lado="izq" data-cap="" data-e='{"m":{"exp":{"f":[0.5,0.5,1],"c":0,"k":[0,0,0.32,1]},"red":{"f":[0.5,0.45,1.5],"c":0,"k":[0.34,0,0.32,1]},"v3d":{"f":[0.5,0.5,1.8],"k":[0.68,0,0.32,1]}}}'>
+      <div class="rp-tarjeta k1"><h3 data-en="The same 555, &lt;em class=&quot;realce&quot;&gt;start to finish&lt;/em&gt;">El mismo 555, <em class="realce">de principio a fin</em></h3><p data-en="The schematic, the breadboard and the board live in the same .kir file, and Layout puts them together in one window.">El esquema, la protoboard y la placa viven en el mismo archivo .kir, y Distribución los junta en una sola ventana.</p></div>
+      <div class="rp-fig"><p class="rp-fig-titulo" data-en="Schematic, breadboard and board">Esquema, protoboard y placa</p></div>
+    </li>
+  </ol>
 </section>
 
 <section class="siguiente" id="siguiente" aria-labelledby="t-siguiente"><div class="ancho siguiente-in">
@@ -526,8 +324,8 @@
     <h2 data-en="Legal">Legal</h2>
     <ul class="pie-lista">
       <li><a data-en="Terms of use" href="https://github.com/MisaelAvila49/Kirchi/blob/main/LICENSE">Términos de uso</a></li>
-      <li><a data-en="Privacy" href="privacidad">Privacidad</a></li>
-      <li><a data-en="Licenses" href="licencias">Licencias</a></li>
+      <li><a data-en="Privacy" href="privacidad" data-en-href="privacy">Privacidad</a></li>
+      <li><a data-en="Licenses" href="licencias" data-en-href="licenses">Licencias</a></li>
     </ul>
   </div>
   <div>
@@ -537,19 +335,11 @@
 </div></footer>
 <!-- pie:fin -->
 
-<div class="lupa" id="lupa" role="dialog" aria-modal="true" data-en-aria-label="Enlarged screenshot" aria-label="Captura ampliada" hidden>
-  <button data-en="Close" class="lupa-cerrar btn" type="button" id="lupa-cerrar">Cerrar</button>
-  <div class="lupa-cuerpo" id="lupa-cuerpo"><img id="lupa-img" alt="" width="2400" height="1351"></div>
-</div>
-
-<div class="cta-fija" id="cta-fija" hidden><a class="btn js-dl" href="descargar" data-en-href="download" data-en="Download Kirchi">Descargar Kirchi</a><a data-en="Suggestions" class="btn-borde" href="sugerencias" data-en-href="suggestions">Sugerencias</a></div>
-
 <script src="js/iconos.js"></script>
 <script type="module" src="js/principal.js"></script>
-<script type="module" src="js/historias.js"></script>
-<script type="module" src="js/consola.js"></script>
-<script type="module" src="js/recorrido.js"></script>
+<script type="module" src="js/motor.js"></script>
 <script type="module" src="js/rutas.js"></script>
+<script type="module" src="js/tema.js"></script>
 <script src="js/menu.js"></script>
 </body>
 </html>

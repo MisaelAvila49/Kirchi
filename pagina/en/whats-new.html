@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en" data-tema="oscuro" data-otra-pagina="../novedades"><head>
+<html lang="en" data-tema="claro" data-otra-pagina="../novedades"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What's new in Kirchi, version by version</title>
-<meta name="description" content="What each Kirchi version brought, from 1.0 to 3.2: the main points of each one, its video when there is one and the full list of changes.">
+<meta name="description" content="What each Kirchi version brought, from 1.0 to 4.0: the main points of each one, its video when there is one and the full list of changes.">
 <!-- seo:inicio -->
 <link rel="canonical" href="https://kirchi.app/en/whats-new">
 <link rel="alternate" hreflang="es" href="https://kirchi.app/novedades">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kirchi">
 <meta property="og:title" content="What's new in Kirchi, version by version">
-<meta property="og:description" content="What each Kirchi version brought, from 1.0 to 3.2: the main points of each one, its video when there is one and the full list of changes.">
+<meta property="og:description" content="What each Kirchi version brought, from 1.0 to 4.0: the main points of each one, its video when there is one and the full list of changes.">
 <meta property="og:url" content="https://kirchi.app/en/whats-new">
 <meta property="og:image" content="https://kirchi.app/img/og-en.jpg">
 <meta property="og:image:width" content="1200">
@@ -31,9 +31,12 @@
 </script>
 <link rel="stylesheet" href="../estilos.css">
 <link rel="stylesheet" href="../relato.css">
-<link rel="stylesheet" href="paginas.css?v=20261203">
+<link rel="stylesheet" href="../paginas.css?v=20261203">
+<link rel="stylesheet" href="../p1.css">
+<link rel="stylesheet" href="../tema.css">
 <script src="../config.js"></script>
 <script src="../js/idioma-inicial.js"></script>
+<script src="../js/tema-inicial.js"></script>
 </head>
 <body>
 <a class="salto" href="#contenido">Skip to content</a>
@@ -60,6 +63,7 @@
   </details>
   <div class="ctrl">
     <div class="ctrl-herr">
+      <button type="button" class="mini" id="tema" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"></path></svg><span>Dark</span></button>
       <span class="selector-idioma" role="group" aria-label="Idioma / Language"><a class="mini" href="../novedades" data-idioma="es" hreflang="es" lang="es" aria-label="Español">ES</a><a class="mini" href="whats-new" data-idioma="en" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a></span>
     </div>
     <a class="btn btn-cab" href="download"><i data-i="descargar"></i><span>Download</span></a>
@@ -68,18 +72,241 @@
 <!-- cab:fin -->
 
 <main id="contenido">
+
+<header class="pag-cab p1-cab"><div class="ancho">
+  <h1 class="pag-titulo">What's new in Kirchi</h1>
+</div></header>
+
+<section class="sc" id="nuevo" aria-labelledby="t-nuevo" data-modo="animado" data-reposo="0.3" data-tramo="0.55" data-ver="4.0">
+  <header class="ancho sc-cab">
+    <p class="rotulo k4"><i data-i="nuevo"></i><span>New in 4.0</span></p>
+    <p class="sale-40-bloque"><span class="sale-40"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg><span>Out December 11</span></span></p>
+    <h2 class="titulo" id="t-nuevo">The Board tab</h2>
+  </header>
+  <div class="ctl sc-ctl" role="group" aria-label="4.0 new features controls">
+    <div class="canales-b carril">
+      <button type="button" class="mini canal-b k4" data-ir="0" aria-label="Schematic, breadboard and board"><b>4.0</b></button>
+      <button type="button" class="mini canal-b k2" data-ir="1" aria-label="A ribbon per view"><b>Ribbon</b></button>
+      <button type="button" class="mini canal-b k3" data-ir="2" aria-label="From the connections to the 3D board"><b>Generate</b></button>
+      <button type="button" class="mini canal-b k1" data-ir="3" aria-label="Export"><b>Export</b></button>
+      <button type="button" class="mini canal-b k2" data-ir="4" aria-label="Better built breadboard"><b>Breadboard</b></button>
+    </div>
+    <div class="sc-nav">
+      <button type="button" class="mini" data-prev="" aria-label="Previous step"><span aria-hidden="true">‹</span><span class="ctl-largo">Previous</span></button>
+      <span class="ctl-estado mono" data-estado=""></span>
+      <button type="button" class="mini" data-next="" aria-label="Next step"><span class="ctl-largo">Next</span><span aria-hidden="true">›</span></button>
+      <button type="button" class="mini ctl-anim" data-anim="" aria-pressed="false">No animation</button>
+    </div>
+  </div>
+  <div class="sc-escena">
+    <div class="sc-mov">
+      <p class="sc-titulos"><span data-p="0">The Proteus analog computer: schematic, breadboard and routed board</span><span data-p="1">The Board ribbon with its Board, Draw, View, Check and Manufacture groups</span><span data-p="2">The 555 board, from the connections to the 3D view</span><span data-p="3">The Board <span class="ui">Export</span> menu</span><span data-p="4">The 555 astable built on the breadboard</span></p>
+      <figure class="pant sc-pant k4">
+        <div class="pant-cab mono"><b class="canal-et">CH4</b><span class="sc-etq">4.0</span><span class="pant-der"></span></div>
+        <div class="pant-cuerpo"><div class="sc-zoom">
+          <div class="sc-capa" data-p="0">
+            <img src="../img/c/placa-en.webp" data-img="placa" width="1920" height="1080" data-c="0" decoding="async" alt="Kirchi 4.0 with the schematic on the left, the breadboard on the top right and the routed board on the bottom right.">
+          </div>
+          <div class="sc-capa" data-p="1">
+            <img src="../img/c/cinta-en.webp" data-img="cinta" width="1920" height="1080" data-c="0" decoding="async" alt="The Board ribbon with its Board, Draw, View, Check and Manufacture groups.">
+          </div>
+          <div class="sc-capa" data-p="2">
+            <img src="../img/c/placa-generar-en.webp" data-img="placa-generar" width="1920" height="1080" data-c="0" decoding="async" alt="The 555 board just generated, with the parts arranged and a line for each missing connection.">
+            <img src="../img/c/placa-trazar-en.webp" data-img="placa-trazar" width="1920" height="1080" data-c="1" decoding="async" alt="The same board routed with Freerouting: 19 tracks and 0 vias, with the note that Ctrl+Z undoes it.">
+            <img src="../img/c/placa-revisar-en.webp" data-img="placa-revisar" width="1920" height="1080" data-c="2" decoding="async" alt="The check panel with its four counters: 8 of 8 placed, 0 to route, 0 errors and 0 warnings.">
+            <img src="../img/c/placa-kicad-en.webp" data-img="placa-kicad" width="1920" height="1080" data-c="3" decoding="async" alt="The 555 board in 3D, built by KiCad with the models from its library.">
+          </div>
+          <div class="sc-capa" data-p="3">
+            <img src="../img/c/exportar-en.webp" data-img="exportar" width="1920" height="1080" data-c="0" decoding="async" alt="The Board Export menu with image, Gerber, KiCad project and bill of materials.">
+          </div>
+          <div class="sc-capa" data-p="4">
+            <img src="../img/c/pb-antes-en.webp" data-img="pb-antes" width="1920" height="1080" data-c="0" decoding="async" alt="The 0 to 99 counter built by Kirchi 3.2 on two 830 breadboards, with long arcing wires over the chips and displays.">
+            <img src="../img/c/pb-despues-en.webp" data-img="pb-despues" width="1920" height="1080" data-c="1" decoding="async" alt="The same counter built by Kirchi 4.0, with short right-angle wires.">
+          </div>
+        </div></div>
+      </figure>
+    </div>
+  </div>
+  <div class="sc-pasos">
+    <article class="sc-paso k4" id="nuevo40-1" data-k="4" data-lado="izq" data-foco="0.5 0.5 1" data-etq="4.0" data-etq-en="4.0" data-razon="1.7778">
+      <div class="sc-pega"><div class="sc-tarjeta" tabindex="-1">
+        <p class="ver-mini mono" aria-hidden="true">1 / 5</p>
+        <h3>The Board tab</h3>
+        <p>The schematic, the breadboard and the board live in one window: the Proteus analog computer, with the board routed. <span class="ui">Autoroute</span> uses Freerouting. <span class="ui">View in 3D</span> shows the board with KiCad's models. The whole board turns, and <span class="ui">View from below</span> mirrors it.</p>
+        <figure class="pant sc-fija k4"><div class="pant-cuerpo"><img src="../img/c/placa-en.webp" data-img="placa" width="1920" height="1080" loading="lazy" alt="Kirchi 4.0 with the schematic on the left, the breadboard on the top right and the routed board on the bottom right."></div></figure>
+      </div></div>
+    </article>
+    <article class="sc-paso k2" id="nuevo40-2" data-k="2" data-lado="der" data-foco="0.5 0.1 1.5" data-etq="Cinta" data-etq-en="Ribbon" data-razon="1.7778">
+      <div class="sc-pega"><div class="sc-tarjeta" tabindex="-1">
+        <p class="ver-mini mono" aria-hidden="true">2 / 5</p>
+        <h3>The ribbon changes with the view</h3>
+        <p>With the Board in front, Board, Draw, View, Check and Manufacture appear. Each view has its group and its color.</p>
+        <figure class="pant sc-fija k2"><div class="pant-cuerpo"><img src="../img/c/cinta-en.webp" data-img="cinta" width="1920" height="1080" loading="lazy" alt="The Board ribbon with its Board, Draw, View, Check and Manufacture groups."></div></figure>
+      </div></div>
+    </article>
+    <article class="sc-paso k3" id="nuevo40-3" data-k="3" data-lado="izq" data-foco="0.5 0.55 1.4" data-etq="Generar" data-etq-en="Generate" data-razon="1.7778" data-n="4" data-nombres="Generar placa|Trazar automático|Revisar reglas|Ver en 3D" data-nombres-en="Generate board|Autoroute|Check rules|View in 3D" data-focos="0.5 0.55 1.4|0.5 0.55 1.4|0.5 0.5 1|0.5 0.5 1.12">
+      <div class="sc-pega"><div class="sc-tarjeta" tabindex="-1">
+        <p class="ver-mini mono" aria-hidden="true">3 / 5</p>
+        <h3>From the connections to the 3D board</h3>
+        <p><span class="ui">Generate board</span> places the parts with their KiCad footprint and a line for each missing connection. Freerouting routes the tracks, KiCad checks the rules behind the scenes and <span class="ui">View in 3D</span> builds the board with its models.</p>
+        <ol class="sc-lista" aria-hidden="true"><li>Generate board</li><li>Autoroute</li><li>Check rules</li><li>View in 3D</li></ol>
+        <div class="sc-fija sc-fija-cuadros"><figure class="pant k3"><div class="pant-cuerpo"><img src="../img/c/placa-generar-en.webp" data-img="placa-generar" width="1920" height="1080" loading="lazy" alt="The 555 board just generated, with the parts arranged and a line for each missing connection."></div><figcaption class="mono">1 · Generate board</figcaption></figure><figure class="pant k3"><div class="pant-cuerpo"><img src="../img/c/placa-trazar-en.webp" data-img="placa-trazar" width="1920" height="1080" loading="lazy" alt="The same board routed with Freerouting: 19 tracks and 0 vias, with the note that Ctrl+Z undoes it."></div><figcaption class="mono">2 · Autoroute</figcaption></figure><figure class="pant k3"><div class="pant-cuerpo"><img src="../img/c/placa-revisar-en.webp" data-img="placa-revisar" width="1920" height="1080" loading="lazy" alt="The check panel with its four counters: 8 of 8 placed, 0 to route, 0 errors and 0 warnings."></div><figcaption class="mono">3 · Check rules</figcaption></figure><figure class="pant k3"><div class="pant-cuerpo"><img src="../img/c/placa-kicad-en.webp" data-img="placa-kicad" width="1920" height="1080" loading="lazy" alt="The 555 board in 3D, built by KiCad with the models from its library."></div><figcaption class="mono">4 · View in 3D</figcaption></figure></div>
+      </div></div>
+    </article>
+    <article class="sc-paso k1" id="nuevo40-4" data-k="1" data-lado="der" data-foco="0.25 0.2 1.8" data-etq="Exportar" data-etq-en="Export" data-razon="1.7778">
+      <div class="sc-pega"><div class="sc-tarjeta" tabindex="-1">
+        <p class="ver-mini mono" aria-hidden="true">4 / 5</p>
+        <h3>Export gathers everything</h3>
+        <p>Image of any view, the board at real scale as PNG, SVG or PDF, the 3D board as PNG, Gerber for JLCPCB, KiCad project and bill of materials.</p>
+        <figure class="pant sc-fija k1"><div class="pant-cuerpo"><img src="../img/c/exportar-en.webp" data-img="exportar" width="1920" height="1080" loading="lazy" alt="The Board Export menu with image, Gerber, KiCad project and bill of materials."></div></figure>
+      </div></div>
+    </article>
+    <article class="sc-paso k2" id="nuevo40-5" data-k="2" data-lado="izq" data-foco="0.5 0.55 1.15" data-etq="Protoboard" data-etq-en="Breadboard" data-razon="1.7778" data-n="2" data-nombres="Antes, 3.2|Ahora, 4.0" data-nombres-en="Before, 3.2|Now, 4.0" data-focos="0.5 0.55 1.15|0.5 0.55 1.15">
+      <div class="sc-pega"><div class="sc-tarjeta" tabindex="-1">
+        <p class="ver-mini mono" aria-hidden="true">5 / 5</p>
+        <h3>The breadboard is built better</h3>
+        <p>The 0 to 99 counter, generated on two 830 breadboards. In 3.2 the wires made long arcs over the chips and displays. In 4.0 they go short and at right angles, whatever is lower covers what is above and the resistors stand.</p>
+        <ol class="sc-lista" aria-hidden="true"><li>Before, 3.2</li><li>Now, 4.0</li></ol>
+        <div class="sc-fija sc-fija-cuadros"><figure class="pant k2"><div class="pant-cuerpo"><img src="../img/c/pb-antes-en.webp" data-img="pb-antes" width="1920" height="1080" loading="lazy" alt="The 0 to 99 counter built by Kirchi 3.2 on two 830 breadboards, with long arcing wires over the chips and displays."></div><figcaption class="mono">1 · Before, 3.2</figcaption></figure><figure class="pant k2"><div class="pant-cuerpo"><img src="../img/c/pb-despues-en.webp" data-img="pb-despues" width="1920" height="1080" loading="lazy" alt="The same counter built by Kirchi 4.0, with short right-angle wires."></div><figcaption class="mono">2 · Now, 4.0</figcaption></figure></div>
+      </div></div>
+    </article>
+  </div>
+</section>
+
+
+<section class="cr" id="crecimiento" aria-labelledby="t-crec" data-modo="animado">
+  <header class="ancho sc-cab">
+    <p class="rotulo k1"><i data-i="nuevo"></i><span>Version by version</span></p>
+    <h2 class="titulo" id="t-crec">How Kirchi has grown</h2>
+  </header>
+  <div class="ctl cr-ctl" role="group" aria-label="Version controls">
+    <div class="sc-nav">
+      <button type="button" class="mini" data-prev="" aria-label="Previous version"><span aria-hidden="true">‹</span><span class="ctl-largo">Previous</span></button>
+      <span class="ctl-estado mono" data-estado=""></span>
+      <button type="button" class="mini" data-next="" aria-label="Next version"><span class="ctl-largo">Next</span><span aria-hidden="true">›</span></button>
+      <button type="button" class="mini ctl-anim" data-anim="" aria-pressed="false">No animation</button>
+    </div>
+  </div>
+  <div class="cr-alto">
+    <div class="cr-escena">
+      <div class="cr-traza">
+        <p class="cr-titulo">Kirchi from 1.0 to 4.0</p>
+        <svg class="cr-svg cr-base" aria-hidden="true" focusable="false"><path class="k1"></path><path class="k2"></path><path class="k2"></path><path class="k3"></path><path class="k3"></path><path class="k3"></path><path class="k4"></path></svg>
+        <svg class="cr-svg cr-viva" aria-hidden="true" focusable="false"><path class="k1"></path><path class="k2"></path><path class="k2"></path><path class="k3"></path><path class="k3"></path><path class="k3"></path><path class="k4"></path></svg>
+        <span class="cr-punto" aria-hidden="true"></span>
+        <div class="cr-vers" role="group" aria-label="Versions">
+          <button type="button" class="cr-ver k1" data-ir="0"><b>1.0</b></button>
+          <button type="button" class="cr-ver k2" data-ir="1"><b>2.0</b></button>
+          <button type="button" class="cr-ver k2" data-ir="2"><b>2.2</b></button>
+          <button type="button" class="cr-ver k3" data-ir="3"><b>3.0</b></button>
+          <button type="button" class="cr-ver k3" data-ir="4"><b>3.1</b></button>
+          <button type="button" class="cr-ver k3" data-ir="5"><b>3.2</b></button>
+          <button type="button" class="cr-ver k4" data-ir="6"><b>4.0</b></button>
+        </div>
+      </div>
+      <div class="cr-pista carril">
+      <article class="cr-panel k1" data-etq="1.0">
+        <div class="cr-txt">
+          <p class="ver mono" aria-hidden="true">1.0</p>
+          <h3>The first public version</h3>
+          <p>Real-time simulation with colored voltages, oscilloscope, multimeter and generator, and analysis with ngspice.</p>
+        </div>
+        <figure class="pant cr-fig k1">
+          <div class="pant-cab mono"><b class="canal-et">CH1</b><span>Simulate</span><span class="pant-der">1.0</span></div>
+          <div class="pant-cuerpo"><img src="../img/c/amp-en.webp" data-img="amp" width="900" height="496" loading="lazy" alt="A one-transistor amplifier being simulated, with colored voltages, two multimeters and the oscilloscope."></div>
+        </figure>
+      </article>
+      <article class="cr-panel k2" data-etq="2.0">
+        <div class="cr-txt">
+          <p class="ver mono" aria-hidden="true">2.0</p>
+          <h3>Parts that change while you simulate</h3>
+          <p>Light, temperature and position sensors with their live knob, MSI logic and the data of every part: package, pins and datasheet.</p>
+        </div>
+        <figure class="pant cr-fig k2">
+          <div class="pant-cab mono"><b class="canal-et">CH2</b><span>Parts</span><span class="pant-der">2.0</span></div>
+          <div class="pant-cuerpo"><img src="../img/c/piezas-vivo-en.webp" data-img="piezas-vivo" width="1100" height="690" loading="lazy" alt="A divider with a photoresistor in Kirchi, with low light and high light side by side and its live knob."></div>
+        </figure>
+      </article>
+      <article class="cr-panel k2" data-etq="2.2">
+        <div class="cr-txt">
+          <p class="ver mono" aria-hidden="true">2.2</p>
+          <h3>Open circuits from other programs</h3>
+          <p>Proteus 8 and 9, LTspice, KiCad 7 to 9, Falstad and SPICE, with a report of what was approximated.</p>
+        </div>
+        <figure class="pant cr-fig k2" data-video="">
+          <div class="pant-cab mono"><b class="canal-et">CH2</b><span>Import</span><span class="pant-der">Ctrl+O</span></div>
+          <div class="pant-cuerpo"><div class="video-fig">
+            <video muted="" playsinline="" loop="" preload="none" src="../videos/c/importar-en.mp4" poster="../videos/c/importar-en.webp" data-vid="importar" width="1280" height="800" aria-label="A Proteus circuit opening in Kirchi, with its import report."></video>
+            <button type="button" class="video-play" aria-label="Reproducir el video" aria-pressed="false"><span class="vp-r"><i data-i="reproducir"></i></span><span class="vp-p"><i data-i="pausa"></i></span></button>
+          </div></div>
+        </figure>
+      </article>
+      <article class="cr-panel k3" data-etq="3.0">
+        <div class="cr-txt">
+          <p class="ver mono" aria-hidden="true">3.0</p>
+          <h3>The breadboard</h3>
+          <p>Boards of 830, 400 and 170 points. With right click, <span class="ui">Build breadboard</span> and <span class="ui">Build schematic</span> match the two views, and each hole shows whether the part fits, does not fit or shorts.</p>
+        </div>
+        <figure class="pant cr-fig k3" data-video="">
+          <div class="pant-cab mono"><b class="canal-et">CH3</b><span>Breadboard</span><span class="pant-der">830 · 400 · 170</span></div>
+          <div class="pant-cuerpo"><div class="video-fig">
+            <video muted="" playsinline="" loop="" preload="none" src="../videos/c/protoboard-en.mp4" poster="../videos/c/protoboard-en.webp" data-vid="protoboard" width="1280" height="800" aria-label="Building the breadboard from the schematic with a right click, and the finished breadboard."></video>
+            <button type="button" class="video-play" aria-label="Reproducir el video" aria-pressed="false"><span class="vp-r"><i data-i="reproducir"></i></span><span class="vp-p"><i data-i="pausa"></i></span></button>
+          </div></div>
+        </figure>
+      </article>
+      <article class="cr-panel k3" data-etq="3.1">
+        <div class="cr-txt">
+          <p class="ver mono" aria-hidden="true">3.1</p>
+          <h3>Export for manufacturing, and in English</h3>
+          <p>The KiCad project and the JLCPCB bill of materials come from the schematic, with a sixteen-step guide. Kirchi is also available in English.</p>
+        </div>
+        <figure class="pant cr-fig k3">
+          <div class="pant-cab mono"><b class="canal-et">CH3</b><span>Manufacture</span><span class="pant-der">KiCad · JLCPCB · EN</span></div>
+          <div class="pant-cuerpo"><img src="../img/c/fabricar-en.webp" data-img="fabricar" width="1350" height="640" loading="lazy" alt="Kirchi's Export for manufacturing dialog, with the KiCad footprint and the destination of each part."></div>
+        </figure>
+      </article>
+      <article class="cr-panel k3" data-etq="3.2">
+        <div class="cr-txt">
+          <p class="ver mono" aria-hidden="true">3.2</p>
+          <h3>The breadboard, step by step</h3>
+          <p><span class="ui">Build step by step</span>, a right click to change breadboards and a single value per net while it runs.</p>
+        </div>
+        <figure class="pant cr-fig k3">
+          <div class="pant-cab mono"><b class="canal-et">CH3</b><span>Breadboard</span><span class="pant-der">3.2</span></div>
+          <div class="pant-cuerpo"><img src="../img/c/armado-en.webp" data-img="armado" width="840" height="804" loading="lazy" alt="Build step by step on a 555 breadboard, with the current wire marked."></div>
+        </figure>
+      </article>
+      <article class="cr-panel k4" data-etq="4.0">
+        <div class="cr-txt">
+          <p class="ver mono" aria-hidden="true">4.0</p>
+          <p class="sale-40-bloque"><span class="sale-40"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg><span>Out December 11</span></span></p>
+          <h3>The Board tab</h3>
+          <p>Take the circuit to a printed circuit board with KiCad behind the scenes. Tracks are routed with Freerouting, and the board shows in 3D. The ribbon changes with the view, and Settings has a search box. The library has 161 parts and the assistant 47 tools.</p>
+          <p class="rec-accion"><a class="btn" href="download"><i data-i="descargar"></i><span>Download</span></a></p>
+        </div>
+        <figure class="pant cr-fig k4">
+          <div class="pant-cab mono"><b class="canal-et">CH4</b><span>Board</span><span class="pant-der">4.0</span></div>
+          <div class="pant-cuerpo"><img src="../img/c/placa-en.webp" data-img="placa" width="1920" height="1080" loading="lazy" alt="Kirchi 4.0 with the schematic, the breadboard and the routed board in one window."></div>
+        </figure>
+      </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="p1-todas" id="versiones" aria-labelledby="t-todas">
 <header class="pag-cab"><div class="ancho pag-cab-in con-lado">
   <div>
-    <p class="rotulo k2"><i data-i="nuevo"></i><span>What's new</span></p>
-    <h1 class="pag-titulo">How Kirchi has grown</h1>
-    <p class="lead">15 versions since 1.0. The main points of each one, with its video when there is one.</p>
+    <p class="rotulo k2"><i data-i="nuevo"></i><span>Every version</span></p>
+    <h2 class="pag-titulo" id="t-todas">Version by version, with every change</h2>
   </div>
     <a class="lista-yt" href="https://www.youtube.com/playlist?list=PLcG1eHeRsXvU"><i data-i="video"></i><span><span>What's new in Kirchi</span><small>Playlist on YouTube</small></span></a>
 </div></header>
-
 <div class="ancho">
   <div class="nv-filtros" role="group" aria-label="Filter by series">
     <button type="button" class="nv-filtro" data-serie="" aria-pressed="true">All</button>
+    <button type="button" class="nv-filtro k4" data-serie="4" aria-pressed="false">4.x</button>
     <button type="button" class="nv-filtro k3" data-serie="3" aria-pressed="false">3.x</button>
     <button type="button" class="nv-filtro k2" data-serie="2" aria-pressed="false">2.x</button>
     <button type="button" class="nv-filtro k1" data-serie="1" aria-pressed="false">1.x</button>
@@ -87,28 +314,73 @@
   <p class="nv-estado" id="nv-estado" role="status" aria-live="polite"></p>
 
   <div class="nv-lista">
-    <article class="nv nv-grande s3" data-serie="3" aria-labelledby="v-3-2">
-      <figure class="poster poster-d nv-medio yt" data-yt-es="jf7WSukPmgM" data-yt-en="X_N-icyevDk" data-yt-titulo-es="Novedades de Kirchi 3.2" data-yt-titulo-en="What's new in Kirchi 3.2">
-        <img src="../img/trailer-en.webp" width="1280" height="720" loading="lazy" alt="Cover of the Kirchi 3.2 what's new video: Breadboard, part two.">
-        <a class="jugar" href="https://www.youtube.com/watch?v=X_N-icyevDk" role="button" aria-label="Play the 3.2 what's new video"><b><i data-i="reproducir"></i><span>Watch the video</span></b></a>
+    <article class="nv nv-grande s4" data-serie="4" aria-labelledby="v-4-0">
+      <figure class="nv-medio">
+        <img src="../img/c/placa-en.webp" data-img="placa" width="1920" height="1080" loading="lazy" alt="Kirchi 4.0 with the schematic, the breadboard and the Board tab in view, with the analog computer board routed.">
       </figure>
-      <div class="nv-ver"><h2 id="v-3-2">3.2</h2><span class="nv-fecha">Nov 2026 · Breadboard, part two</span></div>
-      <div class="nv-cuerpo" data-fuente="cambios:3.2.0" data-revisado="48f0ca4eb1">
+      <div class="nv-ver"><h2 id="v-4-0">4.0</h2><span class="nv-fecha">Dec 2026 · The Board tab</span><span class="sale-40"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg><span>Out December 11</span></span></div>
+      <div class="nv-cuerpo" data-fuente="cambios:4.0.0" data-revisado="daa4ac6a17">
         <ul class="nv-puntos">
-          <li><span class="ui">Build step by step</span>, with the signal wires one at a time in the order the signal follows.</li>
-          <li><span class="ui">Change breadboards</span> and <span class="ui">Spread over these breadboards</span>, with breadboards of 830, 400 and 170 points.</li>
-          <li>Clean canvas with its bar and the oscilloscope in a floating panel.</li>
-          <li>19 new digital parts when importing from Proteus.</li>
+          <li>The <span class="ui">Board</span> tab takes the circuit to a printed circuit board, with KiCad behind the scenes.</li>
+          <li><span class="ui">Autoroute</span> routes the tracks with Freerouting, <span class="ui">Generate board</span> now places and routes in an orderly way, and <span class="ui">Remove tracks</span> goes back to before the autoroute.</li>
+          <li><span class="ui">View in 3D</span> shows the board with gold pads and exports it as PNG. The ground plane and the single-sided board can be chosen, the whole board turns, <span class="ui">View from below</span> mirrors it and track segments can be moved.</li>
+          <li>The ribbon changes with the view, and <span class="ui">Export</span> gathers image, Gerber, KiCad project and bill of materials.</li>
+          <li>The Library has <span class="ui">From KiCad</span> with categories and a <span class="ui">Kirchi · KiCad · Both</span> selector. It has 161 parts that simulate, in over 300 manufacturer models and logic families. Of the nearly 23,000 KiCad symbols, 761 simulate as a Kirchi part and the rest work as drawings for making the board.</li>
+          <li>Settings has a search box, and the shortcut sheet has one tab per view.</li>
+          <li>A better built breadboard, and parts with a SPICE model.</li>
+          <li>Gray boxes drop from 424 to 215, and the assistant has 47 tools.</li>
+          <li>Kirchi opens in 654 ms and the Windows installer is 100 MB.</li>
         </ul>
-        <p class="nv-enlaces"><a href="./#nuevo">Tour with screenshots</a></p>
+        <p class="nv-enlaces"><a href="#nuevo">Tour with screenshots</a></p>
+      </div>
+      <div class="nv-capturas">
+        <figure class="nv-captura">
+          <img src="../img/c/freerouting-en.webp" data-img="freerouting" width="1920" height="1080" loading="lazy" alt="The 555 board with the tracks Freerouting routed, the Autoroute notice and Check rules as the current step.">
+          <figcaption><span class="ui">Autoroute</span> routes the 555 with Freerouting and <span class="ui">Ctrl+Z</span> removes it.</figcaption>
+        </figure>
+        <figure class="nv-captura">
+          <img src="../img/c/ver3d-en.webp" data-img="ver3d" width="1920" height="1080" loading="lazy" alt="The Board in 3D panel with the 555 in front perspective and the six views on the right.">
+          <figcaption><span class="ui">View in 3D</span> shows the board with KiCad models, in six views and turning in 45 degree steps.</figcaption>
+        </figure>
+        <figure class="nv-captura">
+          <img src="../img/c/kicad-libreria-en.webp" data-img="kicad-libreria" width="1920" height="1080" loading="lazy" alt="The Library on From KiCad with the operational amplifier search by categories and three symbols placed on the schematic.">
+          <figcaption><span class="ui">From KiCad</span> in the Library goes by categories, and the search also understands Spanish names.</figcaption>
+        </figure>
+        <figure class="nv-captura">
+          <img src="../img/c/piezas-en.webp" data-img="piezas" width="1920" height="1080" loading="lazy" alt="Seven new 4.0 parts placed on a schematic.">
+          <figcaption>The library reaches 161 parts, among them L293D, 74LS194, 7495, analog switch, thumbwheel switch, center-tapped transformer and LM317K.</figcaption>
+        </figure>
+        <figure class="nv-captura">
+          <img src="../img/c/config-en.webp" data-img="config" width="1920" height="1080" loading="lazy" alt="Settings with the search theme and two results.">
+          <figcaption><span class="ui">Settings</span> has a search box that finds settings and shortcuts in all its tabs.</figcaption>
+        </figure>
+        <figure class="nv-captura">
+          <img src="../img/c/atajos-en.webp" data-img="atajos" width="1920" height="1080" loading="lazy" alt="The keyboard shortcut sheet on the Board tab, with tracks and parts.">
+          <figcaption>The shortcut sheet has tabs: Common, one per view, Simulation and View.</figcaption>
+        </figure>
       </div>
       <details class="nv-pleg">
-        <summary>All the changes in 3.2.0</summary>
-        <!-- md cambios:3.2.0 --><div class="md"><h4>New</h4><ul><li>"Build step by step" shows how to build the breadboard on your bench: chips first, then the jumpers to the rails, resistors and capacitors, potentiometers and finally the wires, each step with its holes. Signal wires go one at a time, in the order the signal follows, with one step for each stage it goes through: "Wire 3 of 10", with a thin halo and the coordinates of its two holes.</li><li>Right-click the breadboard › "Spread over these breadboards" builds the circuit on the breadboards you already placed, of any size (830, 400 or 170) and without moving them, and "Change breadboards" offers one 830 breadboard, two 830 breadboards, one 400, two 400, one 830 plus one 400, and one 170 (the 170 only without ICs; those that do not fit are greyed out with the reason) and tags the one the rule picks as "suggested": one 830 breadboard, one 400 if the circuit uses less than half a breadboard, and a second breadboard only when it does not fit on one. Each stage stays complete on its breadboard, the display next to the chip that drives it, the rails joined with short jumpers, and a 170 breadboard takes its power from the neighbouring breadboard.</li><li>While simulating, DIP switches and keypads work with a click on the breadboard, and with the schematic simulated the C key also draws the current arrows on the breadboard.</li><li>When recording, the oscilloscope and graphs that sit in their own window are added to the video on top of the Kirchi image, where they are on screen; if they move, open or close during the recording, the video follows.</li><li>Proteus import brings 19 new parts (Proteus generic shift registers and buffers, 74LS373 and 74HC573, 74175, 74174, 74273 and their 40xx versions, 74191, 74192, 4510, 4512, 74LS183 and 4068), and the unnamed power terminal goes to VCC. In the test projects, gray boxes drop from 417 to 223.</li></ul><ul><li>In the clean canvas, the bar has Simulate with its source arrow, Advance, Stop, Record with its options, Voltages and the oscilloscope, with the same icons and colors as the ribbon. A button folds it to a minimal handle to leave the canvas completely clean, and the setting is remembered.</li><li>The oscilloscope button opens the oscilloscope in a floating panel over the clean canvas: it moves by its title bar, resizes from the corner, closes with Esc, remembers where it was left and appears in the recording.</li></ul><h4>Design</h4><ul><li>Simulate picks what to simulate (Schematic or Breadboard) with the arrow next to the button, like Record. Instruments (Labels and Equipment) moves to the top right and folds, and the Breadboard label goes to the bottom right.</li><li>The user guide and release notes open over the canvas and close with Esc, with a button to open them in a separate window.</li><li>The seven-segment display is easier to read: unlit segments are faint and lit ones are solid, on the schematic and on the breadboard.</li><li>The 0 to 99 Counter template is laid out by digit, with straight wires and net labels.</li></ul><h4>Changes</h4><ul><li>The whole interface says "breadboard": the Board button in Place becomes "Breadboard" (830, 400 or 170 points), the Breadboard menu button becomes "Generate" (with Generate breadboard and Generate schematic), and warnings, menus and the guide no longer say "board". "Board" is kept for the printed circuit board.</li><li>In the right-click menu of a wire, each color in the Color submenu shows its swatch.</li><li>Wire is a tool with the <code>W</code> key and a button in Place, in the schematic and on the breadboard: one click on a pin or hole and another on the next one, and <code>Esc</code> cancels it.</li><li>One word for each thing: the Breadboard menu section, the dialog button and the warnings say "Generate", "Build" is left for what the person does ("Build step by step"), and the warning for a probe with no tip on the breadboard uses "probe" for the schematic and "tip" for the breadboard.</li><li>Generate breadboard from the schematic, and Generate schematic from the breadboard, go to Both when done.</li><li>F fits each view to fill its pane, also with the oscilloscope strip open, and a fitted view adjusts by itself when the strip opens or closes.</li><li>Clicking a corner of the breadboard without holes selects it.</li><li>Right-click the breadboard › "Change breadboards" offers one or two 830 breadboards, one or two 400 breadboards, an 830 with a 400, and a 170 (only without chips). The combination that fits best is marked "suggested" and the current one "current"; the ones that do not fit say why. Opening the menu no longer builds the circuit.</li><li>Moving a breadboard with its wires is smooth: while you drag it you see it in its new place, and dropping it leaves a single undo step.</li><li>Changing "What is missing", "Differences" or Equipment no longer counts as an edit: it adds no undo steps and does not mark the file as modified.</li><li>An instrument that is not connected on the breadboard no longer stops both views from simulating: it shows as a gray notice in Notices.</li><li>The first Generate breadboard in a file is a single undo step, and Cancel leaves no trace.</li><li>In the clean canvas, simulating only opens the floating oscilloscope.</li><li>An oscilloscope channel with nothing connected is no longer drawn, and the axis numbers no longer overlap at small widths.</li><li>Opening another file while the tutorial runs leaves the chapter and keeps your progress.</li><li>Kirchi uses less memory at start: the export editor and the graphs editor load when you use them.</li><li>Voltage colors take their scale from the signals: supplies sit at the end of the scale and a small voltage now shows its color. A source counts as a supply only if it reaches a chip's power pin or a rail; an input source is a signal.</li><li>Net values are written like a three-digit multimeter: with ±15 V, anything under 1 mV reads 0.00 V, and never nV, pV or fV.</li><li>In values mode, the breadboard shows a single value per net, and hovering a net marks its holes and shows its value.</li></ul><h4>Fixes</h4><ul><li>F with a panel open, and with the clean canvas, no longer leaves the drawing against one edge: a wide bar along the bottom sent the fit to the strip on the left. When entering or leaving the clean canvas, and when folding the bar or opening the floating oscilloscope, a fitted view that was not moved refits by itself.</li><li>In the clean canvas, the view selector no longer covers the file name.</li><li>"About" and the release notes showed 3.1.1 in version 3.1.2.</li><li>Step (F6) and "Step to" start with the same rules as Simulate: red notices and the view being simulated.</li><li>With the user guide, the release notes or another dialog open, canvas shortcuts no longer act (Delete removed the part underneath).</li><li>Paste on the breadboard uses what was copied on the breadboard; if what you copied comes from the schematic, it says so.</li><li>Undo while simulating says why it cannot: "Stop the preview to undo or redo".</li><li>Build step by step: Step is blocked, the instruments selector is disabled, the status bar shows the step (and the wire, in signal wire steps), and leaving returns to the view you came from.</li><li>The status bar describes the breadboard when it has the focus.</li><li>The hint at the bottom of the Speed menu no longer widens the menu when hovering «No real-time limit».</li><li>An LED's overcurrent warning updates if the current keeps rising: with the knob at the top it no longer stays at the first crossing's figure.</li><li>With Equipment on, moving or deleting a breadboard no longer changes the hole where the power supply, oscilloscope or multimeter leads land on the other ones.</li></ul></div><!-- /md -->
+        <summary>All the changes in 4.0.0</summary>
+        <!-- md cambios:4.0.0 --><div class="md"><h4>New</h4><ul><li>Connect an assistant installs in one click in Claude Desktop (it saves a .mcpb package of about 9 KB that starts the Kirchi already installed) and in VS Code (a button that opens VS Code with Kirchi ready), and for the rest (Claude Code, Cursor, Codex and other MCP clients) it has four short steps: you choose what your file contains, copy the block and see the result.</li><li>The Board tab takes the circuit to a printed circuit board without leaving Kirchi. "Generate board" places the schematic parts with their KiCad footprints, close together and with one yellow line for each missing connection, and arranges them in order: it starts from the pins of the integrated circuits, aligns each part to the columns of the 2.54 mm grid, leaves resistors and capacitors in even rows and puts each reference outside the body of its part. Then you arrange them by dragging and rotating (<code>R</code> and <code>Shift+R</code>), and the board is drawn with its real layers, pads and silkscreen outlines. If the schematic lost parts, "Generate board" first removes the tracks and vias left without any part and says how many, and everything it does (arrange and route) is undone with a single <code>Ctrl+Z</code>. KiCad 9 or 10 works behind the scenes as a separate program: without it the tab offers to download it.</li><li>Tracks are routed for you or by hand. "Next: Autoroute" routes them with Freerouting, a free program (GPL-3) that runs on its own with no window and that Kirchi downloads the first time, with permission; from then on "Generate board" routes too. It uses the Automatic widths and the profile's rules, asks before touching tracks drawn by hand and one <code>Ctrl+Z</code> removes it: the 555 comes out routed in half a second and the analog computer, with 51 connections, in under a second and with no KiCad errors. "Remove tracks" (in Draw and in the row of steps) takes the board back to before the autoroute: parts and what was drawn by hand stay, and the connections are yellow lines again. By hand, <code>X</code> or the "Draw track" button starts a track that turns in 45 degree steps, <code>V</code> places a via and switches to the other side, <code>Esc</code> leaves, and vertices can be moved, deleted and follow the part. There are two rule profiles, JLCPCB (for manufacturing) and Homemade (for toner transfer or milling, with 0.5 mm tracks and the open-leg TO-92).</li><li>"Check rules" has KiCad check the board behind the scenes and opens a panel on the right with four counters (placed, to route, errors and warnings) and one row for each fault, with its icon, its color by severity and its explanation; a click goes to the place of the fault. A quick Kirchi check comes first, and KiCad's messages are translated.</li><li>"Export" ▾ gathers everything that leaves Kirchi: the image of any view (the Board too, at real scale, as PNG, SVG or PDF, and the Board in 3D as PNG), the Gerber zip with the seven layers and the drills with the options JLCPCB asks for, the KiCad project and the bill of materials. If the last check has errors, Kirchi asks for confirmation before exporting the Gerbers.</li><li>"View in 3D" opens a 3D viewer of the board without leaving Kirchi: KiCad builds it with the 3D models from its library, the tracks, the silkscreen, the solder mask and the ground plane, and Kirchi draws it. Drag with the left or right button to turn it, move it with the middle one and zoom with the wheel. “Open in a separate window” pulls the viewer out into its own window and a button hides its controls so the image fills all the space. The six fixed views (top, bottom, front and back perspective, and both sides) and the 45 degree turn stay as shortcuts, with Fit, Zoom in and Zoom out. Pads look gold, like the copper of a real board, and the white silkscreen sits on top of the solder mask. The first time takes about 4 seconds for a 24-part board and then it opens at once, until the board changes. Export image saves the Board in 3D from the viewer's camera. On a computer without 3D acceleration, a notice shows and you see images that KiCad draws from the six views. "Open in KiCad" writes the <code>&lt;file&gt;-kicad</code> folder next to the file, without a dialog, and opens the board in KiCad's editor with the same models: <code>Alt+3</code> turns it by hand.</li><li>Home is the same ribbon in the three views, with what a lab uses from start to finish (file, place, wire, Generate ▾ and Build step by step, instruments, time and export), and what belongs to each view goes in a tab next to Home, in the same colors, named after the view in focus. The three view tabs (Schematic, Breadboard and Board) start with the same Generate group (Generate schematic, Generate breadboard and Generate board), follow the same order of groups and bring what used to live only in the right click: Split rails, Mount upright or lying down, Wire color and Send to back. What is chosen on the ribbon has a blue background and border. Generate ▾ offers Generate schematic, Generate breadboard and Generate board from any view, and what is generated is added to what you already see.</li><li>The right clicks of the schematic and the breadboard bring Cut, Copy and Paste, and the one on an empty spot ends with Generate ▸ (Schematic, Breadboard and Board) in the three views. The one on an empty spot of the Board brings Draw ▸, Side ▸, Track width ▸, Check rules, Visible layers ▸, View from below, Fit the board, View in 3D, Arrange everything, Fit the edge, Rotate the board ▸, Export Gerber and Open in KiCad. Highlight net marks everything joined to a wire, a part or a track (another click or <code>Esc</code> removes it), Select the net selects all the copper of a track and Show in schematic shows in the schematic the part selected on the board.</li><li>Layout puts the three views together as in Windows: eight shapes (two side by side, one large and two small, three columns and more), each empty space asks "What goes here?", a view lives in a single space (choosing it in another one moves or swaps it) and the dividers can be dragged. The view and layout are saved in the file.</li><li>The breadboard is built better. Resistors and diodes stand from the rail down to their column, rail jumpers stay at the edge, displays sit next to their decoder and wires crossing over a body dropped from 33 to 6 in the 47-circuit benchmark. "Change breadboards" tags "tight" the combination that leaves a circuit with no room and suggests the 830 instead.</li><li>Breadboard parts look and move as on the bench. A part is dragged whole and only stretches when you take one of its pins (also from the body with <code>Alt</code>), <code>R</code> and <code>Shift+R</code> rotate it in opposite directions, <code>X</code> and <code>Y</code> flip it with a notice if it has polarity, a chip settles astride the channel with its full shadow and a part whose body overlaps another turns yellow with the notice "The body overlaps R1".</li><li>On the breadboard whatever is lower on the screen covers what is above it, like a bench seen in perspective: each part and each wire is drawn whole, with its pins, by its lowest point. Hovering over a covered part or wire makes whatever covers it translucent and a click picks what looks solid. Bring to front and Send backward (right click and the Breadboard tab) change the order, which is saved in the file, and a part being placed looks translucent until you drop it.</li><li>Properties has the "Mounting on the breadboard" section: "Between pins" leaves a resistor, a diode or a capacitor standing (one hole) or with a span of 3 to 10 holes, and the right-click offers "Mount standing" and "Mount lying".</li><li>A part with a SPICE model: "Assign model" (on a gray box or in Properties) shows a preview of its pins with name and position so you confirm which is which. If all its primitives exist in Kirchi's engine, it runs in real time; if not, it runs in ngspice with <code>ngbehavior=ltpsa</code> and Warnings says so. The diode takes its own SPICE model and is edited under "More settings".</li><li>Simulation errors say what happened and what to do, and a click on the warning frames the part. "Advance to" a time runs without drawing the intermediate steps, with a progress bar and <code>Esc</code> to cancel: one second of the 555 drops from 166 to 113 ms.</li><li>Library › From KiCad has the design of the Kirchi Library and opens in about 0.3 seconds (the first time, without the index on disk, it reads the 223 libraries with a progress bar): the 22,802 KiCad symbols go by category with their color (Passives, Semiconductors, Integrated circuits, Power, Connectors and Others), each KiCad library is a collapsible group with its count, and each row carries the symbol thumbnail, its package and its badge (“Simulates in Kirchi”, “Simulates in Kirchi (approximate)” or “Drawing only, for PCB”). The list opens collapsed, as an index of six categories, draws only the rows in view and asks for the thumbnails in batches when scrolling stops, so it scrolls end to end without stalling. With KiCad installed, double-clicking the canvas adds the Kirchi · KiCad · Both selector: in Both, Kirchi parts come first and then the KiCad symbols with their badge, and the details of one that Kirchi simulates offer “Use Kirchi model (simulates)” and “Use KiCad model (drawing, does not simulate)”. The choice is remembered.</li><li>NA555, SA555 and SE555, LM2904 and LM2902, uA741, SA5532 and NJM5532, the LM7805 to LM7815 in TO-220, PMBT2222A and PZT2222A simulate with the Kirchi part of their type (NE555, LM358, LM324, LM741, NE5532, 7805 to 7815 and 2N2222): in From KiCad they become “Simulates in Kirchi” and on import they arrive as that part.</li><li>The whole board rotates 90° clockwise or 180° (Rotate the board ▾ in Board › Whole board, the right click of the edge and of an empty spot, and the command search <code>Ctrl+K</code>): parts, tracks, vias, references and edge rotate as one block, the connections do not change and one <code>Ctrl+Z</code> undoes it. The Gerber files, Open in KiCad and the 3D view come out rotated the same way. View from below, next to Visible layers, shows the board mirrored as seen from underneath, with the bottom side on top and without changing the board, and you keep routing and selecting where you see things. Dragging a selected track segment moves it in parallel and the neighboring segments stretch or shorten without losing their 45° or 90°, as in KiCad. The segment does not get closer to copper of another net than the quick check allows, and one <code>Ctrl+Z</code> puts it back.</li><li>Settings has a search box above its tabs: it finds settings and shortcuts in all of them, in Spanish or English, says which tab each one comes from and takes you to the setting, highlighted for a moment.</li><li>“Replace with…” turns and places the new part where its pins fit best, takes each wire to its pin without losing any and brings its ground closer. If the pins do not match, it asks which pin each wire goes to.</li><li>Replacing a gray box with an op amp no longer freezes the window: the op amp sits upright, with a clean feedback loop and the load at the output, and the import example is now an OPA134 follower.</li><li>An imported circuit arrives tighter: the spare space of its drawing is removed, with short wires, without changing its order or its connections. A SPICE netlist with no drawing is laid out like a hand-made schematic: the signal from left to right, a ground and a supply symbol on each pin, and the supply sources as the voltage of their rail.</li><li>The library drops from 424 to 215 gray boxes in the test projects. LTspice symbols are read from their <code>.asy</code>, and the 74LS194, the 7495, Falstad's analog switch 160 and the L293D come in, along with the center-tapped transformer (Proteus TRAN-2P3S) and the LM317K in TO-3.</li><li>New window (<code>Ctrl+Shift+N</code>) opens another Kirchi, and you can copy and paste between windows.</li><li>New Pro'sKit BX-4112 breadboard of 840 points (64 columns, four 50-hole power rails split in the middle, the red line above the blue one on both strips and rows A to J from top to bottom, as on the real board). Pick it in Place › Breadboard, in "Add a breadboard" and in "Change breadboards"; "Generate breadboard" still uses the 830 and never suggests it.</li><li>The assistant goes from 37 to 47 tools: it generates the board, routes it with Freerouting, checks it, exports the Gerbers, imports and assigns a SPICE model, changes the breadboards and clears the analyses.</li><li>The assistant draws the schematic by rules: each ground or supply pin gets its own symbol, wires are straight when the pins share an axis (<code>conectar</code> with <code>via: recto</code> or <code>simbolo</code>), <code>colocar</code> aligns one pin with another and keeps the reference and value together, and <code>revisar_acomodo</code> lists drawing defects with their fix. <code>revisar_acomodo</code> also flags overlapping texts (with another text, a symbol, a pin or a wire) and says how far to move, <code>colocar</code> picks the free side for labels, <code>conectar</code> ends in a T in the middle of a wire of the same net and never draws a bridge over it, and a supply symbol looks for a place where its name covers nothing. <code>leer_circuito</code> and <code>catalogo_piezas</code> include each pin position. A straight wire between two pins at the same level no longer makes a 2-unit step.</li><li>The assistant applies the template symmetry rules: the third branch of a net leaves from the midpoint of the wire between two pins and not from a pin, a ground or supply symbol sits in a corner (2.5 mm along and 2.5 mm down or up) at the end of a horizontal part and straight at 2.5 mm on a pin that already faces that way, and <code>colocar</code> with <code>alinear</code> and no <code>en</code> leaves the pins 5 mm apart. <code>revisar_acomodo</code> flags branches that leave a pin (R14), pins in line more than 5 mm apart (R15) and symbols out of place (R16), with the move that fixes it. In the alarm, the 555, the common emitter and the non-inverting amplifier the mean wire length drops from 15.2, 5.3, 5.3 and 10 mm to 14.8, 4.2, 4.3 and 8.6 mm.</li><li>What's new and the User guide are new: three cards per version with "Also in this version", a version selector, and six guide topics in steps with a capture and shortcuts, with "Open on kirchi.app". The tutorial adds the "The board" chapter, which generates the board without routing it, teaches you to route one track by hand and leaves the rest to Autoroute, and the chapters on getting to know Kirchi and building and measuring are reviewed.</li><li>The ground plane and the single-sided board are chosen in Board › Whole board. The plane covers the bottom side (or both) with copper tied to ground, with the profile's clearance around what belongs to other nets and thermal reliefs on the ground pads: KiCad 9 does not fill zones from the command line, so Kirchi computes the fill and writes it ready-made, and the Board, the Gerber and KiCad all see the same thing. With a plane, Autoroute does not route ground on that side and the review warns about a ground pad that ends up cut off. “Single side (copper on the bottom only)”, meant for toner transfer or milling, removes the top side and the vias, makes Freerouting route on a single layer and leaves what does not fit as wire jumpers on top, listed in the review; the Gerber has only the bottom copper and mask. The plane fill is computed apart, so dropping a part does not freeze the screen; a single side on the analog computer takes about 35 seconds and the bar says which strategy Freerouting is trying.</li><li>“Generate board” warns before it acts: it says which parts it places, which tracks it removes and whether it routes them by itself with Freerouting or only places them (when KiCad or Freerouting is missing).</li><li>The text size of notes, labels and figure texts is in points (pt): a list of 16 sizes, from 5 to 48 pt as in Word, with 6 pt by default and a range of 3 to 56 pt, and the outline list shows the color of each one. Earlier files are converted when opened.</li><li>The schematic probe is dragged along its net with its flag following it. Where it does not measure it shows red, and the flag settles apart, snapping to free spots or free with <code>Alt</code>, and stays fixed.</li><li>The Library has 161 parts that simulate, in over 300 manufacturer models and logic families. Of the 22,802 KiCad symbols, 761 simulate as a Kirchi part (351 exact and 410 approximate) and the rest work as drawings for making the board.</li></ul><h4>Design</h4><ul><li>The view tabs are Schematic, Breadboard and Board. "Both" is no longer a tab: what used to be Both is the two-views side-by-side layout.</li><li>The shortcut sheet has tabs on the left (Common, Schematic, Breadboard, Board, Simulation and View), opens on the one for the view in front and its Board tab says that <code>X</code> draws and <code>V</code> places a via. New window is under File.</li><li>The Board toolbar leaves the canvas: its controls live in the ribbon and the four steps (Generate board, Arrange and route, Check rules and Export Gerber) are a row at the bottom with its counter and the "Next" button.</li><li>Track width is drawn to scale with its measure and "Automatic" shows the two lines, signal 0.25 mm and power 0.50 mm. The Board layers can be turned on and off, "Components" included.</li><li>The transformer is redrawn with its core, its windings and the terminal block with P1, P2, S1, S2 and CT, and its wires come out straight and uncrossed.</li><li>The icons of "Change breadboards" tell the current one, the suggested one, the one that does not fit, the one that asks for no ICs and the one with spare breadboards.</li></ul><h4>Changes</h4><ul><li>KiCad parts with a DIP footprint, or 8, 14, 16 or 20 pin integrated circuits without a footprint, are built on the breadboard across the center channel and go with the integrated circuits in Build step by step; the Library shows their class ("Integrated circuit · DIP-8"). When another file opens, the instruments panel folds and opens again by itself when simulating with an oscilloscope, and the Build step by step panel no longer covers the view tabs.</li><li>"Inspector" is called "Properties" across the interface.</li><li>Paste with a breadboard part selected pastes on the breadboard, and "Save as template" leaves the File group of the ribbon (it stays in Selection and in the right-click).</li><li>Importers keep a diode's parameters (<code>.model D</code> from LTspice, KiCad and SPICE) in its part, and when importing a SPICE file an X that calls a <code>.subckt</code> of the same file arrives as a part with a model.</li><li>Kirchi opens faster and uses less: startup is 654 ms (718 in 3.2.0, median of five runs), memory just after opening is 267 MB on a 1080p screen and 276 MB with one hundred parts. The Windows installer is 100 MB (97.8 in 3.2.0).</li><li>The default color of each trace in the graphs comes from its name and no longer changes from one run to another of the same circuit; what was chosen by hand in the file is respected.</li><li>Importing Proteus matches the LM317 by the name of its pins: VO is OUT, VI is IN and ADJ is ADJ.</li><li>The file keeps the view in an optional <code>vista.json</code> inside the <code>.kir</code>: the format moves to 16 with the text sizes in pt.</li><li>The Gerber zip no longer carries the <code>.gbrjob</code> or the non-plated drill file when it is empty, so KiCad's Gerber viewer opens the whole zip.</li><li>The units of one package (the four gates of a CD4011 or the two op-amps of a TL082) go in a single chip on the breadboard, as on the board, also in Build step by step and in the warnings. The alarm circuit goes from 4 chips, 2 breadboards and 59 wires to 1 chip, 1 breadboard and 39 wires. A file that already has one chip per gate opens as it was and only changes if it is generated from scratch.</li></ul><h4>Fixes</h4><ul><li>"New" and "Open" clear the analyses of the previous run and cancel the one that was running.</li><li>F on the breadboard centers it even with the Equipment selector beside it, and in the three-view layout it frames inside the view's space and not the window.</li><li>Dragging the dividers between views no longer gets stuck after a step or two.</li><li>After "Generate board" the "Segment off 45°: touch it up" warning no longer shows on tracks routed by Freerouting: its half-unit joints were being rounded badly. The tracks of a circuit deleted from the schematic no longer stay when you generate another.</li><li>Generating the breadboard again no longer removes the ground wires that reach the GND pin of a logic chip.</li><li>The oscilloscope on pause keeps its frozen screen.</li><li>Opening the menu of an unbuilt breadboard takes 10 to 24 ms with the analog computer and never builds the circuit.</li><li>"Commercial series" in Properties passes the contrast when the theme changes.</li></ul></div><!-- /md -->
       </details>
     </article>
 
+
     <div class="nv-rejilla">
+      <article class="nv s3" data-serie="3" aria-labelledby="v-3-2">
+        <figure class="poster poster-d nv-medio yt" data-yt-es="jf7WSukPmgM" data-yt-en="X_N-icyevDk" data-yt-titulo-es="Novedades de Kirchi 3.2" data-yt-titulo-en="What's new in Kirchi 3.2">
+          <img src="../img/trailer-en.webp" width="1280" height="720" loading="lazy" alt="Cover of the Kirchi 3.2 what's new video: Breadboard, part two.">
+          <a class="jugar" href="https://www.youtube.com/watch?v=X_N-icyevDk" role="button" aria-label="Play the 3.2 what's new video"><b><i data-i="reproducir"></i><span>Watch the video</span></b></a>
+        </figure>
+        <div class="nv-ver"><h3 id="v-3-2">3.2</h3><span class="nv-fecha">Nov 2026 · Breadboard, part two</span></div>
+        <p class="nv-que">Breadboard, part two: build step by step and spread over several breadboards.</p>
+        <p class="nv-txt" data-fuente="cambios:3.2.0" data-revisado="48f0ca4eb1"><span class="ui">Build step by step</span> guides you wire by wire, <span class="ui">Change breadboards</span> spreads the circuit over breadboards of 830, 400 and 170 points, and the clean canvas brings the oscilloscope into the video. Proteus import adds 19 digital parts.</p>
+        <details class="nv-pleg">
+          <summary>All the changes in 3.2.0</summary>
+          <!-- md cambios:3.2.0 --><div class="md"><h4>New</h4><ul><li>"Build step by step" shows how to build the breadboard on your bench: chips first, then the jumpers to the rails, resistors and capacitors, potentiometers and finally the wires, each step with its holes. Signal wires go one at a time, in the order the signal follows, with one step for each stage it goes through: "Wire 3 of 10", with a thin halo and the coordinates of its two holes.</li><li>Right-click the breadboard › "Spread over these breadboards" builds the circuit on the breadboards you already placed, of any size (830, 400 or 170) and without moving them, and "Change breadboards" offers one 830 breadboard, two 830 breadboards, one 400, two 400, one 830 plus one 400, and one 170 (the 170 only without ICs; those that do not fit are greyed out with the reason) and tags the one the rule picks as "suggested": one 830 breadboard, one 400 if the circuit uses less than half a breadboard, and a second breadboard only when it does not fit on one. Each stage stays complete on its breadboard, the display next to the chip that drives it, the rails joined with short jumpers, and a 170 breadboard takes its power from the neighbouring breadboard.</li><li>While simulating, DIP switches and keypads work with a click on the breadboard, and with the schematic simulated the C key also draws the current arrows on the breadboard.</li><li>When recording, the oscilloscope and graphs that sit in their own window are added to the video on top of the Kirchi image, where they are on screen; if they move, open or close during the recording, the video follows.</li><li>Proteus import brings 19 new parts (Proteus generic shift registers and buffers, 74LS373 and 74HC573, 74175, 74174, 74273 and their 40xx versions, 74191, 74192, 4510, 4512, 74LS183 and 4068), and the unnamed power terminal goes to VCC. In the test projects, gray boxes drop from 417 to 223.</li></ul><ul><li>In the clean canvas, the bar has Simulate with its source arrow, Advance, Stop, Record with its options, Voltages and the oscilloscope, with the same icons and colors as the ribbon. A button folds it to a minimal handle to leave the canvas completely clean, and the setting is remembered.</li><li>The oscilloscope button opens the oscilloscope in a floating panel over the clean canvas: it moves by its title bar, resizes from the corner, closes with Esc, remembers where it was left and appears in the recording.</li></ul><h4>Design</h4><ul><li>Simulate picks what to simulate (Schematic or Breadboard) with the arrow next to the button, like Record. Instruments (Labels and Equipment) moves to the top right and folds, and the Breadboard label goes to the bottom right.</li><li>The user guide and release notes open over the canvas and close with Esc, with a button to open them in a separate window.</li><li>The seven-segment display is easier to read: unlit segments are faint and lit ones are solid, on the schematic and on the breadboard.</li><li>The 0 to 99 Counter template is laid out by digit, with straight wires and net labels.</li></ul><h4>Changes</h4><ul><li>The whole interface says "breadboard": the Board button in Place becomes "Breadboard" (830, 400 or 170 points), the Breadboard menu button becomes "Generate" (with Generate breadboard and Generate schematic), and warnings, menus and the guide no longer say "board". "Board" is kept for the printed circuit board.</li><li>In the right-click menu of a wire, each color in the Color submenu shows its swatch.</li><li>Wire is a tool with the <code>W</code> key and a button in Place, in the schematic and on the breadboard: one click on a pin or hole and another on the next one, and <code>Esc</code> cancels it.</li><li>One word for each thing: the Breadboard menu section, the dialog button and the warnings say "Generate", "Build" is left for what the person does ("Build step by step"), and the warning for a probe with no tip on the breadboard uses "probe" for the schematic and "tip" for the breadboard.</li><li>Generate breadboard from the schematic, and Generate schematic from the breadboard, go to Both when done.</li><li>F fits each view to fill its pane, also with the oscilloscope strip open, and a fitted view adjusts by itself when the strip opens or closes.</li><li>Clicking a corner of the breadboard without holes selects it.</li><li>Right-click the breadboard › "Change breadboards" offers one or two 830 breadboards, one or two 400 breadboards, one 830 with one 400, and one 170 (only without chips). The combination that fits best is marked "suggested" and the current one "current"; the ones that do not fit say why. Opening the menu no longer builds the circuit.</li><li>Moving a breadboard with its wires is smooth: while you drag it you see it in its new place, and dropping it leaves a single undo step.</li><li>Changing "What is missing", "Differences" or Equipment no longer counts as an edit: it adds no undo steps and does not mark the file as modified.</li><li>An instrument that is not connected on the breadboard no longer stops both views from simulating: it shows as a gray notice in Notices.</li><li>The first Generate breadboard in a file is a single undo step, and Cancel leaves no trace.</li><li>In the clean canvas, simulating only opens the floating oscilloscope.</li><li>An oscilloscope channel with nothing connected is no longer drawn, and the axis numbers no longer overlap at small widths.</li><li>Opening another file while the tutorial runs leaves the chapter and keeps your progress.</li><li>Kirchi uses less memory at start: the export editor and the graphs editor load when you use them.</li><li>Voltage colors take their scale from the signals: supplies sit at the end of the scale and a small voltage now shows its color. A source counts as a supply only if it reaches a chip's power pin or a rail; an input source is a signal.</li><li>Net values are written like a three-digit multimeter: with ±15 V, anything under 1 mV reads 0.00 V, and never nV, pV or fV.</li><li>In values mode, the breadboard shows a single value per net, and hovering a net marks its holes and shows its value.</li></ul><h4>Fixes</h4><ul><li>F with a panel open, and with the clean canvas, no longer leaves the drawing against one edge: a wide bar along the bottom sent the fit to the strip on the left. When entering or leaving the clean canvas, and when folding the bar or opening the floating oscilloscope, a fitted view that was not moved refits by itself.</li><li>In the clean canvas, the view selector no longer covers the file name.</li><li>"About" and the release notes showed 3.1.1 in version 3.1.2.</li><li>Step (F6) and "Step to" start with the same rules as Simulate: red notices and the view being simulated.</li><li>With the user guide, the release notes or another dialog open, canvas shortcuts no longer act (Delete removed the part underneath).</li><li>Paste on the breadboard uses what was copied on the breadboard; if what you copied comes from the schematic, it says so.</li><li>Undo while simulating says why it cannot: "Stop the preview to undo or redo".</li><li>Build step by step: Step is blocked, the instruments selector is disabled, the status bar shows the step (and the wire, in signal wire steps), and leaving returns to the view you came from.</li><li>The status bar describes the breadboard when it has the focus.</li><li>The hint at the bottom of the Speed menu no longer widens the menu when hovering «No real-time limit».</li><li>An LED's overcurrent warning updates if the current keeps rising: with the knob at the top it no longer stays at the first crossing's figure.</li><li>With Equipment on, moving or deleting a breadboard no longer changes the hole where the power supply, oscilloscope or multimeter leads land on the other ones.</li></ul></div><!-- /md -->
+        </details>
+      </article>
+
       <article class="nv s3" data-serie="3" aria-labelledby="v-3-1">
         <figure class="poster poster-d nv-medio yt" data-yt-es="OSJBYb792Fo" data-yt-en="UEJBj35t4yg" data-yt-titulo-es="Tráiler de Kirchi 3.1" data-yt-titulo-en="Kirchi 3.1 trailer">
           <img src="../img/novedades/trailer-31-en.webp" width="1280" height="720" loading="lazy" alt="Cover of the Kirchi 3.1 trailer: from Proteus to the breadboard.">
@@ -129,7 +401,7 @@
       </article>
 
       <article class="nv s3" data-serie="3" aria-labelledby="v-3-0">
-        <div class="nv-medio"><img src="../videos/protoboard-en.webp" width="1280" height="800" loading="lazy" alt="Kirchi with the Breadboard tab open: an 830-point breadboard and the To place area with the schematic's parts."></div>
+        <div class="nv-medio"><img src="../img/c/mesa-en.webp" data-img="mesa" width="1920" height="1080" loading="lazy" alt="Kirchi with the Breadboard tab open: an 830-point breadboard and the To place area with the schematic's parts."></div>
         <div class="nv-ver"><h3 id="v-3-0">3.0</h3><span class="nv-fecha">Nov 2026</span></div>
         <p class="nv-que">The breadboard next to its schematic.</p>
         <p class="nv-txt" data-fuente="cambios:3.0.0" data-revisado="64b6496a4a">The circuit is built on breadboards of 830, 400 and 170 points next to its schematic. <span class="ui">Build breadboard</span> and <span class="ui">Build schematic</span> match the two views, and F5 simulates the open tab. Warnings get a tab of their own.</p>
@@ -140,7 +412,7 @@
       </article>
 
       <article class="nv s2" data-serie="2" aria-labelledby="v-2-2">
-        <div class="nv-medio"><img src="../videos/importar-en.webp" width="1280" height="800" loading="lazy" alt="A Proteus circuit opened in Kirchi, simulating, with the import report in Project."></div>
+        <div class="nv-medio"><img src="../img/c/imp-proteus-en.webp" data-img="imp-proteus" width="1387" height="780" loading="lazy" alt="A Proteus circuit opened in Kirchi, simulating, with the import report in Project."></div>
         <div class="nv-ver"><h3 id="v-2-2">2.2</h3><span class="nv-fecha">Oct 2026</span></div>
         <p class="nv-que">Open circuits from other programs.</p>
         <p class="nv-txt" data-fuente="cambios:2.2.0" data-revisado="3de5d6be2b">Opens circuits from Falstad, LTspice, SPICE netlists, KiCad and Proteus, with a report of what was converted, approximated and what has no equivalent. What has no equivalent part stays as a gray box that <span class="ui">Replace with…</span> swaps.</p>
@@ -155,8 +427,7 @@
       </article>
 
       <article class="nv s2" data-serie="2" aria-labelledby="v-2-1">
-        <div class="nv-medio"><img src="../img/novedades/tutorial-en.webp" width="1180" height="664" loading="lazy" alt="Kirchi user guide open, with its index and the explanation of the Learn Kirchi tutorial."></div>
-        <p class="nv-pie">Screenshot from the current version</p>
+        <div class="nv-medio"><img src="../img/c/tutorial-en.webp" data-img="tutorial" width="1500" height="1040" loading="lazy" alt="Kirchi user guide open, with its index and the explanation of the Learn Kirchi tutorial."></div>
         <div class="nv-ver"><h3 id="v-2-1">2.1</h3><span class="nv-fecha">Oct 2026</span></div>
         <p class="nv-que">Nine new parts and a full tutorial.</p>
         <p class="nv-txt" data-fuente="cambios:2.1.0" data-revisado="e5874f8e33">Nine new parts, 111 in total: A/D and D/A converters, DIP switches, keypads and shift registers. The <span class="ui">Learn Kirchi</span> tutorial covers all of Kirchi in four chapters, and Settings is rearranged.</p>
@@ -167,7 +438,7 @@
       </article>
 
       <article class="nv s2" data-serie="2" aria-labelledby="v-2-0">
-        <div class="nv-medio"><img src="../img/piezas-vivo-en.webp" width="1100" height="690" loading="lazy" alt="A divider with a photoresistor in Kirchi, with low light and high light side by side and its live knob."></div>
+        <div class="nv-medio"><img src="../img/c/piezas-vivo-en.webp" data-img="piezas-vivo" width="1100" height="690" loading="lazy" alt="A divider with a photoresistor in Kirchi, with low light and high light side by side and its live knob."></div>
         <div class="nv-ver"><h3 id="v-2-0">2.0</h3><span class="nv-fecha">Oct 2026</span></div>
         <p class="nv-que">An optional AI assistant and live knobs.</p>
         <p class="nv-txt" data-fuente="cambios:2.0.0" data-revisado="87272b7107">An optional AI assistant through the MCP protocol, which comes off. 102 parts with their physical data, live knobs, multi-unit chips and MSI logic.</p>
@@ -182,8 +453,7 @@
       </article>
 
       <article class="nv s1" data-serie="1" aria-labelledby="v-1-2">
-        <div class="nv-medio"><img src="../videos/grabar-en.webp" width="1280" height="800" loading="lazy" alt="Kirchi simulating a 555 while recording the screen, with the recording time in the top bar."></div>
-        <p class="nv-pie">Screenshot from the current version</p>
+        <div class="nv-medio"><img src="../img/c/grabar-en.webp" data-img="grabar" width="1920" height="1080" loading="lazy" alt="Kirchi simulating a 555 while recording the screen, with the recording time in the top bar."></div>
         <div class="nv-ver"><h3 id="v-1-2">1.2</h3><span class="nv-fecha">Oct 2026</span></div>
         <p class="nv-que">Quick meter, MP4 recording and Step.</p>
         <p class="nv-txt" data-fuente="cambios:1.2.0" data-revisado="c80fb3d32b">A quick meter from the right-click of a wire, recording the Kirchi screen as MP4, and <span class="ui">Step</span> and <span class="ui">Step back</span> in time. Its minor versions add eight speeds and the X-Y mode of the oscilloscope.</p>
@@ -199,8 +469,7 @@
       </article>
 
       <article class="nv s1" data-serie="1" aria-labelledby="v-1-1">
-        <div class="nv-medio"><img src="../img/exportar/03-osciloscopio-svg-en.webp" width="1280" height="800" loading="lazy" alt="Oscilloscope graph exported as SVG, with its axes, grid and capture data."></div>
-        <p class="nv-pie">Screenshot from the current version</p>
+        <div class="nv-medio"><img src="../img/c/exp-svg-en.webp" data-img="exp-svg" width="1280" height="800" loading="lazy" alt="Oscilloscope graph exported as SVG, with its axes, grid and capture data."></div>
         <div class="nv-ver"><h3 id="v-1-1">1.1</h3><span class="nv-fecha">Oct 2026</span></div>
         <p class="nv-que">An editor to export figures.</p>
         <p class="nv-txt" data-fuente="cambios:1.1.0" data-revisado="65c4144635">Figure export editor with a large view and tools, an oscilloscope you browse with the whole capture, and Simulate, Pause and Stop in the title row. Package for the Microsoft Store.</p>
@@ -211,7 +480,7 @@
       </article>
 
       <article class="nv s1" data-serie="1" aria-labelledby="v-1-0">
-        <div class="nv-medio"><img src="../img/amp-en.webp" width="2060" height="1159" loading="lazy" alt="A one-transistor amplifier being simulated, with colored voltages, two multimeters and the oscilloscope."></div>
+        <div class="nv-medio"><img src="../img/c/amp-en.webp" data-img="amp" width="900" height="496" loading="lazy" alt="A one-transistor amplifier being simulated, with colored voltages, two multimeters and the oscilloscope."></div>
         <div class="nv-ver"><h3 id="v-1-0">1.0</h3><span class="nv-fecha">Oct 2026</span></div>
         <p class="nv-que">The first public version.</p>
         <p class="nv-txt" data-fuente="cambios:1.0.0" data-revisado="58043b90cd">Schematic editor with 58 parts, real-time simulation with its own engine, multimeter, oscilloscope, generator and variable power supply, and analyses with ngspice.</p>
@@ -223,6 +492,8 @@
     </div>
   </div>
 </div>
+</section>
+
 </main>
 
 <!-- pie:inicio -->
@@ -243,8 +514,8 @@
     <h2>Legal</h2>
     <ul class="pie-lista">
       <li><a href="https://github.com/MisaelAvila49/Kirchi/blob/main/LICENSE">Terms of use</a></li>
-      <li><a href="privacidad">Privacy</a></li>
-      <li><a href="licencias">Licenses</a></li>
+      <li><a href="privacy">Privacy</a></li>
+      <li><a href="licenses">Licenses</a></li>
     </ul>
   </div>
   <div>
@@ -257,6 +528,9 @@
 <script src="../js/iconos.js"></script>
 <script type="module" src="../js/trailer.js"></script>
 <script type="module" src="../js/novedades.js"></script>
+<script type="module" src="../js/relato-scroll.js"></script>
+<script type="module" src="../js/seccion.js"></script>
+<script type="module" src="../js/tema.js"></script>
 <script src="../js/menu.js"></script>
 
 

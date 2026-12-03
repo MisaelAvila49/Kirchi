@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-tema="oscuro" data-otra-pagina="../descargar"><head>
+<html lang="en" data-tema="claro" data-otra-pagina="../descargar"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Download Kirchi for Windows, macOS and Linux</title>
@@ -32,8 +32,10 @@
 <link rel="stylesheet" href="../estilos.css">
 <link rel="stylesheet" href="../relato.css">
 <link rel="stylesheet" href="../paginas.css">
+<link rel="stylesheet" href="../tema.css">
 <script src="../config.js"></script>
 <script src="../js/idioma-inicial.js"></script>
+<script src="../js/tema-inicial.js"></script>
 </head>
 <body>
 <a class="salto" href="#contenido">Skip to content</a>
@@ -60,6 +62,7 @@
   </details>
   <div class="ctrl">
     <div class="ctrl-herr">
+      <button type="button" class="mini" id="tema" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"></path></svg><span>Dark</span></button>
       <span class="selector-idioma" role="group" aria-label="Idioma / Language"><a class="mini" href="../descargar" data-idioma="es" hreflang="es" lang="es" aria-label="Español">ES</a><a class="mini" href="download" data-idioma="en" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a></span>
     </div>
     <a class="btn btn-cab" href="download" aria-current="page"><i data-i="descargar"></i><span>Download</span></a>
@@ -152,8 +155,8 @@
     <h2>Legal</h2>
     <ul class="pie-lista">
       <li><a href="https://github.com/MisaelAvila49/Kirchi/blob/main/LICENSE">Terms of use</a></li>
-      <li><a href="privacidad">Privacy</a></li>
-      <li><a href="licencias">Licenses</a></li>
+      <li><a href="privacy">Privacy</a></li>
+      <li><a href="licenses">Licenses</a></li>
     </ul>
   </div>
   <div>
@@ -165,6 +168,7 @@
 
 <script src="../js/iconos.js"></script>
 <script type="module" src="../js/principal.js"></script>
+<script type="module" src="../js/tema.js"></script>
 <script src="../js/menu.js"></script>
 
 

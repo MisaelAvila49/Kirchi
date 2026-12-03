@@ -1,0 +1,68 @@
+/* Tema claro de kirchi.app (propuesta del 3 dic 2026). Se carga después de todas las hojas. Los colores salen del tema
+   claro «Papel técnico» de Kirchi (src/renderer/src/styles.css y ui/colores.css): lienzo #F7F6F2, paneles blancos, bordes
+   #E2E0D8, tinta #1E2430 y los colores de canal de A a D como colores de versión. El oscuro «Grafito» queda tal cual. */
+[data-tema="claro"] {
+  --bg: #f7f6f2; --bg-2: #efede6; --surface: #ffffff; --line: #e2e0d8; --ink: #1e2430; --ink-soft: #3d4450; --ink-tenue: #5d6470;
+  --accent: #0e7c66; --accent-hover: #0b6352; --on-accent: #ffffff; --link: #0b6b58;
+  --c1: #027763; --c2: #2d69b5; --c3: #935e13; --c4: #8b4e8f;
+  --chip: #ffffff; --chip-line: #cfcbbf;
+  --rej: rgba(30, 36, 48, .045); --rej2: rgba(30, 36, 48, .09); --panel: #22262d; --pantalla: #f7f6f2; --sobre-cc: #ffffff;
+  color-scheme: light;
+}
+[data-tema="claro"] body { background: var(--bg); }
+
+/* Botón de tema: el mismo .mini de ES y EN, con su ícono de sol o luna. */
+#tema { display: inline-flex; align-items: center; gap: 7px; }
+#tema svg { flex: none; width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+
+/* Portada de Inicio: papel con la retícula tenue. El panel de descarga es el osciloscopio claro de la aplicación. */
+[data-tema="claro"] .hero { background: radial-gradient(ellipse 70% 80% at 50% 30%, #ffffff 0%, #f7f6f2 60%, #efede6 100%); color: #1e2430;
+  --ink: #1e2430; --ink-soft: #3d4450; --ink-tenue: #5d6470; --chip: #ffffff; --chip-line: #cfcbbf;
+  --c1: #027763; --c2: #2d69b5; --c3: #935e13; --c4: #8b4e8f; --accent: #0e7c66; --on-accent: #ffffff; --accent-hover: #0b6352; --link: #0b6b58;
+  --rej: rgba(30, 36, 48, .045); --rej2: rgba(30, 36, 48, .09); }
+[data-tema="claro"] .hero .sub { color: var(--ink-soft); }
+[data-tema="claro"] .instrumento { background: #ffffff; border-color: var(--line); color: var(--ink);
+  box-shadow: 0 40px 80px -40px rgba(30, 36, 48, .35), 0 0 0 1px rgba(255, 255, 255, .6) inset; }
+[data-tema="claro"] .instrumento .dato { color: var(--ink-tenue); }
+[data-tema="claro"] .pantalla { background: #fbfaf7; border-color: var(--line); }
+[data-tema="claro"] .pantalla-rej { background-image: linear-gradient(rgba(30, 36, 48, .09) 1px, transparent 1px), linear-gradient(90deg, rgba(30, 36, 48, .09) 1px, transparent 1px); }
+[data-tema="claro"] .escala { color: var(--ink-tenue); }
+[data-tema="claro"] .lect b, [data-tema="claro"] .canal-os[aria-pressed="true"] { color: #ffffff; }
+[data-tema="claro"] .led { box-shadow: 0 0 8px rgba(2, 119, 99, .45); }
+[data-tema="claro"] .trazas .tz { opacity: .55; }
+
+/* Ventanas de Kirchi (.pant): en claro, la barra y el marco son los de la ventana clara de la aplicación. */
+[data-tema="claro"] .pant { --c1: #027763; --c2: #2d69b5; --c3: #935e13; --c4: #8b4e8f; background: #ffffff; border-color: var(--line); box-shadow: 0 30px 60px -36px rgba(30, 36, 48, .35); }
+[data-tema="claro"] .pant-cab { background: #ffffff; color: var(--ink-tenue); border-bottom-color: var(--line); }
+[data-tema="claro"] .canal-et { color: #ffffff; }
+[data-tema="claro"] .rp-pest > span, [data-tema="claro"] .rp-pest b { color: var(--ink-tenue); }
+[data-tema="claro"] .rp-pest b { color: #ffffff; }
+[data-tema="claro"] .rp-tarjeta, [data-tema="claro"] .sc-tarjeta { box-shadow: 0 24px 50px -30px rgba(30, 36, 48, .35); }
+[data-tema="claro"] .poster-d { border-color: var(--line); box-shadow: 0 30px 60px -36px rgba(30, 36, 48, .4); }
+[data-tema="claro"] .nv-medio { border-color: var(--line); }
+[data-tema="claro"] .cta-fija .btn, [data-tema="claro"] .cta-fija .btn-borde { box-shadow: 0 10px 30px rgba(30, 36, 48, .2); }
+[data-tema="claro"] .sug-op input, [data-tema="claro"] .sug textarea, [data-tema="claro"] .sug input[type="text"], [data-tema="claro"] .sug input[type="email"] { color-scheme: light; }
+
+/* Títulos de paso con su palabra en el color de la versión que la trajo (sin la línea «desde 1.0 · Un 555»). */
+.realce { font-style: normal; color: var(--cc, var(--c1)); }
+
+/* Marca de fecha de la 4.0 (pedido del 3 dic): sale el 11 de diciembre. */
+.sale-40 { display: inline-flex; align-items: center; gap: 6px; font: 700 .75rem/1 var(--mono); letter-spacing: .01em; padding: 6px 11px 6px 9px; border-radius: 999px; background: var(--c4); color: #17121a; white-space: nowrap; vertical-align: middle; }
+.sale-40 svg { width: 14px; height: 14px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+[data-tema="claro"] .sale-40 { background: #8b4e8f; color: #ffffff; }
+.rotulo + .sale-40, .nv-fecha + .sale-40 { margin-left: 10px; }
+.sale-40-bloque { display: flex; width: fit-content; margin: 0 0 12px; }
+.instrumento .sale-40-bloque { margin: 14px auto 0; }
+.escucha-ver + .sale-40 { margin-right: 4px; }
+.cr-txt .sale-40, .sc-cab .sale-40 { margin-bottom: 8px; }
+.instrumento .sale-40 { font-size: .9375rem; padding: 9px 16px 9px 12px; gap: 8px; }
+.instrumento .sale-40 svg { width: 17px; height: 17px; }
+@media (max-width: 600px) {
+  .escucha-kirchi:has(.sale-40) { flex-wrap: wrap; row-gap: 6px; }
+  .escucha-kirchi:has(.sale-40) .escucha-kirchi-txt { flex-basis: 100%; }
+}
+/* 3 dic, tarde: la 4.0 grande junto a la fecha en Inicio, y la fecha en su propio renglón en las tarjetas. */
+.sale-40-bloque:has(.sale-40-ver) { align-items: center; gap: 12px; }
+.sale-40-ver { font: 800 1.75rem/1 var(--mono); letter-spacing: -.02em; color: var(--c4); }
+[data-tema="claro"] .sale-40-ver { color: #8b4e8f; }
+.sale-40-fila { margin: 2px 0 8px; }

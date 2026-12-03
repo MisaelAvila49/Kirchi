@@ -173,7 +173,7 @@
 
 /* ======== Versiones (#crecimiento): recorrido horizontal de la 1.0 a la 3.2 ======== */
 /* --espera: tramo de scroll al principio y al final en que la pista se queda quieta, para que la 1.0 y la 3.2 se lean antes de moverse. */
-.recorrido { padding-block: 64px 24px; --n: 6; --paso: 60vh; --espera: 40vh; }
+.recorrido { padding-block: 64px 24px; --n: 7; --paso: 60vh; --espera: 40vh; }
 .rec-cab { width: calc(100% - 2 * var(--gutter)); display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 24px; margin-bottom: 8px; }
 .rec-cab .hist-cab .titulo { margin: 4px 0 6px; }
 .rec-cab .ctl-anim { margin: 0 0 14px; }
@@ -224,6 +224,7 @@
   }
   .recorrido[data-serie="2"] .rec-punto { background: var(--c2); box-shadow: 0 0 0 4px var(--bg), 0 0 14px var(--c2); }
   .recorrido[data-serie="3"] .rec-punto { background: var(--c3); box-shadow: 0 0 0 4px var(--bg), 0 0 14px var(--c3); }
+  .recorrido[data-serie="4"] .rec-punto { background: var(--c4); box-shadow: 0 0 0 4px var(--bg), 0 0 14px var(--c4); }
   .rec-vers { position: absolute; inset: 0; }
   .rec-ver {
     position: absolute; left: calc((var(--i) + .5) * 100% / var(--n)); top: calc(var(--tope) + var(--y) * var(--alto-svg) / 100 - 12px); translate: -50% -100%;

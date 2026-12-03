@@ -1,19 +1,19 @@
 <!doctype html>
-<html lang="en" data-tema="oscuro" data-otra-pagina="../licencias"><head>
+<html lang="en" data-tema="claro" data-otra-pagina="../licencias"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kirchi licenses and terms of use</title>
 <meta name="description" content="Kirchi is free to use under its terms of use. Third-party licenses: ngspice, Electron, libraries and typefaces, and where to get the source code.">
 <!-- seo:inicio -->
-<link rel="canonical" href="https://kirchi.app/en/licencias">
+<link rel="canonical" href="https://kirchi.app/en/licenses">
 <link rel="alternate" hreflang="es" href="https://kirchi.app/licencias">
-<link rel="alternate" hreflang="en" href="https://kirchi.app/en/licencias">
-<link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/licencias">
+<link rel="alternate" hreflang="en" href="https://kirchi.app/en/licenses">
+<link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/licenses">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kirchi">
 <meta property="og:title" content="Kirchi licenses and terms of use">
 <meta property="og:description" content="Kirchi is free to use under its terms of use. Third-party licenses: ngspice, Electron, libraries and typefaces, and where to get the source code.">
-<meta property="og:url" content="https://kirchi.app/en/licencias">
+<meta property="og:url" content="https://kirchi.app/en/licenses">
 <meta property="og:image" content="https://kirchi.app/img/og-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -28,8 +28,10 @@
 <link rel="stylesheet" href="../estilos.css">
 <link rel="stylesheet" href="../relato.css">
 <link rel="stylesheet" href="../paginas.css">
+<link rel="stylesheet" href="../tema.css">
 <script src="../config.js"></script>
 <script src="../js/idioma-inicial.js"></script>
+<script src="../js/tema-inicial.js"></script>
 </head>
 <body>
 <a class="salto" href="#contenido">Skip to content</a>
@@ -56,7 +58,8 @@
   </details>
   <div class="ctrl">
     <div class="ctrl-herr">
-      <span class="selector-idioma" role="group" aria-label="Idioma / Language"><a class="mini" href="../licencias" data-idioma="es" hreflang="es" lang="es" aria-label="Español">ES</a><a class="mini" href="licencias" data-idioma="en" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a></span>
+      <button type="button" class="mini" id="tema" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"></path></svg><span>Dark</span></button>
+      <span class="selector-idioma" role="group" aria-label="Idioma / Language"><a class="mini" href="../licencias" data-idioma="es" hreflang="es" lang="es" aria-label="Español">ES</a><a class="mini" href="licenses" data-idioma="en" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a></span>
     </div>
     <a class="btn btn-cab" href="download"><i data-i="descargar"></i><span>Download</span></a>
   </div>
@@ -106,8 +109,8 @@
     <h2>Legal</h2>
     <ul class="pie-lista">
       <li><a href="https://github.com/MisaelAvila49/Kirchi/blob/main/LICENSE">Terms of use</a></li>
-      <li><a href="privacidad">Privacy</a></li>
-      <li><a href="licencias">Licenses</a></li>
+      <li><a href="privacy">Privacy</a></li>
+      <li><a href="licenses">Licenses</a></li>
     </ul>
   </div>
   <div>
@@ -116,8 +119,10 @@
   </div>
 </div></footer>
 <!-- pie:fin -->
+
 <script src="../js/iconos.js"></script>
 <script type="module" src="../js/licencias.js"></script>
+<script type="module" src="../js/tema.js"></script>
 <script src="../js/menu.js"></script>
 
 
