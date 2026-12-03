@@ -32,7 +32,7 @@
 </script>
 <link rel="stylesheet" href="estilos.css">
 <link rel="stylesheet" href="relato.css">
-<link rel="stylesheet" href="paginas.css">
+<link rel="stylesheet" href="paginas.css?v=20261203">
 <script src="config.js"></script>
 <script src="js/idioma-inicial.js"></script>
 </head>
@@ -130,11 +130,11 @@
       </div>
       <p class="sug-ayuda" id="ayuda-correo" data-en="The email is only to let you know when what you asked for is out.">El correo es solo para avisarte cuando salga lo que pediste.</p>
 
-      <!-- Permiso para poner el nombre en «Kirchi te escucha» (Novedades). Sin la casilla, la sugerencia sale sin nombre. -->
+      <!-- Permiso para poner el nombre en «Kirchi te escucha» (abajo, en esta página). Sin la casilla, la sugerencia sale sin nombre. -->
       <div class="sug-permiso">
         <label class="sug-op"><input type="checkbox" id="permiso" name="permiso" value="Sí" aria-describedby="ayuda-permiso"><span data-en="If it gets done, you can show my name">Si se hace, pueden poner mi nombre</span></label>
         <label class="sug-otro" for="nombre" hidden><span data-en="Name to show">Nombre que aparece</span><input type="text" id="nombre" name="nombre" maxlength="80" autocomplete="name"></label>
-        <p class="sug-ayuda" id="ayuda-permiso" data-en="It appears in Kirchi listens, on the What's new page, next to what changed. Without this box your suggestion is shown without a name.">Sale en Kirchi te escucha, en Novedades, junto a lo que cambió. Sin esta casilla tu sugerencia se muestra sin nombre.</p>
+        <p class="sug-ayuda" id="ayuda-permiso" data-en="It appears in Kirchi listens, below on this page, next to what changed. Without this box your suggestion is shown without a name.">Sale en Kirchi te escucha, aquí abajo, junto a lo que cambió. Sin esta casilla tu sugerencia se muestra sin nombre.</p>
       </div>
 
       <div class="sug-trampa" aria-hidden="true"><label for="sitio">Sitio web</label><input type="text" id="sitio" name="sitio" tabindex="-1" autocomplete="off"></div>
@@ -155,6 +155,163 @@
     </div>
   </div>
 </div></section>
+<div class="ancho">
+  <section class="escucha" id="escucha" aria-labelledby="t-escucha">
+    <p class="rotulo k2"><i data-i="comunidad"></i><span data-en="Kirchi listens">Kirchi te escucha</span></p>
+    <h2 id="t-escucha" data-en="Comments that changed Kirchi">Comentarios que cambiaron Kirchi</h2>
+    <p class="lead" data-en="Who asked, which program they used and what Kirchi did about it.">Quién lo pidió, qué programa usaba y qué hizo Kirchi.</p>
+    <div class="escucha-lista">
+      <article class="escucha-item">
+        <div class="escucha-cab">
+          <span class="escucha-avatar anon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="4"/><path d="M4.5 20.5c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6"/></svg></span>
+          <div class="escucha-persona">
+            <p class="escucha-nombre" data-en="Anonymous">Anónimo</p>
+            <p class="escucha-meta mono"><span data-en="Likes electronics">Le gusta la electrónica</span><span data-en="Facebook">Facebook</span></p>
+            <ul class="escucha-progs" aria-label="Programa" data-en-aria-label="Program"><li data-en="Tinkercad">Tinkercad</li></ul>
+          </div>
+        </div>
+        <ul class="escucha-pedidos">
+          <li class="escucha-pedido s4">
+            <p class="escucha-et mono" data-en="Asked for">Pidió</p>
+            <p class="escucha-cita" data-en="Parts that scale and do not overlap.">Que las piezas se escalen y no se encimen.</p>
+            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono" data-en="In Kirchi">En Kirchi</p><p class="escucha-kirchi"><span class="escucha-ver"><b class="s4">4.0</b></span><span class="escucha-kirchi-txt" data-en="<span class=&quot;ui&quot;>Between pins</span> stretches the part standing or across 3 to 10 holes, and on the breadboard the lower part covers the one above it, without overlapping."><span class="ui">Entre pines</span> estira la pieza parada o de 3 a 10 agujeros, y en la protoboard la pieza de más abajo tapa a la de arriba, sin encimarse.</span></p></div>
+          </li>
+        </ul>
+        <details class="escucha-det">
+          <summary data-en="See details">Ver detalle</summary>
+          <dl class="escucha-dl"><div><dt data-en="Was missing">Le faltaba</dt><dd data-en="In Tinkercad parts cannot be made smaller or larger to fit between the two pins. The breadboard looks messy, with untidy connections, and parts overlap on the same strip.">En Tinkercad las piezas no se hacen más chicas ni más grandes para que quepan entre los dos pines. La protoboard sale fea, con conexiones sucias, y las piezas se enciman en un mismo riel.</dd></div><div><dt data-en="Asked for, in full">Pidió, completo</dt><dd data-en="Parts that scale and do not overlap, as in real life.">Escalar las piezas y que no se encimen, como en la vida real.</dd></div></dl>
+        </details>
+      </article>
+      <article class="escucha-item">
+        <div class="escucha-cab">
+          <span class="escucha-avatar anon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="4"/><path d="M4.5 20.5c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6"/></svg></span>
+          <div class="escucha-persona">
+            <p class="escucha-nombre" data-en="Anonymous">Anónimo</p>
+            <p class="escucha-meta mono"><span data-en="Likes electronics">Le gusta la electrónica</span><span data-en="Facebook">Facebook</span></p>
+            <ul class="escucha-progs" aria-label="Programa" data-en-aria-label="Program"><li data-en="LTspice">LTspice</li><li data-en="Proteus">Proteus</li></ul>
+          </div>
+        </div>
+        <ul class="escucha-pedidos">
+          <li class="escucha-pedido s5 pend">
+            <p class="escucha-et mono" data-en="Asked for">Pidió</p>
+            <p class="escucha-cita" data-en="Open <span class=&quot;mono&quot;>.ino</span> files directly.">Abrir los <span class="mono">.ino</span> directamente.</p>
+            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono" data-en="What comes next">Lo que sigue</p><p class="escucha-kirchi"><span class="escucha-ver"><span class="escucha-ver-txt" data-en="For">Para la</span> <b class="s5">5.0</b></span><span class="escucha-kirchi-txt" data-en="Open the <span class=&quot;mono&quot;>.ino</span> and compile it behind the scenes. It is not done yet.">Abrir el <span class="mono">.ino</span> y compilarlo por detrás. Todavía no está hecho.</span></p></div>
+          </li>
+        </ul>
+        <details class="escucha-det">
+          <summary data-en="See details">Ver detalle</summary>
+          <dl class="escucha-dl"><div><dt data-en="Was missing">Le faltaba</dt><dd data-en="In Proteus, to simulate a board you have to find the file created when compiling, inside a folder of the program.">En Proteus, para simular una placa hay que buscar el archivo que se crea al compilar, en una carpeta del programa.</dd></div><div><dt data-en="Asked for, in full">Pidió, completo</dt><dd data-en="Opening <span class=&quot;mono&quot;>.ino</span> files directly.">Abrir directamente los archivos <span class="mono">.ino</span>.</dd></div></dl>
+        </details>
+      </article>
+      <article class="escucha-item">
+        <div class="escucha-cab">
+          <span class="escucha-avatar anon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="4"/><path d="M4.5 20.5c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6"/></svg></span>
+          <div class="escucha-persona">
+            <p class="escucha-nombre" data-en="Anonymous">Anónimo</p>
+            <p class="escucha-meta mono"><span data-en="Likes electronics">Le gusta la electrónica</span><span data-en="YouTube">YouTube</span></p>
+            <ul class="escucha-progs" aria-label="Programa" data-en-aria-label="Program"><li data-en="Other simulators">Otros simuladores</li></ul>
+          </div>
+        </div>
+        <ul class="escucha-pedidos">
+          <li class="escucha-pedido s4">
+            <p class="escucha-et mono" data-en="Asked for">Pidió</p>
+            <p class="escucha-cita" data-en="L293 and L298 motor drivers, microcontrollers and displays.">Drivers de motores L293 y L298, microcontroladores y pantallas.</p>
+            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono" data-en="In Kirchi">En Kirchi</p><p class="escucha-kirchi"><span class="escucha-ver"><b class="s4">4.0</b></span><span class="escucha-kirchi-txt" data-en="The L293D and the L298, the latter tested with a motor that turns both ways. The Arduino Uno and the character LCD arrive in 5.0.">El L293D y el L298, este probado con un motor que gira a los dos lados. Arduino Uno y la LCD de caracteres llegan en la 5.0.</span></p></div>
+          </li>
+        </ul>
+        <details class="escucha-det">
+          <summary data-en="See details">Ver detalle</summary>
+          <dl class="escucha-dl"><div><dt data-en="Program">Programa</dt><dd data-en="Other simulators, none in particular">Otros simuladores, sin uno en particular</dd></div></dl>
+        </details>
+      </article>
+      <article class="escucha-item">
+        <div class="escucha-cab">
+          <span class="escucha-avatar anon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="4"/><path d="M4.5 20.5c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6"/></svg></span>
+          <div class="escucha-persona">
+            <p class="escucha-nombre" data-en="Anonymous">Anónimo</p>
+            <p class="escucha-meta mono"><span data-en="Likes electronics">Le gusta la electrónica</span><span data-en="YouTube">YouTube</span></p>
+            <ul class="escucha-progs" aria-label="Programa" data-en-aria-label="Program"><li data-en="Proteus">Proteus</li><li data-en="LTspice">LTspice</li><li data-en="KiCad">KiCad</li></ul>
+          </div>
+        </div>
+        <ul class="escucha-pedidos">
+          <li class="escucha-pedido s4">
+            <p class="escucha-et mono" data-en="Asked for">Pidió</p>
+            <p class="escucha-cita" data-en="Import SPICE models or create custom parts, and one program that opens LTspice, KiCad and Proteus.">Importar modelos SPICE o crear piezas propias, y un programa que abra LTspice, KiCad y Proteus.</p>
+            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono" data-en="In Kirchi">En Kirchi</p><p class="escucha-kirchi"><span class="escucha-ver"><b class="s4">4.0</b></span><span class="escucha-kirchi-txt" data-en="<span class=&quot;ui&quot;>Assign model</span> gives a gray box a SPICE model, with a preview of its pins, and Kirchi opens Proteus, KiCad, LTspice and Falstad files."><span class="ui">Asignar modelo</span> le da un modelo SPICE a una caja gris, con la vista previa de sus pines, y Kirchi abre archivos de Proteus, KiCad, LTspice y Falstad.</span></p></div>
+          </li>
+        </ul>
+        <details class="escucha-det">
+          <summary data-en="See details">Ver detalle</summary>
+          <dl class="escucha-dl"><div><dt data-en="Program">Programa</dt><dd data-en="Proteus 8.15, LTspice and KiCad">Proteus 8.15, LTspice y KiCad</dd></div><div><dt data-en="Was missing">Le faltaba</dt><dd data-en="A project from a newer Proteus does not open in an older one. A TL484 without a model could not be imported.">Un proyecto de una versión nueva de Proteus no abre en una vieja. Un TL484 sin modelo no se podía importar.</dd></div><div><dt data-en="Asked for, in full">Pidió, completo</dt><dd data-en="Importing SPICE models or creating custom parts, and a single program that opens LTspice, KiCad and Proteus.">Importar modelos SPICE o crear piezas propias, y un solo programa que abra LTspice, KiCad y Proteus.</dd></div></dl>
+        </details>
+      </article>
+      <article class="escucha-item">
+        <div class="escucha-cab">
+          <span class="escucha-avatar" aria-hidden="true">P</span>
+          <div class="escucha-persona">
+            <p class="escucha-nombre" data-en="Paola Canela">Paola Canela</p>
+            <p class="escucha-meta mono"><span data-en="Student">Estudiante</span><span data-en="Private channel">Canal privado</span></p>
+            <ul class="escucha-progs" aria-label="Programa" data-en-aria-label="Program"><li data-en="Proteus">Proteus</li><li data-en="VS Code">VS Code</li></ul>
+          </div>
+        </div>
+        <ul class="escucha-pedidos">
+          <li class="escucha-pedido s1">
+            <p class="escucha-et mono" data-en="Asked for">Pidió</p>
+            <p class="escucha-cita" data-en="Record the screen from the app, with or without audio.">Grabar la pantalla desde la aplicación, con o sin audio.</p>
+            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono" data-en="In Kirchi">En Kirchi</p><p class="escucha-kirchi"><span class="escucha-ver"><b class="s1">1.2</b></span><span class="escucha-kirchi-txt" data-en="<span class=&quot;ui&quot;>Record</span> saves the Kirchi window as MP4, with or without a microphone."><span class="ui">Grabar</span> guarda la ventana de Kirchi en MP4, con o sin micrófono.</span></p></div>
+          </li>
+          <li class="escucha-pedido s2">
+            <p class="escucha-et mono" data-en="Asked for">Pidió</p>
+            <p class="escucha-cita" data-en="Link an AI such as Claude to the app.">Enlazar una IA como Claude con la aplicación.</p>
+            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono" data-en="In Kirchi">En Kirchi</p><p class="escucha-kirchi"><span class="escucha-ver"><b class="s2">2.0</b></span><span class="escucha-kirchi-txt" data-en="An optional assistant through the MCP protocol, off by default and working entirely on your computer.">Un asistente opcional por el protocolo MCP, que viene apagado y trabaja todo en el equipo.</span></p></div>
+          </li>
+        </ul>
+        <details class="escucha-det">
+          <summary data-en="See details">Ver detalle</summary>
+          <dl class="escucha-dl"><div><dt data-en="Asked for, in full">Pidió, completo</dt><dd data-en="Recording the screen from the app, with or without audio, to make tutorials.">Grabar la pantalla desde la aplicación, con o sin audio, para hacer tutoriales.</dd></div></dl><hr class="escucha-sep"><dl class="escucha-dl"><div><dt data-en="Asked for, in full">Pidió, completo</dt><dd data-en="Linking an AI such as Claude to the app, the way VS Code links one through extensions.">Enlazar una IA como Claude con la aplicación, igual que VS Code la enlaza con extensiones.</dd></div></dl>
+        </details>
+      </article>
+      <article class="escucha-item">
+        <div class="escucha-cab">
+          <span class="escucha-avatar" aria-hidden="true">D</span>
+          <div class="escucha-persona">
+            <p class="escucha-nombre" data-en="Diego Hernandez">Diego Hernandez</p>
+            <p class="escucha-meta mono"><span data-en="Student">Estudiante</span><span data-en="Private channel">Canal privado</span></p>
+            <ul class="escucha-progs" aria-label="Programa" data-en-aria-label="Program"><li data-en="Proteus">Proteus</li></ul>
+          </div>
+        </div>
+        <ul class="escucha-pedidos">
+          <li class="escucha-pedido s1">
+            <p class="escucha-et mono" data-en="Asked for">Pidió</p>
+            <p class="escucha-cita" data-en="Templates and calculators.">Plantillas y calculadoras.</p>
+            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono" data-en="In Kirchi">En Kirchi</p><p class="escucha-kirchi"><span class="escucha-ver"><b class="s1">1.0</b></span><span class="escucha-kirchi-txt" data-en="<span class=&quot;ui&quot;>Templates</span> brings ready circuits, and the calculators pick commercial values and generate the circuit."><span class="ui">Plantillas</span> trae circuitos listos, y las calculadoras eligen valores comerciales y generan el circuito.</span></p></div>
+          </li>
+        </ul>
+      </article>
+      <article class="escucha-item">
+        <div class="escucha-cab">
+          <span class="escucha-avatar" aria-hidden="true">G</span>
+          <div class="escucha-persona">
+            <p class="escucha-nombre" data-en="Gerardo Martinez">Gerardo Martinez</p>
+            <p class="escucha-meta mono"><span data-en="Student">Estudiante</span><span data-en="Private channel">Canal privado</span></p>
+            <ul class="escucha-progs" aria-label="Programa" data-en-aria-label="Program"><li data-en="Proteus">Proteus</li><li data-en="EasyEDA">EasyEDA</li></ul>
+          </div>
+        </div>
+        <ul class="escucha-pedidos">
+          <li class="escucha-pedido s2">
+            <p class="escucha-et mono" data-en="Asked for">Pidió</p>
+            <p class="escucha-cita" data-en="The JLCPCB parts to order boards.">Los componentes de JLCPCB para mandar a hacer placas.</p>
+            <div class="escucha-resp"><p class="escucha-et escucha-et-k mono" data-en="In Kirchi">En Kirchi</p><p class="escucha-kirchi"><span class="escucha-ver"><b class="s2">2.0</b><i aria-hidden="true">·</i><b class="s3">3.1</b></span><span class="escucha-kirchi-txt" data-en="Each part shows its JLCPCB LCSC number, and Kirchi writes the JLCPCB bill of materials with it.">Cada pieza muestra su número LCSC de JLCPCB, y Kirchi escribe con él la lista de materiales para JLCPCB.</span></p></div>
+          </li>
+        </ul>
+        <details class="escucha-det">
+          <summary data-en="See details">Ver detalle</summary>
+          <dl class="escucha-dl"><div><dt data-en="Was missing">Le faltaba</dt><dd data-en="In other programs a part does not lead to what a manufacturer sells. EasyEDA does have the JLCPCB parts.">En otros programas no se llega de la pieza a lo que vende un fabricante. EasyEDA sí tiene los componentes de JLCPCB.</dd></div><div><dt data-en="Asked for, in full">Pidió, completo</dt><dd data-en="Access to the JLCPCB parts to order boards.">Acceso a los componentes de JLCPCB para mandar a hacer placas.</dd></div></dl>
+        </details>
+      </article>
+    </div>
+  </section>
+</div>
 </main>
 
 <!-- pie:inicio -->
