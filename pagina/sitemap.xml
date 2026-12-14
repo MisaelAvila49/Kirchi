@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kirchi.app/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://kirchi.app/img/trailer-es.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/c/plantillas-es.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/c/calc-555-es.webp</image:loc></image:image>
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://kirchi.app/en/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://kirchi.app/img/trailer-en.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/c/plantillas-en.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/c/calc-555-en.webp</image:loc></image:image>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://kirchi.app/novedades</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://kirchi.app/img/c/placa-es.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/c/cinta-es.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/c/placa-generar-es.webp</image:loc></image:image>
@@ -119,7 +119,7 @@
   </url>
   <url>
     <loc>https://kirchi.app/en/whats-new</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://kirchi.app/img/c/placa-en.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/c/cinta-en.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/c/placa-generar-en.webp</image:loc></image:image>
@@ -152,7 +152,7 @@
   </url>
   <url>
     <loc>https://kirchi.app/guia</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://kirchi.app/img/c/limpio-es.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/c/f5-es.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/c/armado-es.webp</image:loc></image:image>
@@ -166,7 +166,7 @@
   </url>
   <url>
     <loc>https://kirchi.app/en/guide</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://kirchi.app/img/c/limpio-en.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/c/f5-en.webp</image:loc></image:image>
     <image:image><image:loc>https://kirchi.app/img/c/armado-en.webp</image:loc></image:image>
@@ -180,70 +180,70 @@
   </url>
   <url>
     <loc>https://kirchi.app/descargar</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/descargar"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/download"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/download"/>
   </url>
   <url>
     <loc>https://kirchi.app/en/download</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/descargar"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/download"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/download"/>
   </url>
   <url>
     <loc>https://kirchi.app/sugerencias</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/sugerencias"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/suggestions"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/suggestions"/>
   </url>
   <url>
     <loc>https://kirchi.app/en/suggestions</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/sugerencias"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/suggestions"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/suggestions"/>
   </url>
   <url>
     <loc>https://kirchi.app/apoyar</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/apoyar"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/support"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/support"/>
   </url>
   <url>
     <loc>https://kirchi.app/en/support</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/apoyar"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/support"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/support"/>
   </url>
   <url>
     <loc>https://kirchi.app/privacidad</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/privacidad"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/privacy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/privacy"/>
   </url>
   <url>
     <loc>https://kirchi.app/en/privacy</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/privacidad"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/privacy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/privacy"/>
   </url>
   <url>
     <loc>https://kirchi.app/licencias</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/licencias"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/licenses"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/licenses"/>
   </url>
   <url>
     <loc>https://kirchi.app/en/licenses</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirchi.app/licencias"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirchi.app/en/licenses"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirchi.app/en/licenses"/>

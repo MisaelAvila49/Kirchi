@@ -13,7 +13,7 @@ Abre tus circuitos de Proteus, LTspice, KiCad o Falstad. En español o en inglé
 [![Descargar en kirchi.app](https://img.shields.io/badge/Descargar-kirchi.app-0E7C66?style=for-the-badge)](https://kirchi.app/)
 [![Releases en GitHub](https://img.shields.io/badge/GitHub-Releases-22252A?style=for-the-badge&logo=github&logoColor=white)](../../releases/latest)
 
-[![Versión 3.2.0](https://img.shields.io/badge/versi%C3%B3n-3.2.0-0E7C66)](CHANGELOG.md)
+[![Versión 4.0.0](https://img.shields.io/badge/versi%C3%B3n-4.0.0-0E7C66)](CHANGELOG.md)
 [![Windows, macOS y Linux](https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-22252A)](#descargar-e-instalar)
 [![Uso gratuito](https://img.shields.io/badge/uso-gratuito-0E7C66)](LICENSE)
 
@@ -114,7 +114,7 @@ Para el reporte, el esquema, la protoboard y las gráficas salen en PNG, SVG o P
     <td width="45%" valign="top">Un asistente como Claude puede armar, simular y medir en Kirchi por el protocolo MCP. Viene apagado y todo ocurre en tu computadora.
       <ol>
         <li>Abre Configuración › Asistente y activa el permiso.</li>
-        <li>Pulsa «Copiar configuración del asistente» y pega el texto en tu cliente MCP (Claude Desktop, Claude Code u otro).</li>
+        <li>Elige tu programa (Claude Desktop, Claude Code, VS Code, Cursor, Codex u otro): en Claude Desktop y VS Code se instala de un clic, y en los demás sus pasos dicen dónde pegar la configuración.</li>
         <li>Pídele algo, por ejemplo «arma un divisor que dé 3.3 V desde 5 V y mide la salida».</li>
       </ol>
       Cada paso se deshace con Ctrl+Z.</td>
@@ -124,7 +124,7 @@ Para el reporte, el esquema, la protoboard y las gráficas salen en PNG, SVG o P
 
 ## En español e inglés, sin conexión
 
-La interfaz, las piezas, las plantillas, las calculadoras, el tutorial y la guía de uso están en español y en inglés. El idioma se elige en Configuración (Automático sigue el del sistema) o con Ctrl+K › Cambiar idioma, y cambia al momento. Kirchi no necesita internet ni cuenta, no envía datos y su instalador de Windows pesa menos de 100 MB.
+La interfaz, las piezas, las plantillas, las calculadoras, el tutorial y la guía de uso están en español y en inglés. El idioma se elige en Configuración (Automático sigue el del sistema) o con Ctrl+K › Cambiar idioma, y cambia al momento. Kirchi no necesita internet ni cuenta, no envía datos y su instalador de Windows pesa 100 MB.
 
 <table>
   <tr>

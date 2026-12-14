@@ -13,7 +13,7 @@ Open your circuits from Proteus, LTspice, KiCad or Falstad. In English or Spanis
 [![Download at kirchi.app](https://img.shields.io/badge/Download-kirchi.app-0E7C66?style=for-the-badge)](https://kirchi.app/en/)
 [![Releases on GitHub](https://img.shields.io/badge/GitHub-Releases-22252A?style=for-the-badge&logo=github&logoColor=white)](../../releases/latest)
 
-[![Version 3.2.0](https://img.shields.io/badge/version-3.2.0-0E7C66)](CHANGELOG.en.md)
+[![Version 4.0.0](https://img.shields.io/badge/version-4.0.0-0E7C66)](CHANGELOG.en.md)
 [![Windows, macOS and Linux](https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-22252A)](#download-and-install)
 [![Free to use](https://img.shields.io/badge/use-free-0E7C66)](LICENSE)
 
@@ -114,7 +114,7 @@ For your report, the schematic, the breadboard and the plots export to PNG, SVG 
     <td width="45%" valign="top">An assistant like Claude can build, simulate and measure in Kirchi through the MCP protocol. It comes turned off and everything happens on your computer.
       <ol>
         <li>Open Settings › Assistant and turn on the permission.</li>
-        <li>Click “Copy the assistant settings” and paste the text into your MCP client (Claude Desktop, Claude Code or another).</li>
+        <li>Choose your program (Claude Desktop, Claude Code, VS Code, Cursor, Codex or another): Claude Desktop and VS Code install in one click, and for the others the steps say where to paste the settings.</li>
         <li>Ask it for something, for example “build a divider that gives 3.3 V from 5 V and measure the output”.</li>
       </ol>
       Every step can be undone with Ctrl+Z.</td>
@@ -124,7 +124,7 @@ For your report, the schematic, the breadboard and the plots export to PNG, SVG 
 
 ## English and Spanish, offline
 
-The interface, the parts, the templates, the calculators, the tutorial and the user guide are in English and Spanish. You choose the language in Settings (Automatic follows the system) or with Ctrl+K › Change language, and it changes right away. Kirchi needs no internet and no account, sends no data, and its Windows installer weighs less than 100 MB.
+The interface, the parts, the templates, the calculators, the tutorial and the user guide are in English and Spanish. You choose the language in Settings (Automatic follows the system) or with Ctrl+K › Change language, and it changes right away. Kirchi needs no internet and no account, sends no data, and its Windows installer weighs 100 MB.
 
 <table>
   <tr>
